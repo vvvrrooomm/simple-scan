@@ -991,7 +991,7 @@ public class AppWindow : Adw.ApplicationWindow
         {
             var index = book.get_page_index (page);
             page_move_left_action.set_enabled (index > 0);
-            page_move_right_action.set_enabled (index < book.n_pages - 1);
+            page_move_right_action.set_enabled((index != -1) && (index < book.n_pages - 1));
         }
     }
 

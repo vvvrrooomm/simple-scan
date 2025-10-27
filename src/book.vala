@@ -157,7 +157,7 @@ public class Book : Object
         return pages.nth_data (page_number);
     }
 
-    public uint get_page_index (Page page)
+    public int get_page_index (Page page)
     {
         return pages.index (page);
     }
