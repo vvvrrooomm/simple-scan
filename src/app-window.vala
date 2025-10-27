@@ -84,6 +84,7 @@ public class AppWindow : Adw.ApplicationWindow
     private unowned Gtk.ActionBar action_bar;
     [GtkChild]
     private unowned Gtk.ToggleButton crop_button;
+    [GtkChild] private unowned Gtk.SpinButton pageindicator_spinbutton;
 
     [GtkChild]
     private unowned Adw.ButtonContent scan_button_content;
@@ -185,8 +186,9 @@ public class AppWindow : Adw.ApplicationWindow
         book.reordered.connect (reordered_cb);
         book.page_removed.connect (page_removed_cb);
         book.changed.connect (book_changed_cb);
-        
-        load ();
+        pageindicator_spinbutton.value_changed.connect(pageindicator_spinbutton_value_changed_cb);
+        pageindicator_spinbutton.output.connect(pageindicator_spinbutton_output_cb);
+        load();
 
         clear_document ();
     }
@@ -978,6 +980,25 @@ public class AppWindow : Adw.ApplicationWindow
     {
         preferences_dialog.present (this);
     }
+    
+    private void pageindicator_spinbutton_value_changed_cb (Gtk.SpinButton widget)
+    {
+        var i = widget.get_value_as_int ();
+        Page page = book.get_page (i-1);
+
+        book_view.selected_page = page;
+    }
+
+    private bool pageindicator_spinbutton_output_cb (Gtk.SpinButton spin)
+    {
+        int value;
+        value = spin.get_value_as_int ();
+        var max_pages = book.n_pages;
+        var text = "%d / %d".printf (value, (int)max_pages);
+        (spin as Gtk.Editable).set_text ( text);
+
+        return true;
+    }
 
     private void update_page_menu ()
     {
@@ -992,7 +1013,9 @@ public class AppWindow : Adw.ApplicationWindow
             var index = book.get_page_index (page);
             page_move_left_action.set_enabled (index > 0);
             page_move_right_action.set_enabled((index != -1) && (index < book.n_pages - 1));
+            pageindicator_spinbutton.set_value(index+1);
         }
+        pageindicator_spinbutton.set_range(book.n_pages > 0? 1:0,book.n_pages);
     }
 
     private void page_selected_cb (BookView view, Page? page)
