@@ -22,7 +22,7 @@ public class BookView : Gtk.Box
     private bool need_layout;
     private bool laying_out;
     private bool show_selected_page;
-    
+
     /* Currently selected page */
     private PageView? selected_page_view = null;
     public Page? selected_page
@@ -129,13 +129,13 @@ public class BookView : Gtk.Box
         key_controller.key_pressed.connect (key_cb);
         drawing_area.add_controller(key_controller);
 
-        primary_click_gesture = new Gtk.GestureClick (); 
+        primary_click_gesture = new Gtk.GestureClick ();
         primary_click_gesture.button = Gdk.BUTTON_PRIMARY;
         primary_click_gesture.pressed.connect (primary_pressed_cb);
         primary_click_gesture.released.connect (primary_released_cb);
         drawing_area.add_controller(primary_click_gesture);
 
-        secondary_click_gesture = new Gtk.GestureClick (); 
+        secondary_click_gesture = new Gtk.GestureClick ();
         secondary_click_gesture.button = Gdk.BUTTON_SECONDARY;
         secondary_click_gesture.pressed.connect (secondary_pressed_cb);
         secondary_click_gesture.released.connect (secondary_released_cb);
@@ -573,10 +573,10 @@ public class BookView : Gtk.Box
     private void motion_cb (Gtk.EventControllerMotion controler, double dx, double dy)
     {
         string cursor = "arrow";
-        
+
         int event_x = (int) dx;
         int event_y = (int) dy;
-        
+
         var event_state = controler.get_current_event_state();
 
         /* Dragging */

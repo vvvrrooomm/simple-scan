@@ -40,7 +40,7 @@ public class AppWindow : Adw.ApplicationWindow
         { "about", about_cb },
         { "quit", quit_cb }
     };
-    
+
     private GLib.SimpleAction scan_type_action;
     private GLib.SimpleAction document_hint_action;
 
@@ -48,7 +48,7 @@ public class AppWindow : Adw.ApplicationWindow
     private GLib.SimpleAction page_move_left_action;
     private GLib.SimpleAction page_move_right_action;
     private GLib.SimpleAction copy_to_clipboard_action;
-    
+
     private CropActions crop_actions;
 
     private Settings settings;
@@ -126,7 +126,7 @@ public class AppWindow : Adw.ApplicationWindow
         {
             scanning_ = value;
             stack.set_visible_child_name ("document");
-            
+
             delete_page_action.set_enabled (!value);
             scan_button.visible = !value;
             stop_button.visible = value;
@@ -161,7 +161,7 @@ public class AppWindow : Adw.ApplicationWindow
     public signal void start_scan (string? device, ScanOptions options);
     public signal void stop_scan ();
     public signal void redetect ();
-    
+
     static string get_device_label (ScanDevice device) {
         return device.label;
     }
@@ -269,11 +269,11 @@ public class AppWindow : Adw.ApplicationWindow
 
         // Ignore selected events during this code, to prevent updating "selected-device"
         setting_devices = true;
-        
+
         {
-            /* 
+            /*
             Technically this could be optimized, but:
-            a) for the typical amount of scanners that would probably be overkill 
+            a) for the typical amount of scanners that would probably be overkill
             b) we rescan only on user action so this is rarely called
             */
             device_model.remove_all ();
@@ -286,7 +286,7 @@ public class AppWindow : Adw.ApplicationWindow
 
             /* Select the previously selected device or the first available device */
             var device_name = settings.get_string ("selected-device");
-            
+
             uint position = 0;
             if (device_name != null && find_device_by_name (device_name, out position) != null)
                 device_drop_down.selected = position;
@@ -307,7 +307,7 @@ public class AppWindow : Adw.ApplicationWindow
 
         dialog.add_response ("no", _("_No"));
         dialog.add_response ("yes", _("_Yes"));
-        
+
         dialog.set_response_appearance ("no", Adw.ResponseAppearance.DESTRUCTIVE);
         dialog.set_response_appearance ("yes", Adw.ResponseAppearance.SUGGESTED);
 
@@ -321,9 +321,9 @@ public class AppWindow : Adw.ApplicationWindow
             response = res;
             callback();
         });
-        
+
         yield;
-        
+
         return response == "yes";
     }
 
@@ -370,7 +370,7 @@ public class AppWindow : Adw.ApplicationWindow
                 return item;
             }
         }
-        
+
         position = Gtk.INVALID_LIST_POSITION;
         return null;
     }
@@ -383,7 +383,7 @@ public class AppWindow : Adw.ApplicationWindow
 
         if (directory == null || directory == "")
             directory = GLib.Filename.to_uri(Environment.get_user_special_dir (UserDirectory.DOCUMENTS));
-        
+
         var save_dialog = new Gtk.FileDialog ();
         save_dialog.title = _("Save As…");
         save_dialog.modal = true;
@@ -405,7 +405,7 @@ public class AppWindow : Adw.ApplicationWindow
             /* To that filename the extension will be added, eg. "Scanned Document.pdf" */
             save_dialog.initial_name = (_("Scanned Document") + "." + mime_type_to_extension (save_format));
         }
-        
+
         var filters = new ListStore (typeof (Gtk.FileFilter));
 
         var pdf_filter = new Gtk.FileFilter ();
@@ -413,7 +413,7 @@ public class AppWindow : Adw.ApplicationWindow
         pdf_filter.add_pattern ("*.pdf" );
         pdf_filter.add_mime_type ("application/pdf");
         filters.append (pdf_filter);
-        
+
         var jpeg_filter = new Gtk.FileFilter ();
         jpeg_filter.set_filter_name (_("JPEG (compressed)"));
         jpeg_filter.add_pattern ("*.jpg" );
@@ -437,9 +437,9 @@ public class AppWindow : Adw.ApplicationWindow
         all_filter.set_filter_name (_("All Files"));
         all_filter.add_pattern ("*");
         filters.append (all_filter);
-        
+
         save_dialog.filters = filters;
-        
+
         switch (save_format)
         {
             case "application/pdf":
@@ -455,7 +455,7 @@ public class AppWindow : Adw.ApplicationWindow
                 save_dialog.default_filter = webp_filter;
                 break;
         }
-        
+
         var box = new Gtk.Box (Gtk.Orientation.HORIZONTAL, 6);
         box.visible = true;
         box.spacing = 10;
@@ -467,7 +467,7 @@ public class AppWindow : Adw.ApplicationWindow
             try {
                 file = yield save_dialog.save (this, null);
             }
-            catch (Error e) 
+            catch (Error e)
             {
                 warning ("Failed to open save dialog: %s", e.message);
             }
@@ -498,12 +498,12 @@ public class AppWindow : Adw.ApplicationWindow
             }
             else
                 files.append (File.new_for_uri (uri));
-                
+
             var overwrite_check = true;
-            
+
             // We assume that GTK or system file dialog asked about overwrite already so we reask only if there is more than one file or we changed the name
-            // Ideally in flatpack era we should not modify file name after save dialog is done 
-            // but for the sake of keeping old functionality in tact we leave it as it 
+            // Ideally in flatpack era we should not modify file name after save dialog is done
+            // but for the sake of keeping old functionality in tact we leave it as it
             if (files.length () > 1 || file.get_uri () != uri)
             {
                 overwrite_check = yield check_overwrite (this, files);
@@ -533,7 +533,7 @@ public class AppWindow : Adw.ApplicationWindow
 
             dialog.add_response ("cancel", _("_Cancel"));
             dialog.add_response ("replace", _("_Replace"));
-            
+
             dialog.set_response_appearance ("replace", Adw.ResponseAppearance.DESTRUCTIVE);
 
             SourceFunc callback = check_overwrite.callback;
@@ -543,7 +543,7 @@ public class AppWindow : Adw.ApplicationWindow
                 response = res;
                 callback ();
             });
-            
+
             dialog.present (parent);
 
             yield;
@@ -674,12 +674,12 @@ public class AppWindow : Adw.ApplicationWindow
         dialog.add_response ("discard", discard_label);
         dialog.add_response ("cancel", _("_Cancel"));
         dialog.add_response ("save", _("_Save"));
-        
+
         dialog.set_response_appearance ("discard", Adw.ResponseAppearance.DESTRUCTIVE);
         dialog.set_response_appearance ("save", Adw.ResponseAppearance.SUGGESTED);
 
         dialog.present (this);
-        
+
         string response = "cancel";
         SourceFunc callback = prompt_to_save_async.callback;
         dialog.response.connect((res) => {
@@ -796,7 +796,7 @@ public class AppWindow : Adw.ApplicationWindow
     private void scan_type_action_cb (SimpleAction action, Variant? value)
     {
         var type = value.get_string ();
-       
+
         switch (type) {
             case "single":
                 set_scan_type (ScanType.SINGLE);
@@ -980,7 +980,7 @@ public class AppWindow : Adw.ApplicationWindow
     {
         preferences_dialog.present (this);
     }
-    
+
     private void pageindicator_spinbutton_value_changed_cb (Gtk.SpinButton widget)
     {
         var i = widget.get_value_as_int ();
@@ -1026,7 +1026,7 @@ public class AppWindow : Adw.ApplicationWindow
         updating_page_menu = true;
 
         update_page_menu ();
-        
+
         crop_actions.update_current_crop (page.crop_name);
         crop_button.active = page.has_crop;
 
@@ -1093,11 +1093,11 @@ public class AppWindow : Adw.ApplicationWindow
         }
         else
             page.set_named_crop (crop_name);
-        
+
         crop_actions.update_current_crop (crop_name);
         crop_button.active = page.has_crop;
     }
-    
+
     public void crop_set_action_cb (SimpleAction action, Variant? value)
     {
         set_crop (value.get_string ());
@@ -1115,7 +1115,7 @@ public class AppWindow : Adw.ApplicationWindow
     {
         var dialog = new ReorderPagesDialog ();
         dialog.set_transient_for (this);
-        
+
         /* Button for combining sides in reordering dialog */
         dialog.combine_sides.clicked.connect (() =>
         {
@@ -1279,7 +1279,7 @@ public class AppWindow : Adw.ApplicationWindow
             website = "https://gitlab.gnome.org/GNOME/simple-scan",
             issue_url = "https://gitlab.gnome.org/GNOME/simple-scan/-/issues/",
         };
-        
+
         about.present (this);
     }
 
@@ -1329,7 +1329,7 @@ public class AppWindow : Adw.ApplicationWindow
         window_is_maximized = is_maximized ();
         window_is_fullscreen = is_fullscreen ();
         save_state ();
-        
+
         base.unmap ();
     }
 
@@ -1376,7 +1376,7 @@ public class AppWindow : Adw.ApplicationWindow
 
         scan_type_action = (GLib.SimpleAction) app.lookup_action("scan_type");
         document_hint_action = (GLib.SimpleAction) app.lookup_action("document_hint");
-        
+
         delete_page_action = (GLib.SimpleAction) app.lookup_action("delete_page");
         page_move_left_action = (GLib.SimpleAction) app.lookup_action("move_left");
         page_move_right_action = (GLib.SimpleAction) app.lookup_action("move_right");
@@ -1556,13 +1556,13 @@ public class AppWindow : Adw.ApplicationWindow
         visible = true;
         autosave_manager = new AutosaveManager ();
         autosave_manager.book = book;
-        
+
         if (autosave_manager.exists ())
         {
             prompt_to_load_autosaved_book.begin ((obj, res) => {
                 bool restore = prompt_to_load_autosaved_book.end (res);
-                
-                if (restore) 
+
+                if (restore)
                 {
                     autosave_manager.load ();
                 }
@@ -1644,7 +1644,7 @@ private class CropActions
     {
         group = new GLib.SimpleActionGroup ();
         group.add_action_entries (crop_entries, window);
-        
+
         crop_set = (GLib.SimpleAction) group.lookup_action ("set");
         crop_rotate = (GLib.SimpleAction) group.lookup_action ("rotate");
 
@@ -1654,7 +1654,7 @@ private class CropActions
     public void update_current_crop (string? crop_name)
     {
         crop_rotate.set_enabled (crop_name != null);
-        
+
         if (crop_name == null)
             crop_set.set_state ("none");
         else

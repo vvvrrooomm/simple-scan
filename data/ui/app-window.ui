@@ -2,7 +2,7 @@
 <interface>
   <requires lib="gtk" version="4.0"/>
   <requires lib="libadwaita" version="1.0"/>
-  
+
   <menu id="context-menu">
     <item>
       <attribute name="label" translatable="yes" comments="Menu item to rotate page to left (anti-clockwise)">Rotate _Left</attribute>
@@ -141,7 +141,7 @@
     <property name="content">
       <object class="GtkBox">
         <property name="orientation">vertical</property>
-        
+
         <child>
           <object class="GtkPopoverMenu" id="page_menu">
             <property name="menu-model">context-menu</property>
