@@ -217,6 +217,8 @@ private class NotifyGotLine : Notify
 
 public class Scanner : Object
 {
+    private bool debug_enabled;
+
     /* Singleton object */
     private static Scanner scanner_object = null;
 
@@ -278,17 +280,18 @@ public class Scanner : Object
     public signal void document_done ();
     public signal void scanning_changed ();
 
-    private Scanner ()
+    private Scanner (bool debug)
     {
+        debug_enabled = debug;
         request_queue = new AsyncQueue<Request> ();
         notify_queue = new AsyncQueue<Notify> ();
         authorize_queue = new AsyncQueue<Credentials> ();
     }
 
-    public static Scanner get_instance ()
+    public static Scanner get_instance (bool debug)
     {
         if (scanner_object == null)
-            scanner_object = new Scanner ();
+            scanner_object = new Scanner (debug);
         return scanner_object;
     }
 
@@ -368,7 +371,7 @@ public class Scanner : Object
         for (var i = 0; device_list[i] != null; i++)
         {
             /* Virtual devices tend to not be scanners. Skip them. */
-            if (device_list[i].type == "virtual device")
+            if (device_list[i].type == "virtual device" && !debug_enabled )
                 continue;
 
             debug ("Device: name=\"%s\" vendor=\"%s\" model=\"%s\" type=\"%s\"",

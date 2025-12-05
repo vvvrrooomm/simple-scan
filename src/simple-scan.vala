@@ -60,7 +60,7 @@ public class SimpleScan : Adw.Application
         app.stop_scan.connect (cancel_cb);
         app.redetect.connect (redetect_cb);
 
-        scanner = Scanner.get_instance ();
+        scanner = Scanner.get_instance (debug_enabled);
         scanner.update_devices.connect (update_scan_devices_cb);
         scanner.request_authorization.connect (authorize_cb);
         scanner.expect_page.connect (scanner_new_page_cb);

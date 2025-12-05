@@ -96,13 +96,19 @@ public class BookView : Gtk.Box
         drawing_area.focusable = true;
         drawing_area.vexpand = true;
         drawing_area.set_draw_func(draw_cb);
+        update_scrollbar(0);
 
         // Use GtkScrolledWindow for automatic scrollbar management
         scrolled_window = new Gtk.ScrolledWindow();
-        scrolled_window.set_policy(Gtk.PolicyType.AUTOMATIC, Gtk.PolicyType.NEVER); // Horizontal only
-        scrolled_window.set_child(drawing_area);
+        scrolled_window.set_policy(Gtk.PolicyType.ALWAYS, Gtk.PolicyType.NEVER); // Horizontal only
         scrolled_window.hexpand = true;
         scrolled_window.vexpand = true;
+
+        scrolled_window.set_propagate_natural_width(true);
+        scrolled_window.set_propagate_natural_height(true);
+        scrolled_window.set_overlay_scrolling(false);
+        scrolled_window.set_child(drawing_area);
+
 
         append(scrolled_window);
 
@@ -245,14 +251,28 @@ public class BookView : Gtk.Box
         if (page == null)
             return;
 
-        int allocation_width = drawing_area.get_allocated_width();
+        int scroll_width =scrolled_window.get_width();
         var left_edge = page.x_offset;
         var right_edge = page.x_offset + page.width;
 
         if (left_edge - x_offset < 0)
             x_offset = left_edge;
-        else if (right_edge - x_offset > allocation_width)
-            x_offset = right_edge - allocation_width;
+        if ( right_edge  > scroll_width)
+            x_offset = scroll_width - page.width;
+
+        update_scrollbar(page.width);
+        Gtk.Adjustment hadj=  scrolled_window.get_hadjustment();
+        hadj.set_value(x_offset);
+
+    }
+
+    private void update_scrollbar(int page_width) {
+            int allocation_width = drawing_area.get_width();
+
+        Gtk.Adjustment hadj=  scrolled_window.get_hadjustment();
+        hadj.set_upper(allocation_width);
+        hadj.set_page_increment(page_width);
+        scrolled_window.set_hadjustment(hadj);
     }
 
     private void select_page_view (PageView? page)
@@ -399,17 +419,28 @@ public class BookView : Gtk.Box
 
     private void layout ()
     {
+        debug("start layout");
         if (!need_layout)
             return;
 
         laying_out = true;
 
-        int width = drawing_area.get_allocated_width();
-        int height = this.get_allocated_height();
+        int width = drawing_area.get_width();
+        int height = this.get_height();
 
+        debug("window height:%i",height);
+        Gtk.Widget* h_scrollbar = scrolled_window.get_hscrollbar();
+        Gtk.Widget* v_scrollbar = scrolled_window.get_vscrollbar();
+
+        int scrollbar_height =  h_scrollbar->get_height();
+        if (scrollbar_height == 0)
+            scrollbar_height = 24; //if scrollbar is not initalized, use default height;
+        height = height -  scrollbar_height;
+        debug("window height:%i, scrol:%i",height, scrollbar_height);
         int book_width, book_height;
         layout_into (width, height, out book_width, out book_height);
-
+        debug("render width:%i, height:%i\n",book_width,book_height);
+        update_scrollbar(0);
         drawing_area.set_size_request(book_width, -1);
         if (show_selected_page)
             show_page_view (selected_page_view);
@@ -421,6 +452,7 @@ public class BookView : Gtk.Box
 
     public void draw_cb (Gtk.DrawingArea drawing_area, Cairo.Context context, int width, int height)
     {
+        debug("draw_cb: width:%i, height:%i\n",width,height);
         layout ();
 
         double left, top, right, bottom;
