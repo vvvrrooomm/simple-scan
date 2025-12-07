@@ -77,6 +77,8 @@ public class AppWindow : Adw.ApplicationWindow
     [GtkChild]
     private unowned Gtk.Button save_button;
     [GtkChild]
+    private unowned Gtk.Button reorder_title_button;
+    [GtkChild]
     private unowned Gtk.Button stop_button;
     [GtkChild]
     private unowned Gtk.Button scan_button;
@@ -130,6 +132,8 @@ public class AppWindow : Adw.ApplicationWindow
             delete_page_action.set_enabled (!value);
             scan_button.visible = !value;
             stop_button.visible = value;
+            reorder_title_button.sensitive=!value;
+            save_button.sensitive=!value;
         }
     }
 
@@ -709,6 +713,7 @@ public class AppWindow : Adw.ApplicationWindow
         book_needs_saving = false;
         book_uri = null;
         save_button.sensitive = false;
+        reorder_title_button.sensitive=false;
         copy_to_clipboard_action.set_enabled (false);
         update_scan_status ();
         stack.set_visible_child_name ("startup");
@@ -963,6 +968,9 @@ public class AppWindow : Adw.ApplicationWindow
     {
         scan_button.visible = false;
         stop_button.visible = true;
+        reorder_title_button.sensitive=false;
+        save_button.sensitive = false;
+
         var options = make_scan_options ();
         options.type = scan_type;
         scan (options);
@@ -971,9 +979,11 @@ public class AppWindow : Adw.ApplicationWindow
     [GtkCallback]
     private void stop_scan_button_clicked_cb (Gtk.Widget widget)
     {
+        stop_scan ();
         scan_button.visible = true;
         stop_button.visible = false;
-        stop_scan ();
+        reorder_title_button.sensitive=true;
+        save_button.sensitive = true;
     }
 
     private void preferences_cb ()
@@ -1357,7 +1367,10 @@ public class AppWindow : Adw.ApplicationWindow
 
     private void book_changed_cb (Book book)
     {
+        if (scanning)
+            return;
         save_button.sensitive = true;
+        reorder_title_button.sensitive=true;
         book_needs_saving = true;
         copy_to_clipboard_action.set_enabled (true);
     }

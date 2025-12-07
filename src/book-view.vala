@@ -48,7 +48,7 @@ public class BookView : Gtk.Box
 
     /* Widget being rendered to */
     private Gtk.ScrolledWindow scrolled_window;
-    private Gtk.DrawingArea drawing_area;
+    private Canvas drawing_area;
 
     private new string cursor;
 
@@ -90,12 +90,13 @@ public class BookView : Gtk.Box
         page_data = new HashTable<Page, PageView> (direct_hash, direct_equal);
         cursor = "arrow";
 
-        drawing_area = new Gtk.DrawingArea ();
+        drawing_area = new Canvas ();
         drawing_area.set_size_request (200, 100);
         drawing_area.can_focus = true;
         drawing_area.focusable = true;
         drawing_area.vexpand = true;
         drawing_area.set_draw_func(draw_cb);
+
         update_scrollbar(0);
 
         // Use GtkScrolledWindow for automatic scrollbar management
@@ -113,6 +114,7 @@ public class BookView : Gtk.Box
         append(scrolled_window);
 
         drawing_area.resize.connect (drawing_area_resize_cb);
+
 
         motion_controller = new Gtk.EventControllerMotion ();
         motion_controller.motion.connect (motion_cb);
@@ -333,11 +335,20 @@ public class BookView : Gtk.Box
         redraw ();
     }
 
-    public void drawing_area_resize_cb ()
+    public void drawing_area_resize_cb (int width,int height)
     {
         need_layout = true;
         layout ();
+        update_scrollbar (900);
     }
+
+    void on_size_allocate(Gtk.Widget *widget, Gtk.Allocation *allocation) {
+    // Handle layout calculations here
+    int width = allocation->width;
+    int height = allocation->height;
+    // Update your drawing or internal state as needed
+}
+
 
     private void layout_into (int width, int height, out int book_width, out int book_height)
     {

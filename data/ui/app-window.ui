@@ -230,6 +230,15 @@
                 <property name="icon_name">document-save-symbolic</property>
               </object>
             </child>
+            <child type="end">
+              <object class="GtkButton" id="reorder_title_button">
+                <property name="sensitive">0</property>
+                <property name="tooltip_text" translatable="yes">Reorder Pages...</property>
+                <property name="use_underline">True</property>
+                <property name="action-name">app.reorder</property>
+                <property name="icon_name">media-playlist-shuffle-symbolic</property>
+              </object>
+            </child>
             <style>
               <class name="titlebar"/>
             </style>
