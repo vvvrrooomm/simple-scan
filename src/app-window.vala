@@ -393,9 +393,6 @@ public class AppWindow : Adw.ApplicationWindow
         save_dialog.modal = true;
         save_dialog.accept_label = _("_Save");
 
-        // TODO(gtk4)
-        //  save_dialog.local_only = false;
-
         var save_format = settings.get_string ("save-format");
         if (book_uri != null)
         {

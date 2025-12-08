@@ -19,6 +19,8 @@ public enum ScanDirection
 
 public class Page : Object
 {
+    private PageView page_view;
+
     /* Width of the page in pixels after rotation applied */
     public int width
     {
@@ -183,6 +185,7 @@ public class Page : Object
         }
         this.dpi = dpi;
         this.scan_direction = scan_direction;
+        this.page_view = new PageView (this);
     }
 
     public Page.from_data (int scan_width,
@@ -218,8 +221,9 @@ public class Page : Object
         this.crop_y = crop_y;
         this.crop_width = (crop_x + crop_width > scan_width) ? scan_width : crop_width;
         this.crop_height = (crop_y + crop_height > scan_height) ? scan_height : crop_height;
+        this.page_view = new PageView (this);
     }
-    
+
     public Page copy()
     {
         var copy = new Page.from_data (
@@ -239,10 +243,14 @@ public class Page : Object
             crop_width,
             crop_height
         );
-        
+
         copy.scan_line = scan_line;
-        
+        copy.page_view = new PageView (copy);
         return copy;
+    }
+
+    public PageView get_page_view() {
+        return page_view;
     }
 
     public void set_page_info (ScanPageInfo info)

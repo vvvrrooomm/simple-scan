@@ -27,6 +27,7 @@ public class PageView : Object
 {
     /* Page being rendered */
     public Page page { get; private set; }
+    //  private Page page;
 
     /* Image to render at current resolution */
     private PageViewTexture page_texture;
@@ -44,6 +45,8 @@ public class PageView : Object
             changed ();
         }
     }
+
+    public int spacing = 12;
 
     private int ruler_width = 8;
 
@@ -86,7 +89,7 @@ public class PageView : Object
         page.crop_changed.connect (page_overlay_changed_cb);
         page.scan_line_changed.connect (page_overlay_changed_cb);
         page.scan_direction_changed.connect (scan_direction_changed_cb);
-        
+
         page_texture = new PageViewTexture(page);
         page_texture.new_buffer.connect (new_buffer_cb);
     }
@@ -101,7 +104,7 @@ public class PageView : Object
 
         page_texture.new_buffer.disconnect (new_buffer_cb);
     }
-    
+
     private void new_buffer_cb()
     {
         changed ();
@@ -406,7 +409,7 @@ public class PageView : Object
         update_animation ();
 
         page_texture.request_resize (get_preview_width (), get_preview_height ());
-        
+
         try {
             page_texture.queue_update ();
         }
@@ -430,7 +433,7 @@ public class PageView : Object
         {
             float x_scale = (float) w / (float) page_texture.pixbuf.width;
             float y_scale = (float) h / (float) page_texture.pixbuf.height;
-            
+
             context.save ();
             context.scale(x_scale, y_scale);
 

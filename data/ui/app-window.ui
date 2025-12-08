@@ -372,7 +372,7 @@
                                     <property name="page-increment">5</property>
                                   </object>
                                 </property>
-                                <property name="digits">0</property>
+                                <property name="digits">3</property>
                               </object>
                             </child>
 

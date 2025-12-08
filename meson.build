@@ -3,7 +3,7 @@ project ('simple-scan', ['vala', 'c'],
          license: 'GPLv3+',
          default_options: [
              'warning_level=1',
-             'buildtype=debugoptimized',
+             'buildtype=custom',
          ],
          meson_version: '>= 0.57.0')
 
@@ -11,6 +11,10 @@ gnome = import ('gnome')
 i18n = import ('i18n')
 
 app_id = 'org.gnome.SimpleScan'
+
+if get_option('buildtype') == 'custom'
+  add_project_arguments('-Og', '-g3',  language : 'cpp')
+endif
 
 # Paths
 mandir = join_paths (get_option ('prefix'), get_option ('mandir'))
