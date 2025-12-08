@@ -16,9 +16,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: simple-scan\n"
-"Report-Msgid-Bugs-To: https://bugzilla.gnome.org/enter_bug.cgi?"
-"product=simple-scan&keywords=I18N+L10N&component=general\n"
-"POT-Creation-Date: 2017-09-18 22:10+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-08 15:21+0100\n"
 "PO-Revision-Date: 2017-09-01 14:42+0200\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <ca@li.org>\n"
@@ -29,6 +28,24 @@ msgstr ""
 "X-Launchpad-Export-Date: 2017-04-25 06:10+0000\n"
 "X-Generator: Poedit 1.8.11\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Title of scan window
+#: data/org.gnome.SimpleScan.desktop.in:2
+#: data/org.gnome.SimpleScan.metainfo.xml.in:6 data/ui/app-window.ui:138
+#: src/app-window.vala:1283
+msgid "Document Scanner"
+msgstr "Escàner de documents"
+
+#: data/org.gnome.SimpleScan.desktop.in:3
+#: data/org.gnome.SimpleScan.metainfo.xml.in:7
+msgid "Make a digital copy of your photos and documents"
+msgstr ""
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.SimpleScan.desktop.in:5
+#, fuzzy
+msgid "scan;scanner;flatbed;adf;simple-scan;simplescan;"
+msgstr "escanejar;escàner;pla;adf;"
 
 #: data/org.gnome.SimpleScan.gschema.xml:11
 msgid "Device to scan from"
@@ -99,12 +116,14 @@ msgid "The resolution in dots-per-inch to use when scanning text."
 msgstr "La resolució en punts per polzada quan s'escanegi text."
 
 #: data/org.gnome.SimpleScan.gschema.xml:50
-msgid "Resolution for photo scans"
-msgstr "Resolució per l'escaneig de fotos"
+#, fuzzy
+msgid "Resolution for image scans"
+msgstr "Resolució per l'escaneig de text"
 
 #: data/org.gnome.SimpleScan.gschema.xml:51
-msgid "The resolution in dots-per-inch to use when scanning photos."
-msgstr "La resolució en punts per polzada quan s'escanegin fotos."
+#, fuzzy
+msgid "The resolution in dots-per-inch to use when scanning images."
+msgstr "La resolució en punts per polzada quan s'escanegi text."
 
 #: data/org.gnome.SimpleScan.gschema.xml:55
 msgid "Page side to scan"
@@ -125,881 +144,1222 @@ msgstr ""
 "El directori on guardar els fitxers. Per defecte serà el directori de "
 "documents si no es defineix."
 
+#: data/org.gnome.SimpleScan.gschema.xml:65
+msgid "File format that is used for saving image files"
+msgstr ""
+
 #: data/org.gnome.SimpleScan.gschema.xml:66
+msgid ""
+"MIME type that is used for saving image files. Examples of supported MIME "
+"types: image/jpeg, image/png, application/pdf"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.gschema.xml:71
 msgid "Quality value to use for JPEG compression"
 msgstr "Valor de la qualitat a utilitzar per la compressió JPEG"
 
-#: data/org.gnome.SimpleScan.gschema.xml:67
+#: data/org.gnome.SimpleScan.gschema.xml:72
 msgid "Quality value to use for JPEG compression."
 msgstr "Valor de la qualitat a utilitzar per la compressió JPEG."
 
-#: data/org.gnome.SimpleScan.gschema.xml:72
+#: data/org.gnome.SimpleScan.gschema.xml:77
 msgid "Delay in millisecond between pages"
 msgstr "Retard en mil·lisegons entre pàgines"
 
-#: data/org.gnome.SimpleScan.gschema.xml:73
+#: data/org.gnome.SimpleScan.gschema.xml:78
 msgid "Delay in millisecond between pages."
 msgstr "Retard en mil·lisegons entre pàgines."
 
-#. Title of scan window
-#. Set HeaderBar title here because Glade doesn't keep it translated
-#. https://bugzilla.gnome.org/show_bug.cgi?id=782753
-#. Title of scan window
-#: data/simple-scan.appdata.xml.in:6 data/simple-scan.desktop.in:3
-#: src/app-window.ui:76 src/app-window.vala:1560
-msgid "Simple Scan"
-msgstr "Escaneig senzill"
+#: data/org.gnome.SimpleScan.gschema.xml:82
+msgid "Whether or not postprocessing is enabled"
+msgstr ""
 
-#: data/simple-scan.appdata.xml.in:7 data/simple-scan.desktop.in:5
-msgid "Scan Documents"
-msgstr "Escanegeu documents"
+#: data/org.gnome.SimpleScan.gschema.xml:83
+msgid "Whether or not postprocessing is enabled."
+msgstr ""
 
-#: data/simple-scan.appdata.xml.in:9
+#: data/org.gnome.SimpleScan.gschema.xml:87
+msgid "The path to the postprocessing script"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.gschema.xml:88
+msgid "The path to the postprocessing script."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.gschema.xml:92
+msgid "Additional arguments for the postprocessing script"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.gschema.xml:93
+msgid "Additional arguments for the postprocessing script."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.gschema.xml:97
+msgid "Whether or not to keep the original, unprocessed file"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.gschema.xml:98
 msgid ""
-"A really easy way to scan both documents and photos. You can crop out the "
-"bad parts of a photo and rotate it if it is the wrong way round. You can "
-"print your scans, export them to pdf, or save them in a range of image "
-"formats."
+"Whether or not to keep the original, unprocessed file. The \"_orig\" "
+"filename will be added to the filename immediately before the file extension."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:9
+#, fuzzy
+msgid ""
+"A really easy way to scan both text and images. You can crop out the bad "
+"parts of an image and rotate it if it is the wrong way round. You can print "
+"your scans, export them to pdf, or save them in a range of image formats."
 msgstr ""
 "Una manera realment senzilla d'escanejar tant documents com fotos. Podeu "
 "retallar les parts dolentes d'una foto o girar-la si està en la posició "
 "incorrecta.  Podeu imprimir els vostres escanejos, exportar-los a pdf, o "
 "guardar-los en diversos formats d'imatge."
 
-#: data/simple-scan.appdata.xml.in:14
-msgid "Simple Scan uses the SANE framework to support most existing scanners."
+#: data/org.gnome.SimpleScan.metainfo.xml.in:14
+#, fuzzy
+msgid "This app uses the SANE framework to support most existing scanners."
 msgstr ""
 "L'Escaneig senzill fa servir l'entorn SANE per donar suport a la major part "
 "dels escàners existents."
 
-#: data/simple-scan.desktop.in:4
-msgid "Document Scanner"
-msgstr "Escàner de documents"
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.SimpleScan.metainfo.xml.in:44
+#: data/org.gnome.SimpleScan.metainfo.xml.in:46
+msgid "The GNOME Project"
+msgstr ""
 
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/simple-scan.desktop.in:7
-msgid "scan;scanner;flatbed;adf;"
-msgstr "escanejar;escàner;pla;adf;"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:52
+msgid "Fix horizontal scrollbar."
+msgstr ""
 
-#. Translators: Do NOT translate or transliterate this text (this is an icon file name)!
-#: data/simple-scan.desktop.in:10
-msgid "scanner"
-msgstr "scanner"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:53
+msgid ""
+"Continue batch flatbed scans when SANE returns NO_DOCS after first page."
+msgstr ""
 
-#. Toolbar scan menu item to scan a single page from the scanner
-#. Scan menu item to scan a single page from the scanner
-#. Toolbar scan menu item to scan a single page from the scanner
-#: src/app-window.ui:22 src/app-window.ui:123 src/app-window.ui:820
-msgid "Single _Page"
-msgstr "Pàgina _individual"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:54
+msgid "Change component type to \"desktop-application\"."
+msgstr ""
 
-#. Toolbar scan menu item to scan all pages from a document feeder
-#. Scan menu item to scan all pages from a document feeder
-#. Toolbar scan menu item to scan all pages from a document feeder
-#: src/app-window.ui:31 src/app-window.ui:133 src/app-window.ui:829
-msgid "All Pages From _Feeder"
-msgstr "Totes les pàgines de l'a_limentador"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:55
+msgid "Rename appdata to metainfo."
+msgstr ""
 
-#. Toolbar scan menu item to scan continuously from the flatbed
-#. Scan menu item to scan continuously from the flatbed
-#. Toolbar scan menu item to scan continuously from the flatbed
-#: src/app-window.ui:40 src/app-window.ui:143 src/app-window.ui:838
-msgid "_Multiple Pages From Flatbed"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:56
+msgid "Run postprocessing after save and display errors separately."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:57
+msgid "Move postprocessing to its own function."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:58
+msgid "Fixed matching saved scanner after finishing scanners discovery."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:59
+msgid "Add numerical measure for brightness and contrast."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:60
+#: data/org.gnome.SimpleScan.metainfo.xml.in:76
+#: data/org.gnome.SimpleScan.metainfo.xml.in:95
+#: data/org.gnome.SimpleScan.metainfo.xml.in:102
+#: data/org.gnome.SimpleScan.metainfo.xml.in:110
+#: data/org.gnome.SimpleScan.metainfo.xml.in:126
+#: data/org.gnome.SimpleScan.metainfo.xml.in:135
+#: data/org.gnome.SimpleScan.metainfo.xml.in:143
+#: data/org.gnome.SimpleScan.metainfo.xml.in:149
+#: data/org.gnome.SimpleScan.metainfo.xml.in:156
+#: data/org.gnome.SimpleScan.metainfo.xml.in:184
+msgid "Updated translations."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:67
+msgid "Always tag JPEG-compressed PDF output as 8-bit RGB."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:68
+msgid "Use \"view-more-symbolic\" for the \"Scan Options\" button icon."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:69
+msgid "Add a test if the post-processing script path is empty."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:70
+msgid "Fix the docker image name of the Arch Linux Distribution."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:71
+#, fuzzy
+msgid "Update Ubuntu documentation."
+msgstr "Voleu guardar el document actual?"
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:72
+msgid "metainfo: Fix wrong developer id."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:73
+msgid "Correct issue tracker URL."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:74
+msgid "Update minimum Meson version to 0.46."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:75
+msgid "Use RDNN app ID."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:83
+msgid "Switch to GTK4 and libadwaita"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:84
+msgid "Implement redesign"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:85
+msgid "Updated translations"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:92
+msgid ""
+"Add shortcut for Preferences (Ctrl+comma: Opens the preferences window)."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:93
+msgid ""
+"Add buttons to change orientation of even/odd pages - usecase for Reversing "
+"Automatic Document Feeder (RADF) scanners."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:94
+msgid "Fix image size after cropping."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:109
+msgid "Clarify project license."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:117
+msgid "Skip virtual devices when detecting scanners."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:118
+msgid "Add support for postprocessing scripts."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:119
+msgid ""
+"Save Window state to user's .config folder instead of user's .cache folder."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:120
+msgid "Updates 'About' dialog to match with other GNOME apps."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:121
+msgid "Delete autosave records after creating new document [#278]."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:122
+msgid "Fix replacing underscore with space."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:123
+msgid "Fix autosave of Page Side property [#273]"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:124
+msgid "Add the device name to the label if there are several identical models."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:125
+msgid "Fix incorrect scan button tooltips."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:133
+msgid "Add duplex scanning support for Canon DR-C240."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:134
+msgid "Add missing centered ADF source option from Brother driver."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:142
+msgid "Fix automatic size detection on Brother scanners."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:163
+msgid ""
+"This is an unstable release in the 40 development series, with the following "
+"changes:"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:168
+msgid "Don't repeat vendor name in the device name"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:169
+msgid "GNOME 40 consistency updates"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:170
+msgid "Fix crop size after decreasing page size"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:171
+msgid "UI fixes: change crop icon, improve layout of buttons"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:172
+msgid "Add redetect button to device list"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:173
+msgid "Add new resolution 200 DPI"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:174
+#, fuzzy
+msgid "Add zero second delay for Multiple Pages from FlatBed"
 msgstr "_Múltiples pàgines des d'un escàner pla"
 
-#: src/app-window.ui:55 src/app-window.ui:170 src/app-window.ui:853
-msgid "Text"
-msgstr "Text"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:175
+msgid "Display an error, when no documents found in the feeder"
+msgstr ""
 
-#: src/app-window.ui:65 src/app-window.ui:180 src/app-window.ui:863
-msgid "Photo"
-msgstr "Foto"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:176
+msgid "Rename 'Start again' button to 'New document'"
+msgstr ""
 
-#. Label on document menu (contains actions for this document, e.g. save, print)
-#: src/app-window.ui:91
-msgid "_Document"
-msgstr "_Document"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:177
+msgid "Fix crash on lexmark backend"
+msgstr ""
 
-#. Scan menu item
-#: src/app-window.ui:110
-msgid "Sc_an"
-msgstr "Esc_aneja"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:179
+#: data/org.gnome.SimpleScan.metainfo.xml.in:206
+msgid "This release also updates translations."
+msgstr ""
 
-#. Menu entry to stop current scan
-#: src/app-window.ui:154
-msgid "_Stop Scan"
-msgstr "_Atura l'escaneig"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:191
+msgid "First stable release for GNOME 3.38, with the updated translations."
+msgstr ""
 
-#. Menu item to reorder pages
-#. Title of dialog to reorder pages
-#: src/app-window.ui:196 src/app-window.vala:967 src/app-window.vala:1590
-msgid "Reorder Pages"
-msgstr "Reordena les pàgines"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:198
+msgid ""
+"This is an unstable release in the 3.37 development series, with the "
+"following improvements:"
+msgstr ""
 
-#. Label on email menu item
-#: src/app-window.ui:215
-msgid "_Email"
-msgstr "_Envia per correu"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:203
+msgid "Display error message if simple-scan is unable to open simple-scan.log"
+msgstr ""
 
-#. Page menu (contains action for each page, e.g. delete, crop)
-#: src/app-window.ui:280
-msgid "_Page"
-msgstr "_Pàgina"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:204
+msgid "Fix scanning on Epson devices, when Automatic Page Size is enabled"
+msgstr ""
 
 #. Menu item to rotate page to left (anti-clockwise)
-#: src/app-window.ui:290
+#: data/ui/app-window.ui:8
 msgid "Rotate _Left"
 msgstr "Gira a l'_esquerra"
 
 #. Menu item to rotate page to right (clockwise)
-#: src/app-window.ui:300
+#: data/ui/app-window.ui:12
 msgid "Rotate _Right"
 msgstr "Gira a la _dreta"
 
 #. Label for page crop submenu
-#: src/app-window.ui:310
+#: data/ui/app-window.ui:16
 msgid "_Crop"
 msgstr "_Escapçament"
 
 #. Radio button for no crop
-#: src/app-window.ui:320
+#: data/ui/app-window.ui:20
 msgid "_None"
 msgstr "_Cap"
 
 #. Radio button for cropping page to A4 size
-#: src/app-window.ui:331
+#: data/ui/app-window.ui:26
 msgid "A_4"
 msgstr "A_4"
 
 #. Radio button for cropping page to A5 size
-#: src/app-window.ui:342
+#: data/ui/app-window.ui:32
 msgid "A_5"
 msgstr "A_5"
 
 #. Radio button for cropping page to A6 size
-#: src/app-window.ui:353
+#: data/ui/app-window.ui:38
 msgid "A_6"
 msgstr "A_6"
 
 #. Radio button for cropping page to US letter size
-#: src/app-window.ui:364
+#: data/ui/app-window.ui:44
 msgid "_Letter"
 msgstr "_Carta EUA"
 
 #. Radio button for cropping to page to US legal size
-#: src/app-window.ui:375
+#: data/ui/app-window.ui:50
 msgid "Le_gal"
 msgstr "Le_gal EUA"
 
 #. Radio button for cropping page to 4x6 inch
-#: src/app-window.ui:386
+#: data/ui/app-window.ui:56
 msgid "4×6"
 msgstr "4×6"
 
+#. Radio button for cropping page to A3
+#: data/ui/app-window.ui:62
+#, fuzzy
+msgid "A_3"
+msgstr "A_4"
+
 #. Radio button for cropping to custom page size
-#: src/app-window.ui:397
+#: data/ui/app-window.ui:68
 msgid "_Custom"
 msgstr "_Personalitzat"
 
 #. Menu item to rotate the crop area
-#: src/app-window.ui:415
+#: data/ui/app-window.ui:76
 msgid "_Rotate Crop"
 msgstr "_Gira l'escapçament"
 
 #. Menu item to move the selected page to the left
-#: src/app-window.ui:428
+#: data/ui/app-window.ui:83
 msgid "Move Left"
 msgstr "Mou a l'esquerra"
 
 #. Menu item to move the selected page to the right
-#: src/app-window.ui:437
+#: data/ui/app-window.ui:87
 msgid "Move Right"
 msgstr "Mou a la dreta"
 
-#. Label on help menu
-#: src/app-window.ui:474
-msgid "_Help"
-msgstr "A_juda"
+#: data/ui/app-window.ui:91
+msgid "Copy"
+msgstr ""
 
-#. Help|Contents menu
-#: src/app-window.ui:482
-msgid "_Contents"
-msgstr "C_ontingut"
+#: data/ui/app-window.ui:95
+#, fuzzy
+msgid "Delete"
+msgstr "Suprimeix la pàgina"
 
-#. Tooltip for scan toolbar button
-#: src/app-window.ui:520 src/app-window.ui:720
-msgid "Scan a single page from the scanner"
-msgstr "Escaneja una sola pàgina de l'escàner"
+#: data/ui/app-window.ui:103
+#, fuzzy
+msgid "_Single Page"
+msgstr "Pàgina _individual"
 
-#. Label on scan toolbar item
-#: src/app-window.ui:522 src/app-window.ui:716
-msgid "Scan"
-msgstr "Escaneja"
+#: data/ui/app-window.ui:109
+msgid "All Pages From _Feeder"
+msgstr "Totes les pàgines de l'a_limentador"
 
-#. Tooltip for save toolbar button
-#: src/app-window.ui:538 src/app-window.ui:787
-msgid "Save document to a file"
-msgstr "Guarda el document en un fitxer"
+#: data/ui/app-window.ui:115
+msgid "_Multiple Pages From Flatbed"
+msgstr "_Múltiples pàgines des d'un escàner pla"
 
-#: src/app-window.ui:540
-msgid "Save"
-msgstr "Guarda"
+#: data/ui/app-window.ui:123
+#, fuzzy
+msgid "_Text"
+msgstr "Text"
+
+#: data/ui/app-window.ui:129
+msgid "_Image"
+msgstr ""
 
 #. Tooltip for stop button
-#: src/app-window.ui:555 src/app-window.ui:700
-msgid "Stop the current scan"
-msgstr "Atura l'escaneig actual"
-
-#: src/app-window.ui:556 src/app-window.ui:697
+#: data/ui/app-window.ui:163
 msgid "Stop"
 msgstr "Atura"
 
-#. Label shown when searching for scanners
-#: src/app-window.ui:611
-msgid "Searching for Scanners…"
-msgstr "S'estan cercant escànners…"
+#: data/ui/app-window.ui:177
+msgid "S_top"
+msgstr ""
 
-#: src/app-window.vala:237 src/app-window.vala:1380
+#: data/ui/app-window.ui:202
+#, fuzzy
+msgid "_Scan"
+msgstr "Escaneja"
+
+#: data/ui/app-window.ui:210
+#, fuzzy
+msgid "Scan Options"
+msgstr "Cares a escanejar"
+
+#: data/ui/app-window.ui:219
+msgid "Main Menu"
+msgstr ""
+
+#: data/ui/app-window.ui:227
+msgid "Export"
+msgstr ""
+
+#: data/ui/app-window.ui:236
+#, fuzzy
+msgid "Reorder Pages…"
+msgstr "Reordena les pàgines"
+
+#. Tooltip for stop button
+#: data/ui/app-window.ui:291
+msgid "Refresh Device List"
+msgstr ""
+
+#: data/ui/app-window.ui:321
+msgid "New Document"
+msgstr "Document nou"
+
+#: data/ui/app-window.ui:335
+#, fuzzy
+msgid "Rotate Left (counter-clockwise)"
+msgstr "Gireu la pàgina cap a l'esquerra (en sentit antihorari)"
+
+#: data/ui/app-window.ui:343
+#, fuzzy
+msgid "Rotate Right (clockwise)"
+msgstr "Gireu la pàgina cap a la dreta (en sentit horari)"
+
+#: data/ui/app-window.ui:351
+#, fuzzy
+msgid "Crop Selected Page"
+msgstr "Escapça la pàgina seleccionada"
+
+#: data/ui/app-window.ui:359
+#, fuzzy
+msgid "Delete Selected Page"
+msgstr "Suprimeix la pàgina seleccionada"
+
+#: data/ui/authorize-dialog.ui:31
+#, fuzzy
+msgid "_Username for resource"
+msgstr "_Nom d'usuari del recurs:"
+
+#: data/ui/authorize-dialog.ui:38
+#, fuzzy
+msgid "_Password"
+msgstr "_Contrasenya:"
+
+#: data/ui/authorize-dialog.ui:53 src/app-window.vala:535
+#: src/app-window.vala:676
+msgid "_Cancel"
+msgstr "_Cancel·la"
+
+#. Button to submit authorization dialog
+#: data/ui/authorize-dialog.ui:61
+msgid "_Authorize"
+msgstr "_Autoritza"
+
+#: data/ui/drivers-dialog.ui:17
+msgid "Install drivers"
+msgstr "Instal·la els controladors"
+
+#: data/ui/drivers-dialog.ui:119
+msgid "OK"
+msgstr ""
+
+#: data/ui/help-overlay.ui:10
+msgctxt "shortcut window"
+msgid "Scanning"
+msgstr "Escaneig"
+
+#: data/ui/help-overlay.ui:14
+msgctxt "shortcut window"
+msgid "Scan a single page"
+msgstr "Escaneja una sola pàgina"
+
+#: data/ui/help-overlay.ui:20
+msgctxt "shortcut window"
+msgid "Scan all pages from document feeder"
+msgstr "Escaneja totes les pàgines des de l'alimentador"
+
+#: data/ui/help-overlay.ui:26
+msgctxt "shortcut window"
+msgid "Scan continuously from a flatbed scanner"
+msgstr "Escaneja contínuament des d'un escàner pla"
+
+#: data/ui/help-overlay.ui:32
+msgctxt "shortcut window"
+msgid "Stop scan in progress"
+msgstr "Atura l'escaneig en curs"
+
+#: data/ui/help-overlay.ui:39
+msgctxt "shortcut window"
+msgid "Document Modification"
+msgstr "Modificació del document"
+
+#: data/ui/help-overlay.ui:43
+msgctxt "shortcut window"
+msgid "Move page left"
+msgstr "Mou a l'esquerra"
+
+#: data/ui/help-overlay.ui:49
+msgctxt "shortcut window"
+msgid "Move page right"
+msgstr "Mou a la dreta"
+
+#: data/ui/help-overlay.ui:55
+msgctxt "shortcut window"
+msgid "Rotate page to the left (anti-clockwise)"
+msgstr "Gireu la pàgina cap a l'esquerra (en sentit antihorari)"
+
+#: data/ui/help-overlay.ui:61
+msgctxt "shortcut window"
+msgid "Rotate page to the right (clockwise)"
+msgstr "Gireu la pàgina cap a la dreta (en sentit horari)"
+
+#: data/ui/help-overlay.ui:67
+msgctxt "shortcut window"
+msgid "Delete page"
+msgstr "Suprimeix la pàgina"
+
+#: data/ui/help-overlay.ui:74
+msgctxt "shortcut window"
+msgid "Document Management"
+msgstr "Gestió de documents"
+
+#: data/ui/help-overlay.ui:78
+msgctxt "shortcut window"
+msgid "Start new document"
+msgstr "Comença un document nou"
+
+#: data/ui/help-overlay.ui:84
+msgctxt "shortcut window"
+msgid "Save scanned document"
+msgstr "Guarda el document escanejat"
+
+#: data/ui/help-overlay.ui:90
+msgctxt "shortcut window"
+msgid "Email scanned document"
+msgstr "Envia per correu el document escanejat"
+
+#: data/ui/help-overlay.ui:96
+msgctxt "shortcut window"
+msgid "Print scanned document"
+msgstr "Imprimeix el document escanejat"
+
+#: data/ui/help-overlay.ui:102
+msgctxt "shortcut window"
+msgid "Copy current page to clipboard"
+msgstr "Copia la pàgina actual al porta-retalls"
+
+#: data/ui/help-overlay.ui:109
+msgctxt "shortcut window"
+msgid "General"
+msgstr ""
+
+#: data/ui/help-overlay.ui:113
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr ""
+
+#: data/ui/help-overlay.ui:119
+msgctxt "shortcut window"
+msgid "Open menu"
+msgstr ""
+
+#: data/ui/help-overlay.ui:125
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Show preferences"
+msgstr "Preferències"
+
+#: data/ui/help-overlay.ui:131
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Keyboard shortcuts"
+msgstr "Dreceres de teclat"
+
+#: data/ui/help-overlay.ui:137
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Ix"
+
+#. Preferences Dialog: Section label for scanning settings
+#: data/ui/preferences-dialog.ui:30
+msgid "Scanning"
+msgstr "S'està escanejant"
+
+#. Label beside scan side combo box
+#: data/ui/preferences-dialog.ui:33
+#, fuzzy
+msgid "Scan _Sides"
+msgstr "Cares a escanejar"
+
+#. Preferences Dialog: Toggle button to select scanning on front side of a page
+#: data/ui/preferences-dialog.ui:42
+msgid "Front"
+msgstr "Anvers de la pàgina"
+
+#. Preferences Dialog: Toggle button to select scanning on the back side of a page
+#: data/ui/preferences-dialog.ui:47
+msgid "Back"
+msgstr "Revers de la pàgina"
+
+#. Preferences Dialog: Toggle button to select scanning on both sides of a page
+#: data/ui/preferences-dialog.ui:53
+msgid "Both"
+msgstr "Ambdues"
+
+#. Label beside page size combo box
+#: data/ui/preferences-dialog.ui:66
+#, fuzzy
+msgid "_Page Size"
+msgstr "Mida de la pàgina"
+
+#. Label beside page delay scale
+#: data/ui/preferences-dialog.ui:72
+msgid "_Delay in Seconds"
+msgstr ""
+
+#. Provides context for the page delay scale
+#: data/ui/preferences-dialog.ui:73
+msgid "Interval to scan multiple pages"
+msgstr ""
+
+#. Preferences Dialog: Toggle button to select scanning on front side of a page
+#: data/ui/preferences-dialog.ui:82
+#, fuzzy
+msgid "0"
+msgstr "10"
+
+#. Preferences Dialog: Toggle button to select scanning on front side of a page
+#: data/ui/preferences-dialog.ui:87
+msgid "3"
+msgstr "3"
+
+#. Preferences Dialog: Toggle button to select scanning on front side of a page
+#: data/ui/preferences-dialog.ui:93
+msgid "6"
+msgstr ""
+
+#. Preferences Dialog: Toggle button to select scanning on front side of a page
+#: data/ui/preferences-dialog.ui:99
+msgid "10"
+msgstr "10"
+
+#. Preferences Dialog: Toggle button to select scanning on front side of a page
+#: data/ui/preferences-dialog.ui:105
+msgid "15"
+msgstr "15"
+
+#. Preferences Dialog: Section label for quality settings
+#: data/ui/preferences-dialog.ui:120
+msgid "Quality"
+msgstr "Qualitat"
+
+#. Label beside scan resolution combo box
+#: data/ui/preferences-dialog.ui:123
+msgid "_Text Resolution"
+msgstr "_Resolució de text"
+
+#. Label beside scan resolution combo box
+#: data/ui/preferences-dialog.ui:129
+#, fuzzy
+msgid "_Image Resolution"
+msgstr "_Resolució de text"
+
+#. Label beside brightness scale
+#: data/ui/preferences-dialog.ui:135
+#, fuzzy
+msgid "_Brightness"
+msgstr "Brillantor"
+
+#. Label beside contrast scale
+#: data/ui/preferences-dialog.ui:151
+#, fuzzy
+msgid "_Contrast"
+msgstr "Contrast"
+
+#. Label beside compression scale
+#: data/ui/preferences-dialog.ui:167
+#, fuzzy
+msgid "Compression"
+msgstr "Compressió:"
+
+#. Preferences Dialog: Section label for postprocessing settings
+#: data/ui/preferences-dialog.ui:184
+#, fuzzy
+msgid "Postprocessing"
+msgstr "Compressió:"
+
+#. Switch to enable postprocessing
+#: data/ui/preferences-dialog.ui:187
+msgid "_Enable Postprocessing"
+msgstr ""
+
+#. Label beside postprocesing script name entry
+#: data/ui/preferences-dialog.ui:206
+msgid "_Script"
+msgstr ""
+
+#. Label beside postprocesing arguments entry
+#: data/ui/preferences-dialog.ui:225
+msgid "_Script arguments"
+msgstr ""
+
+#. Label beside keep keep original file radio
+#: data/ui/preferences-dialog.ui:244
+msgid "_Keep original file"
+msgstr ""
+
+#: data/ui/reorder-pages-dialog.ui:9
+#, fuzzy
+msgctxt "dialog title"
+msgid "Reorder Pages"
+msgstr "Reordena les pàgines"
+
+#: data/ui/reorder-pages-dialog.ui:34
+msgid "Combine sides"
+msgstr "Combina els costats"
+
+#: data/ui/reorder-pages-dialog.ui:42
+msgid "Combine sides (reverse)"
+msgstr "Combina els costats (invers)"
+
+#: data/ui/reorder-pages-dialog.ui:55
+msgid "Flip odd pages upside-down"
+msgstr ""
+
+#: data/ui/reorder-pages-dialog.ui:63
+msgid "Flip even pages upside-down"
+msgstr ""
+
+#: data/ui/reorder-pages-dialog.ui:78
+msgid "Reverse"
+msgstr "Reverteix"
+
+#: src/app-window.vala:211
 msgid "_Close"
 msgstr "_Tanca"
 
 #. Label in authorization dialog.  “%s” is replaced with the name of the resource requesting authorization
-#: src/app-window.vala:246
+#: src/app-window.vala:219
 #, c-format
 msgid "Username and password required to access “%s”"
 msgstr "Cal un usuari i contrasenya per a accedir a «%s»"
 
+#. Label shown when searching for scanners
+#: src/app-window.vala:232
+msgid "Searching for Scanners…"
+msgstr "S'estan cercant escànners…"
+
 #. Label shown when detected a scanner
-#: src/app-window.vala:266 src/app-window.vala:584
+#: src/app-window.vala:240
 msgid "Ready to Scan"
 msgstr "A punt per escanejar"
 
 #. Warning displayed when no drivers are installed but a compatible scanner is detected
-#: src/app-window.vala:273
-msgid "Additional software needed"
+#: src/app-window.vala:250
+#, fuzzy
+msgid "Additional Software Needed"
 msgstr "Cal un programari addicional"
 
 #. Instructions to install driver software
-#: src/app-window.vala:275
+#: src/app-window.vala:252
+#, fuzzy
 msgid ""
 "You need to <a href=\"install-firmware\">install driver software</a> for "
-"your scanner."
+"your scanner"
 msgstr ""
 "Heu <a href=\"install-firmware\">d'instal·lar un programari controlador</a> "
 "per al vostre escàner."
 
 #. Warning displayed when no scanners are detected
-#: src/app-window.vala:281
-msgid "No scanners detected"
+#: src/app-window.vala:259
+#, fuzzy
+msgid "No Scanners Detected"
 msgstr "No s'ha detectat cap escàner"
 
 #. Hint to user on why there are no scanners detected
-#: src/app-window.vala:283
+#: src/app-window.vala:261
 msgid "Please check your scanner is connected and powered on"
 msgstr "Comproveu que l'escàner està connectat i engegat"
 
-#. Save dialog: Dialog title
-#: src/app-window.vala:298
+#. Contents of dialog that shows if autosaved book should be loaded.
+#: src/app-window.vala:310
+#, fuzzy
+msgid "An autosaved book exists. Do you want to open it?"
+msgstr "Ja existeix un fitxer amb el nom «%s». Voleu reemplaçar-lo?"
+
+#: src/app-window.vala:312
+#, fuzzy
+msgid "_No"
+msgstr "_Cap"
+
+#: src/app-window.vala:313
+msgid "_Yes"
+msgstr ""
+
+#: src/app-window.vala:392
 msgid "Save As…"
 msgstr "Anomena i guarda…"
 
-#: src/app-window.vala:301 src/app-window.vala:471 src/app-window.vala:552
-msgid "_Cancel"
-msgstr "_Cancel·la"
-
-#: src/app-window.vala:302 src/app-window.vala:553
+#: src/app-window.vala:394 src/app-window.vala:677
 msgid "_Save"
 msgstr "Al_ça"
 
-#. Default filename to use when saving document
-#: src/app-window.vala:310
-msgid "Scanned Document.pdf"
+#. Default filename to use when saving document.
+#. To that filename the extension will be added, eg. "Scanned Document.pdf"
+#: src/app-window.vala:407
+#, fuzzy
+msgid "Scanned Document"
 msgstr "Document escanejat.pdf"
 
-#. Save dialog: Filter name to show only supported image files
-#: src/app-window.vala:316
-msgid "Image Files"
-msgstr "Fitxers d'imatge"
-
-#. Save dialog: Filter name to show all files
-#: src/app-window.vala:326
-msgid "All Files"
-msgstr "Tots els fitxers"
-
-#. Save dialog: Label for saving in PDF format
-#: src/app-window.vala:335
+#: src/app-window.vala:413
 msgid "PDF (multi-page document)"
 msgstr "PDF (document multipàgina)."
 
-#. Save dialog: Label for saving in JPEG format
-#: src/app-window.vala:341
+#: src/app-window.vala:419
 msgid "JPEG (compressed)"
 msgstr "JPEG (comprimit)"
 
-#. Save dialog: Label for saving in PNG format
-#: src/app-window.vala:347
+#: src/app-window.vala:426
 msgid "PNG (lossless)"
 msgstr "PNG (sense pèrdua)"
 
-#. Save dialog: Label for sabing in WEBP format
-#: src/app-window.vala:354
+#: src/app-window.vala:432
 msgid "WebP (compressed)"
 msgstr "WebP (comprimit)"
 
-#. Label in save dialog beside combo box to choose file format (PDF, JPEG, PNG, WEBP)
-#: src/app-window.vala:364
-msgid "File format:"
-msgstr "Format del fitxer:"
+#: src/app-window.vala:438
+msgid "All Files"
+msgstr "Tots els fitxers"
 
-#. Label in save dialog beside compression slider
-#: src/app-window.vala:376
-msgid "Compression:"
-msgstr "Compressió:"
-
-#. Contents of dialog that shows if saving would overwrite and existing file. %s is replaced with the name of the file.
-#: src/app-window.vala:470
+#: src/app-window.vala:529
 #, c-format
 msgid "A file named “%s” already exists.  Do you want to replace it?"
 msgstr "Ja existeix un fitxer amb el nom «%s». Voleu reemplaçar-lo?"
 
-#. Button in dialog that shows if saving would overwrite and existing file. Clicking the button allows simple-scan to overwrite the file.
-#: src/app-window.vala:473
+#: src/app-window.vala:536
 msgid "_Replace"
 msgstr "_Reemplaça"
 
-#: src/app-window.vala:512
+#: src/app-window.vala:623
 msgid "Saving"
 msgstr "Desament"
 
 #. Title of error dialog when save failed
-#: src/app-window.vala:527
+#: src/app-window.vala:641
 msgid "Failed to save file"
 msgstr "No s'ha pogut guardar el fitxer"
 
-#. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:550
+#. Title of error dialog when postprocessing failed
+#: src/app-window.vala:658
+#, fuzzy
+msgid "Failed to run postprocessing"
+msgstr "Ha fallat l'escaneig"
+
+#: src/app-window.vala:673
 msgid "If you don’t save, changes will be permanently lost."
 msgstr "Si no ho guardeu, els canvis es perdran per sempre més."
 
 #. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:591
+#: src/app-window.vala:722
 msgid "Save current document?"
 msgstr "Voleu guardar el document actual?"
 
 #. Button in dialog to create new document and discard unsaved document
-#: src/app-window.vala:593
-msgid "Discard Changes"
+#: src/app-window.vala:724
+#, fuzzy
+msgid "_Discard Changes"
 msgstr "Descarta els canvis"
 
 #. Label shown when scan started
-#: src/app-window.vala:692
-msgid "Contacting scanner…"
+#: src/app-window.vala:792
+#, fuzzy
+msgid "Contacting Scanner…"
 msgstr "S'està contactant l'e_scàner…"
 
+#: src/app-window.vala:904
+#, fuzzy
+msgid "Scan a Single Page"
+msgstr "Escaneja una sola pàgina"
+
+#: src/app-window.vala:909 src/app-window.vala:914
+#, fuzzy
+msgid "Scan Multiple Pages"
+msgstr "Escaneja una sola pàgina"
+
 #. Error message display when unable to save image for preview
-#: src/app-window.vala:800
+#: src/app-window.vala:1055
 msgid "Unable to save image for preview"
 msgstr "No s'ha pogut guardar la imatge per previsualitzar-la"
 
-#. Error message display when unable to preview image
-#: src/app-window.vala:812
-msgid "Unable to open image preview application"
-msgstr "No s'ha pogut obrir l'aplicació de previsualització d'imatges"
-
-#. Label on button for combining sides in reordering dialog
-#: src/app-window.vala:990
-msgid "Combine sides"
-msgstr "Combina els costats"
-
-#. Label on button for combining sides in reverse order in reordering dialog
-#: src/app-window.vala:1000
-msgid "Combine sides (reverse)"
-msgstr "Combina els costats (invers)"
-
-#. Label on button for reversing in reordering dialog
-#: src/app-window.vala:1010
-msgid "Reverse"
-msgstr "Reverteix"
-
-#. Label on button for cancelling page reordering dialog
-#: src/app-window.vala:1020
-msgid "Keep unchanged"
-msgstr "Mantingues sense canvi"
-
-#. Error message displayed when unable to launch help browser
-#: src/app-window.vala:1250
-msgid "Unable to open help file"
-msgstr "No s'ha pogut obrir el fitxer d'ajuda"
-
-#. The license this software is under (GPL3+)
-#: src/app-window.vala:1271
-msgid ""
-"This program is free software: you can redistribute it and/or modify\n"
-"it under the terms of the GNU General Public License as published by\n"
-"the Free Software Foundation, either version 3 of the License, or\n"
-"(at your option) any later version.\n"
-"\n"
-"This program is distributed in the hope that it will be useful,\n"
-"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
-"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
-"GNU General Public License for more details.\n"
-"\n"
-"You should have received a copy of the GNU General Public License\n"
-"along with this program.  If not, see <http://www.gnu.org/licenses/>."
-msgstr ""
-"Este programa és programari lliure: podeu redistribuir-lo i/o modificar-"
-"lo\n"
-"sota els termes de la Llicència Pública General GNU (GNU GPL) segons publica "
-"la \n"
-"Fundació de Programari Lliure, qualsevol versió 3 de la Llicència, o \n"
-"(si ho trieu) qualsevol versió més recent. \n"
-"\n"
-"Este programa és distribuït en l'esperança que serà útil, \n"
-"però SENSE CAP GARANTIA; fins i tot sense la garantia implicada de \n"
-"MERCANDABILITAT o ADEQUAT PER UN PROPÒSIT PARTICULAR.\n"
-"Vegeu la Llicència Pública General GNU (GNU GPL) per més detalls. \n"
-"\n"
-"Hauríeu d'haver rebut una còpia de la Llicència Pública General GNU (GNU "
-"GPL)\n"
-"juntament amb este programa. Si no, mireu <http://www.gnu.org/licenses/>."
-
-#. Title of about dialog
-#: src/app-window.vala:1274
-msgid "About Simple Scan"
-msgstr "Quant a l'Escaneig senzill"
-
-#. Description of program
-#: src/app-window.vala:1277
-msgid "Simple document scanning tool"
-msgstr "Eina senzilla d'escaneig de documents"
-
-#: src/app-window.vala:1286
+#: src/app-window.vala:1280
 msgid "translator-credits"
 msgstr ""
 "Jordi Mas i Hernàndez (2017)\n"
 "Launchpad contributors (2010-2016)"
 
 #. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:1308
+#: src/app-window.vala:1301
 msgid "Save document before quitting?"
 msgstr "Voleu guardar el document abans d'eixir?"
 
 #. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:1310
-msgid "Quit without Saving"
+#: src/app-window.vala:1303
+#, fuzzy
+msgid "_Quit without Saving"
 msgstr "Ix sense guardar"
 
+#: src/app-window.vala:1417
+#, fuzzy
+msgid "_Email…"
+msgstr "_Envia per correu"
+
+#: src/app-window.vala:1418
+msgid "Pri_nt…"
+msgstr ""
+
+#: src/app-window.vala:1419
+#, fuzzy
+msgctxt "menu"
+msgid "_Reorder Pages…"
+msgstr "Reordena les pàgines"
+
+#: src/app-window.vala:1422
+#, fuzzy
+msgid "_Preferences"
+msgstr "Preferències"
+
+#: src/app-window.vala:1423
+#, fuzzy
+msgid "_Keyboard Shortcuts"
+msgstr "Dreceres de teclat"
+
+#: src/app-window.vala:1424
+msgid "_Help"
+msgstr "A_juda"
+
+#: src/app-window.vala:1425
+#, fuzzy
+msgid "_About Document Scanner"
+msgstr "Escàner de documents"
+
+#. Text of button for cancelling save
+#: src/app-window.vala:1612
+msgid "Cancel"
+msgstr "Cancel·la"
+
 #. Message to indicate a Brother scanner has been detected
-#: src/app-window.vala:1357
+#: src/drivers-dialog.vala:76
 msgid "You appear to have a Brother scanner."
 msgstr "Pareix que teniu un escàner Brother."
 
 #. Instructions on how to install Brother scanner drivers
-#: src/app-window.vala:1359
+#: src/drivers-dialog.vala:78
 msgid ""
-"Drivers for this are available on the <a href=\"http://support.brother.com"
-"\">Brother website</a>."
+"Drivers for this are available on the <a href=\"http://"
+"support.brother.com\">Brother website</a>."
 msgstr ""
-"Hi ha controladors disponibles a la <a href=\"http://support.brother.com"
-"\">pàgina web de Brother</a>."
+"Hi ha controladors disponibles a la <a href=\"http://"
+"support.brother.com\">pàgina web de Brother</a>."
+
+#. Message to indicate a Canon Pixma scanner has been detected
+#: src/drivers-dialog.vala:82
+msgid ""
+"You appear to have a Canon scanner, which is supported by the <a "
+"href=\"http://www.sane-project.org/man/sane-pixma.5.html\">Pixma SANE "
+"backend</a>."
+msgstr ""
+
+#. Instructions on how to resolve issue with SANE scanner drivers
+#: src/drivers-dialog.vala:84
+msgid ""
+"Please check if your <a href=\"http://www.sane-project.org/sane-supported-"
+"devices.html\">scanner is supported by SANE</a>, otherwise report the issue "
+"to the <a href=\"https://alioth-lists.debian.net/cgi-bin/mailman/listinfo/"
+"sane-devel\">SANE mailing list</a>."
+msgstr ""
 
 #. Message to indicate a Samsung scanner has been detected
-#: src/app-window.vala:1363
+#: src/drivers-dialog.vala:88
 msgid "You appear to have a Samsung scanner."
 msgstr "Pareix que teniu un escàner Samsung."
 
-#. Instructions on how to install Samsung scanner drivers
-#: src/app-window.vala:1365
+#. Instructions on how to install Samsung scanner drivers.
+#. Because HP acquired Samsung's global printing business in 2017, the support is made on HP site.
+#: src/drivers-dialog.vala:91
+#, fuzzy
 msgid ""
-"Drivers for this are available on the <a href=\"http://samsung.com/support"
-"\">Samsung website</a>."
+"Drivers for this are available on the <a href=\"https://support.hp.com\">HP "
+"website</a> (HP acquired Samsung's printing business)."
 msgstr ""
-"Hi ha controladors disponibles a la <a href=\"http://samsung.com/support"
-"\">pàgina web de Samsung</a>."
+"Hi ha controladors disponibles a la <a href=\"http://samsung.com/"
+"support\">pàgina web d'Epson</a>."
 
 #. Message to indicate a HP scanner has been detected
-#: src/app-window.vala:1369
+#: src/drivers-dialog.vala:96
 msgid "You appear to have an HP scanner."
 msgstr "Pareix que teniu un escàner HP."
 
+#. Instructions on how to install HP scanner drivers.
+#. smfp is rebranded and slightly modified Samsung devices,
+#. for example: HP Laser MFP 135a is rebranded Samsung Xpress SL-M2070.
+#. It require custom drivers, not available in hpaio package
+#: src/drivers-dialog.vala:104
+#, fuzzy
+msgid ""
+"Drivers for this are available on the <a href=\"https://support.hp.com\">HP "
+"website</a>."
+msgstr ""
+"Hi ha controladors disponibles a la <a href=\"http://samsung.com/"
+"support\">pàgina web d'Epson</a>."
+
 #. Message to indicate an Epson scanner has been detected
-#: src/app-window.vala:1374
+#: src/drivers-dialog.vala:108
 msgid "You appear to have an Epson scanner."
 msgstr "Pareix que teniu un escàner Epson."
 
 #. Instructions on how to install Epson scanner drivers
-#: src/app-window.vala:1376
+#: src/drivers-dialog.vala:110
 msgid ""
-"Drivers for this are available on the <a href=\"http://support.epson.com"
-"\">Epson website</a>."
+"Drivers for this are available on the <a href=\"http://"
+"support.epson.com\">Epson website</a>."
 msgstr ""
-"Hi ha controladors disponibles a la <a href=\"http://samsung.com/support"
-"\">pàgina web d'Epson</a>."
+"Hi ha controladors disponibles a la <a href=\"http://samsung.com/"
+"support\">pàgina web d'Epson</a>."
 
-#. Title of dialog giving instructions on how to install drivers
-#: src/app-window.vala:1380
-msgid "Install drivers"
-msgstr "Instal·la els controladors"
+#. Message to indicate a Lexmark scanner has been detected
+#: src/drivers-dialog.vala:114
+#, fuzzy
+msgid "You appear to have a Lexmark scanner."
+msgstr "Pareix que teniu un escàner Brother."
 
-#. Message in driver install dialog
-#: src/app-window.vala:1411
-msgid "Once installed you will need to restart Simple Scan."
-msgstr "Un cop instal·lat haureu de reiniciar l'Escaneig senzill."
+#. Instructions on how to install Lexmark scanner drivers
+#: src/drivers-dialog.vala:116
+#, fuzzy
+msgid ""
+"Drivers for this are available on the <a href=\"http://"
+"support.lexmark.com\">Lexmark website</a>."
+msgstr ""
+"Hi ha controladors disponibles a la <a href=\"http://"
+"support.brother.com\">pàgina web de Brother</a>."
 
 #. Label shown while installing drivers
-#: src/app-window.vala:1423
+#: src/drivers-dialog.vala:130
 msgid "Installing drivers…"
 msgstr "S'estan instal·lant els controladors…"
 
 #. Label shown once drivers successfully installed
-#: src/app-window.vala:1431
+#: src/drivers-dialog.vala:135
 msgid "Drivers installed successfully!"
 msgstr "La instal·lació dels controladors ha estat reeixida!"
 
 #. Label shown if failed to install drivers
-#: src/app-window.vala:1441
+#: src/drivers-dialog.vala:145
 #, c-format
 msgid "Failed to install drivers (error code %d)."
 msgstr "Ha fallat la instal·lació dels controladors (codi d'error %d)."
 
 #. Label shown if failed to install drivers
-#: src/app-window.vala:1447
+#: src/drivers-dialog.vala:152
 msgid "Failed to install drivers."
 msgstr "No s'han pogut instal·lar els controladors."
 
+#: src/drivers-dialog.vala:161
+#, fuzzy
+msgid "Once installed you will need to restart this app."
+msgstr "Un cop instal·lat haureu de reiniciar l'Escaneig senzill."
+
 #. Label shown to prompt user to install packages (when PackageKit not available)
-#: src/app-window.vala:1454
+#: src/drivers-dialog.vala:176
 #, c-format
 msgid "You need to install the %s package."
 msgid_plural "You need to install the %s packages."
 msgstr[0] "Heu d'instal·lar el paquet %s."
 msgstr[1] "Heu d'instal·lar els paquets %s."
 
-#. Title of preferences dialog
-#: src/app-window.vala:1568 src/app-window.vala:1591
-#: src/preferences-dialog.ui:53
-msgid "Preferences"
-msgstr "Preferències"
-
-#: src/app-window.vala:1572
-msgid "Keyboard Shortcuts"
-msgstr "Dreceres de teclat"
-
-#: src/app-window.vala:1573
-msgid "Help"
-msgstr "Ajuda"
-
-#: src/app-window.vala:1574
-msgid "About"
-msgstr "Quant a"
-
-#: src/app-window.vala:1575
-msgid "Quit"
-msgstr "Ix"
-
-#: src/app-window.vala:1589
-msgid "Email"
-msgstr "Correu electrònic"
-
-#. Populate ActionBar (not supported in Glade)
-#. https://bugzilla.gnome.org/show_bug.cgi?id=769966
-#. Label on new document button
-#: src/app-window.vala:1599
-msgid "Start Again…"
-msgstr "Comença de nou…"
-
-#. Tooltip for rotate left (counter-clockwise) button
-#: src/app-window.vala:1616
-msgid "Rotate the page to the left (counter-clockwise)"
-msgstr "Gireu la pàgina cap a l'esquerra (en sentit antihorari)"
-
-#. Tooltip for rotate right (clockwise) button
-#: src/app-window.vala:1623
-msgid "Rotate the page to the right (clockwise)"
-msgstr "Gireu la pàgina cap a la dreta (en sentit horari)"
-
-#. Tooltip for crop button
-#: src/app-window.vala:1633
-msgid "Crop the selected page"
-msgstr "Escapça la pàgina seleccionada"
-
-#. Tooltip for delete button
-#: src/app-window.vala:1649
-msgid "Delete the selected page"
-msgstr "Suprimeix la pàgina seleccionada"
-
-#. Text of button for cancelling save
-#: src/app-window.vala:1814
-msgid "Cancel"
-msgstr "Cancel·la"
-
-#. Button to submit authorization dialog
-#: src/authorize-dialog.ui:25
-msgid "_Authorize"
-msgstr "_Autoritza"
-
-#. Label beside username entry
-#: src/authorize-dialog.ui:99
-msgid "_Username for resource:"
-msgstr "_Nom d'usuari del recurs:"
-
-#. Label beside password entry
-#: src/authorize-dialog.ui:112
-msgid "_Password:"
-msgstr "_Contrasenya:"
-
-#: src/book.vala:331 src/book.vala:337
-#, c-format
-msgid "Unable to encode page %i"
-msgstr "No s'ha pogut codificar la pàgina %i"
-
-#: src/help-overlay.ui:12
-msgctxt "shortcut window"
-msgid "Scanning"
-msgstr "Escaneig"
-
-#: src/help-overlay.ui:17
-msgctxt "shortcut window"
-msgid "Scan a single page"
-msgstr "Escaneja una sola pàgina"
-
-#: src/help-overlay.ui:24
-msgctxt "shortcut window"
-msgid "Scan all pages from document feeder"
-msgstr "Escaneja totes les pàgines des de l'alimentador"
-
-#: src/help-overlay.ui:31
-msgctxt "shortcut window"
-msgid "Scan continuously from a flatbed scanner"
-msgstr "Escaneja contínuament des d'un escàner pla"
-
-#: src/help-overlay.ui:38
-msgctxt "shortcut window"
-msgid "Stop scan in progress"
-msgstr "Atura l'escaneig en curs"
-
-#: src/help-overlay.ui:46
-msgctxt "shortcut window"
-msgid "Document Modification"
-msgstr "Modificació del document"
-
-#: src/help-overlay.ui:51
-msgctxt "shortcut window"
-msgid "Move page left"
-msgstr "Mou a l'esquerra"
-
-#: src/help-overlay.ui:58
-msgctxt "shortcut window"
-msgid "Move page right"
-msgstr "Mou a la dreta"
-
-#: src/help-overlay.ui:65
-msgctxt "shortcut window"
-msgid "Rotate page to the left (anti-clockwise)"
-msgstr "Gireu la pàgina cap a l'esquerra (en sentit antihorari)"
-
-#: src/help-overlay.ui:72
-msgctxt "shortcut window"
-msgid "Rotate page to the right (clockwise)"
-msgstr "Gireu la pàgina cap a la dreta (en sentit horari)"
-
-#: src/help-overlay.ui:79
-msgctxt "shortcut window"
-msgid "Delete page"
-msgstr "Suprimeix la pàgina"
-
-#: src/help-overlay.ui:87
-msgctxt "shortcut window"
-msgid "Document Management"
-msgstr "Gestió de documents"
-
-#: src/help-overlay.ui:92
-msgctxt "shortcut window"
-msgid "Start new document"
-msgstr "Comença un document nou"
-
-#: src/help-overlay.ui:99
-msgctxt "shortcut window"
-msgid "Save scanned document"
-msgstr "Guarda el document escanejat"
-
-#: src/help-overlay.ui:106
-msgctxt "shortcut window"
-msgid "Email scanned document"
-msgstr "Envia per correu el document escanejat"
-
-#: src/help-overlay.ui:113
-msgctxt "shortcut window"
-msgid "Print scanned document"
-msgstr "Imprimeix el document escanejat"
-
-#: src/help-overlay.ui:120
-msgctxt "shortcut window"
-msgid "Copy current page to clipboard"
-msgstr "Copia la pàgina actual al porta-retalls"
-
-#. Label beside scan source combo box
-#: src/preferences-dialog.ui:113
-msgid "_Scanner"
-msgstr "_Escàner"
-
-#. Label beside scan side combo box
-#: src/preferences-dialog.ui:143
-msgid "Scan Sides"
-msgstr "Cares a escanejar"
-
-#. Label beside page size combo box
-#: src/preferences-dialog.ui:160
-msgid "Page Size"
-msgstr "Mida de la pàgina"
-
-#. Preferences Dialog: Toggle button to select scanning on front side of a page
-#: src/preferences-dialog.ui:191
-msgid "Front"
-msgstr "Anvers de la pàgina"
-
-#. Preferences Dialog: Toggle button to select scanning on the back side of a page
-#: src/preferences-dialog.ui:206
-msgid "Back"
-msgstr "Revers de la pàgina"
-
-#. Preferences Dialog: Toggle button to select scanning on both sides of a page
-#: src/preferences-dialog.ui:221
-msgid "Both"
-msgstr "Ambdues"
-
-#. Label beside page delay scale
-#: src/preferences-dialog.ui:260
-msgid "Delay"
-msgstr "Espera"
-
-#. Preferences dialog: Label above settings for scanning multiple pages from a flatbed
-#: src/preferences-dialog.ui:276
-msgid "Multiple pages from flatbed"
-msgstr "Múltiples pàgines des d'un escàner pla"
-
-#. Preferences Dialog: Toggle button to select scanning on front side of a page
-#: src/preferences-dialog.ui:295
-msgid "3"
-msgstr "3"
-
-#. Preferences Dialog: Toggle button to select scanning on front side of a page
-#: src/preferences-dialog.ui:310
-msgid "5"
-msgstr "5"
-
-#. Preferences Dialog: Toggle button to select scanning on front side of a page
-#: src/preferences-dialog.ui:326
-msgid "7"
-msgstr "7"
-
-#. Preferences Dialog: Toggle button to select scanning on front side of a page
-#: src/preferences-dialog.ui:342
-msgid "10"
-msgstr "10"
-
-#. Preferences Dialog: Toggle button to select scanning on front side of a page
-#: src/preferences-dialog.ui:358
-msgid "15"
-msgstr "15"
-
-#. Label after page delay radio buttons
-#: src/preferences-dialog.ui:385
-msgid "Seconds"
-msgstr "Segons"
-
-#. Preferences Dialog: Tab label for scanning settings
-#: src/preferences-dialog.ui:413
-msgid "Scanning"
-msgstr "S'està escanejant"
-
-#. Label beside scan source combo box
-#: src/preferences-dialog.ui:436
-msgid "_Text Resolution"
-msgstr "_Resolució de text"
-
-#. Label beside scan source combo box
-#: src/preferences-dialog.ui:452
-msgid "_Photo Resolution"
-msgstr "_Resolució fotogràfica"
-
-#. Label beside brightness scale
-#: src/preferences-dialog.ui:505
-msgid "Brightness"
-msgstr "Brillantor"
-
-#. Label beside contrast scale
-#: src/preferences-dialog.ui:521
-msgid "Contrast"
-msgstr "Contrast"
-
-#. Preferences Dialog: Tab for quality settings
-#: src/preferences-dialog.ui:576
-msgid "Quality"
-msgstr "Qualitat"
-
 #. Combo box value for automatic paper size
-#: src/preferences-dialog.vala:77
+#: src/preferences-dialog.vala:113
 msgid "Automatic"
 msgstr "Automàtic"
 
-#: src/preferences-dialog.vala:116
+#: src/preferences-dialog.vala:162
 msgid "Darker"
 msgstr "Més fosc"
 
-#: src/preferences-dialog.vala:118
+#: src/preferences-dialog.vala:164
 msgid "Lighter"
 msgstr "Més clar"
 
-#: src/preferences-dialog.vala:126
+#: src/preferences-dialog.vala:172
 msgid "Less"
 msgstr "Menys"
 
-#: src/preferences-dialog.vala:128
+#: src/preferences-dialog.vala:174
 msgid "More"
 msgstr "Més"
 
+#: src/preferences-dialog.vala:181
+#, fuzzy
+msgid "Minimum size"
+msgstr "Mínim"
+
+#: src/preferences-dialog.vala:185
+msgid "Full detail"
+msgstr ""
+
 #. Preferences dialog: Label for default resolution in resolution list
-#: src/preferences-dialog.vala:440
+#: src/preferences-dialog.vala:372
 #, c-format
 msgid "%d dpi (default)"
 msgstr "%d ppp (predeterminat)"
 
 #. Preferences dialog: Label for minimum resolution in resolution list
-#: src/preferences-dialog.vala:443
+#: src/preferences-dialog.vala:375
 #, c-format
 msgid "%d dpi (draft)"
 msgstr "%d ppp (esborrany)"
 
 #. Preferences dialog: Label for maximum resolution in resolution list
-#: src/preferences-dialog.vala:446
+#: src/preferences-dialog.vala:378
 #, c-format
 msgid "%d dpi (high resolution)"
 msgstr "%d ppp (alta resolució)"
 
 #. Preferences dialog: Label for resolution value in resolution list (dpi = dots per inch)
-#: src/preferences-dialog.vala:449
+#: src/preferences-dialog.vala:381
 #, c-format
 msgid "%d dpi"
 msgstr "%d ppp"
 
 #. Error displayed when no scanners to scan with
-#: src/scanner.vala:844
+#: src/scanner.vala:904
 msgid "No scanners available.  Please connect a scanner."
 msgstr "No hi ha cap escàner disponible. Connecteu-ne un."
 
 #. Error displayed when cannot connect to scanner
-#: src/scanner.vala:874
+#: src/scanner.vala:934
 msgid "Unable to connect to scanner"
 msgstr "No s'ha pogut connectar a l'escàner"
 
+#. Error displayed when no documents at the start of scanning
+#: src/scanner.vala:1379 src/scanner.vala:1514
+msgid "Document feeder empty"
+msgstr ""
+
+#. Out of memory error message with help instruction.
+#. Message written in Pango text markup language,
+#. A carriage return makes a line break, <tt> tag makes a monospace font
+#: src/scanner.vala:1388
+msgid ""
+"Insufficient memory to perform scan.\n"
+"Try to decrease <tt>Resolution</tt> or <tt>Page Size</tt> in "
+"<tt>Preferences</tt> menu. For some scanners when scanning in high "
+"resolution, the scan size is restricted."
+msgstr ""
+
 #. Error display when unable to start scan
-#: src/scanner.vala:1227
+#: src/scanner.vala:1401
 msgid "Unable to start scan"
 msgstr "No s'ha pogut iniciar l'escaneig"
 
 #. Error displayed when communication with scanner broken
-#: src/scanner.vala:1240 src/scanner.vala:1340
+#: src/scanner.vala:1414 src/scanner.vala:1524
 msgid "Error communicating with scanner"
 msgstr "S'ha produït un error en comunicar-se amb l'escàner"
 
@@ -1014,32 +1374,176 @@ msgid "Print debugging messages"
 msgstr "Mostra els missatges de depuració"
 
 #: src/simple-scan.vala:26
-msgid "Fix PDF files generated with older versions of Simple Scan"
+#, fuzzy
+msgid "Fix PDF files generated with older versions of this app"
 msgstr ""
 "Arregla els fitxers PDF generats amb versions anteriors de l'Escaneig senzill"
 
 #. Title of error dialog when scan failed
-#: src/simple-scan.vala:392
+#: src/simple-scan.vala:1766
 msgid "Failed to scan"
 msgstr "Ha fallat l'escaneig"
 
 #. Attempt to inhibit the screensaver when scanning
-#: src/simple-scan.vala:407
+#: src/simple-scan.vala:1781
 msgid "Scan in progress"
 msgstr "S'està escanejant"
 
 #. Arguments and description for --help text
-#: src/simple-scan.vala:584
+#: src/simple-scan.vala:1965
 msgid "[DEVICE…] — Scanning utility"
 msgstr "[DISPOSITIU…] - Utilitat d'escaneig"
 
 #. Text printed out when an unknown command-line argument provided
-#: src/simple-scan.vala:595
+#: src/simple-scan.vala:1975
 #, c-format
 msgid "Run “%s --help” to see a full list of available command line options."
 msgstr ""
 "Executeu «%s --help» per veure la llista completa d'opcions disponibles de "
 "la línia d'ordes."
+
+#~ msgid "Resolution for photo scans"
+#~ msgstr "Resolució per l'escaneig de fotos"
+
+#~ msgid "The resolution in dots-per-inch to use when scanning photos."
+#~ msgstr "La resolució en punts per polzada quan s'escanegin fotos."
+
+#~ msgid "Simple Scan"
+#~ msgstr "Escaneig senzill"
+
+#~ msgid "Scan Documents"
+#~ msgstr "Escanegeu documents"
+
+#~ msgid "scanner"
+#~ msgstr "scanner"
+
+#~ msgid "Photo"
+#~ msgstr "Foto"
+
+#~ msgid "_Document"
+#~ msgstr "_Document"
+
+#~ msgid "Sc_an"
+#~ msgstr "Esc_aneja"
+
+#~ msgid "_Stop Scan"
+#~ msgstr "_Atura l'escaneig"
+
+#~ msgid "_Page"
+#~ msgstr "_Pàgina"
+
+#~ msgid "_Contents"
+#~ msgstr "C_ontingut"
+
+#~ msgid "Scan a single page from the scanner"
+#~ msgstr "Escaneja una sola pàgina de l'escàner"
+
+#~ msgid "Save document to a file"
+#~ msgstr "Guarda el document en un fitxer"
+
+#~ msgid "Save"
+#~ msgstr "Guarda"
+
+#~ msgid "Stop the current scan"
+#~ msgstr "Atura l'escaneig actual"
+
+#~ msgid "Image Files"
+#~ msgstr "Fitxers d'imatge"
+
+#~ msgid "File format:"
+#~ msgstr "Format del fitxer:"
+
+#~ msgid "Unable to open image preview application"
+#~ msgstr "No s'ha pogut obrir l'aplicació de previsualització d'imatges"
+
+#~ msgid "Keep unchanged"
+#~ msgstr "Mantingues sense canvi"
+
+#~ msgid "Unable to open help file"
+#~ msgstr "No s'ha pogut obrir el fitxer d'ajuda"
+
+#~ msgid ""
+#~ "This program is free software: you can redistribute it and/or modify\n"
+#~ "it under the terms of the GNU General Public License as published by\n"
+#~ "the Free Software Foundation, either version 3 of the License, or\n"
+#~ "(at your option) any later version.\n"
+#~ "\n"
+#~ "This program is distributed in the hope that it will be useful,\n"
+#~ "but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+#~ "GNU General Public License for more details.\n"
+#~ "\n"
+#~ "You should have received a copy of the GNU General Public License\n"
+#~ "along with this program.  If not, see <http://www.gnu.org/licenses/>."
+#~ msgstr ""
+#~ "Este programa és programari lliure: podeu redistribuir-lo i/o modificar-"
+#~ "lo\n"
+#~ "sota els termes de la Llicència Pública General GNU (GNU GPL) segons "
+#~ "publica la \n"
+#~ "Fundació de Programari Lliure, qualsevol versió 3 de la Llicència, o \n"
+#~ "(si ho trieu) qualsevol versió més recent. \n"
+#~ "\n"
+#~ "Este programa és distribuït en l'esperança que serà útil, \n"
+#~ "però SENSE CAP GARANTIA; fins i tot sense la garantia implicada de \n"
+#~ "MERCANDABILITAT o ADEQUAT PER UN PROPÒSIT PARTICULAR.\n"
+#~ "Vegeu la Llicència Pública General GNU (GNU GPL) per més detalls. \n"
+#~ "\n"
+#~ "Hauríeu d'haver rebut una còpia de la Llicència Pública General GNU (GNU "
+#~ "GPL)\n"
+#~ "juntament amb este programa. Si no, mireu <http://www.gnu.org/licenses/>."
+
+#~ msgid "About Simple Scan"
+#~ msgstr "Quant a l'Escaneig senzill"
+
+#~ msgid "Simple document scanning tool"
+#~ msgstr "Eina senzilla d'escaneig de documents"
+
+#~ msgid ""
+#~ "Drivers for this are available on the <a href=\"http://samsung.com/"
+#~ "support\">Samsung website</a>."
+#~ msgstr ""
+#~ "Hi ha controladors disponibles a la <a href=\"http://samsung.com/"
+#~ "support\">pàgina web de Samsung</a>."
+
+#~ msgid "Help"
+#~ msgstr "Ajuda"
+
+#~ msgid "About"
+#~ msgstr "Quant a"
+
+#~ msgid "Email"
+#~ msgstr "Correu electrònic"
+
+#~ msgid "Start Again…"
+#~ msgstr "Comença de nou…"
+
+#~ msgid "Rotate the page to the right (clockwise)"
+#~ msgstr "Gireu la pàgina cap a la dreta (en sentit horari)"
+
+#, c-format
+#~ msgid "Unable to encode page %i"
+#~ msgstr "No s'ha pogut codificar la pàgina %i"
+
+#~ msgid "_Scanner"
+#~ msgstr "_Escàner"
+
+#~ msgid "Delay"
+#~ msgstr "Espera"
+
+#~ msgid "Multiple pages from flatbed"
+#~ msgstr "Múltiples pàgines des d'un escàner pla"
+
+#~ msgid "5"
+#~ msgstr "5"
+
+#~ msgid "7"
+#~ msgstr "7"
+
+#~ msgid "Seconds"
+#~ msgstr "Segons"
+
+#~ msgid "_Photo Resolution"
+#~ msgstr "_Resolució fotogràfica"
 
 #~ msgid "Front and Back"
 #~ msgstr "Ambdues cares"
@@ -1059,9 +1563,6 @@ msgstr ""
 #~ msgid "Scan S_ource:"
 #~ msgstr "Font d'_escaneig:"
 
-#~ msgid "New Document"
-#~ msgstr "Document nou"
-
 #~ msgid "Document"
 #~ msgstr "Document"
 
@@ -1073,9 +1574,6 @@ msgstr ""
 
 #~ msgid "_Install Drivers"
 #~ msgstr "_Instal·la els controladors"
-
-#~ msgid "Minimum"
-#~ msgstr "Mínim"
 
 #~ msgid "Maximum"
 #~ msgstr "Màxim"
@@ -1133,8 +1631,8 @@ msgstr ""
 #~ "The page side to scan. It can be one of the following: 'both' 'front' "
 #~ "'back'"
 #~ msgstr ""
-#~ "El costat de la pàgina a escanejar. Pot ser un dels següents: "
-#~ "«both» (ambdós), «front» (frontal) o «back» (dorsal)"
+#~ "El costat de la pàgina a escanejar. Pot ser un dels següents: «both» "
+#~ "(ambdós), «front» (frontal) o «back» (dorsal)"
 
 #~ msgid ""
 #~ "The direction of the scanner across the scanned page. It can be one of "

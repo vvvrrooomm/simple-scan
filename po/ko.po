@@ -7,8 +7,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: simple-scan\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/simple-scan/issues\n"
-"POT-Creation-Date: 2025-09-06 08:34+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-08 15:21+0100\n"
 "PO-Revision-Date: 2025-09-06 20:32+0900\n"
 "Last-Translator: DaeHyun Sung <sungdh86+git@gmail.com>\n"
 "Language-Team: GNOME Korea <gnome-kr@googlegroups.com>\n"
@@ -23,7 +23,7 @@ msgstr ""
 #. Title of scan window
 #: data/org.gnome.SimpleScan.desktop.in:2
 #: data/org.gnome.SimpleScan.metainfo.xml.in:6 data/ui/app-window.ui:138
-#: src/app-window.vala:1253
+#: src/app-window.vala:1283
 msgid "Document Scanner"
 msgstr "문서 스캐너"
 
@@ -213,8 +213,245 @@ msgstr ""
 
 #. developer_name tag deprecated with Appstream 1.0
 #: data/org.gnome.SimpleScan.metainfo.xml.in:44
+#: data/org.gnome.SimpleScan.metainfo.xml.in:46
 msgid "The GNOME Project"
 msgstr "그놈 프로젝트"
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:52
+msgid "Fix horizontal scrollbar."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:53
+msgid ""
+"Continue batch flatbed scans when SANE returns NO_DOCS after first page."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:54
+msgid "Change component type to \"desktop-application\"."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:55
+msgid "Rename appdata to metainfo."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:56
+msgid "Run postprocessing after save and display errors separately."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:57
+msgid "Move postprocessing to its own function."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:58
+msgid "Fixed matching saved scanner after finishing scanners discovery."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:59
+msgid "Add numerical measure for brightness and contrast."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:60
+#: data/org.gnome.SimpleScan.metainfo.xml.in:76
+#: data/org.gnome.SimpleScan.metainfo.xml.in:95
+#: data/org.gnome.SimpleScan.metainfo.xml.in:102
+#: data/org.gnome.SimpleScan.metainfo.xml.in:110
+#: data/org.gnome.SimpleScan.metainfo.xml.in:126
+#: data/org.gnome.SimpleScan.metainfo.xml.in:135
+#: data/org.gnome.SimpleScan.metainfo.xml.in:143
+#: data/org.gnome.SimpleScan.metainfo.xml.in:149
+#: data/org.gnome.SimpleScan.metainfo.xml.in:156
+#: data/org.gnome.SimpleScan.metainfo.xml.in:184
+msgid "Updated translations."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:67
+msgid "Always tag JPEG-compressed PDF output as 8-bit RGB."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:68
+msgid "Use \"view-more-symbolic\" for the \"Scan Options\" button icon."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:69
+#, fuzzy
+msgid "Add a test if the post-processing script path is empty."
+msgstr "후처리 스크립트에 대한 추가 인수."
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:70
+msgid "Fix the docker image name of the Arch Linux Distribution."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:71
+#, fuzzy
+msgid "Update Ubuntu documentation."
+msgstr "현재 문서를 저장하시겠습니까?"
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:72
+msgid "metainfo: Fix wrong developer id."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:73
+msgid "Correct issue tracker URL."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:74
+msgid "Update minimum Meson version to 0.46."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:75
+msgid "Use RDNN app ID."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:83
+msgid "Switch to GTK4 and libadwaita"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:84
+msgid "Implement redesign"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:85
+msgid "Updated translations"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:92
+msgid ""
+"Add shortcut for Preferences (Ctrl+comma: Opens the preferences window)."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:93
+msgid ""
+"Add buttons to change orientation of even/odd pages - usecase for Reversing "
+"Automatic Document Feeder (RADF) scanners."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:94
+msgid "Fix image size after cropping."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:109
+msgid "Clarify project license."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:117
+msgid "Skip virtual devices when detecting scanners."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:118
+#, fuzzy
+msgid "Add support for postprocessing scripts."
+msgstr "후처리 스크립트에 대한 추가 인수."
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:119
+msgid ""
+"Save Window state to user's .config folder instead of user's .cache folder."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:120
+msgid "Updates 'About' dialog to match with other GNOME apps."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:121
+msgid "Delete autosave records after creating new document [#278]."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:122
+msgid "Fix replacing underscore with space."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:123
+msgid "Fix autosave of Page Side property [#273]"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:124
+msgid "Add the device name to the label if there are several identical models."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:125
+msgid "Fix incorrect scan button tooltips."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:133
+msgid "Add duplex scanning support for Canon DR-C240."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:134
+msgid "Add missing centered ADF source option from Brother driver."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:142
+msgid "Fix automatic size detection on Brother scanners."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:163
+msgid ""
+"This is an unstable release in the 40 development series, with the following "
+"changes:"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:168
+msgid "Don't repeat vendor name in the device name"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:169
+msgid "GNOME 40 consistency updates"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:170
+msgid "Fix crop size after decreasing page size"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:171
+msgid "UI fixes: change crop icon, improve layout of buttons"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:172
+msgid "Add redetect button to device list"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:173
+msgid "Add new resolution 200 DPI"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:174
+#, fuzzy
+msgid "Add zero second delay for Multiple Pages from FlatBed"
+msgstr "평판스캐너에서 여러 장 스캔(_M)"
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:175
+msgid "Display an error, when no documents found in the feeder"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:176
+msgid "Rename 'Start again' button to 'New document'"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:177
+msgid "Fix crash on lexmark backend"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:179
+#: data/org.gnome.SimpleScan.metainfo.xml.in:206
+msgid "This release also updates translations."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:191
+msgid "First stable release for GNOME 3.38, with the updated translations."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:198
+msgid ""
+"This is an unstable release in the 3.37 development series, with the "
+"following improvements:"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:203
+msgid "Display error message if simple-scan is unable to open simple-scan.log"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:204
+msgid "Fix scanning on Epson devices, when Automatic Page Size is enabled"
+msgstr ""
 
 #. Menu item to rotate page to left (anti-clockwise)
 #: data/ui/app-window.ui:8
@@ -344,28 +581,33 @@ msgstr "주 메뉴"
 msgid "Export"
 msgstr "내보내기"
 
+#: data/ui/app-window.ui:236
+#, fuzzy
+msgid "Reorder Pages…"
+msgstr "페이지 다시 정렬(_R)…"
+
 #. Tooltip for stop button
-#: data/ui/app-window.ui:282
+#: data/ui/app-window.ui:291
 msgid "Refresh Device List"
 msgstr "장치 목록 새로고침"
 
-#: data/ui/app-window.ui:312
+#: data/ui/app-window.ui:321
 msgid "New Document"
 msgstr "새 문서"
 
-#: data/ui/app-window.ui:326
+#: data/ui/app-window.ui:335
 msgid "Rotate Left (counter-clockwise)"
 msgstr "왼쪽으로 회전 (시계 반대 방향)"
 
-#: data/ui/app-window.ui:334
+#: data/ui/app-window.ui:343
 msgid "Rotate Right (clockwise)"
 msgstr "오른쪽으로 회전 (시계 방향)"
 
-#: data/ui/app-window.ui:342
+#: data/ui/app-window.ui:351
 msgid "Crop Selected Page"
 msgstr "선택한 페이지 자르기"
 
-#: data/ui/app-window.ui:350
+#: data/ui/app-window.ui:359
 msgid "Delete Selected Page"
 msgstr "선택한 페이지 삭제"
 
@@ -377,8 +619,8 @@ msgstr "리소스에 대한 사용자 이름(_U)"
 msgid "_Password"
 msgstr "암호(_P)"
 
-#: data/ui/authorize-dialog.ui:53 src/app-window.vala:532
-#: src/app-window.vala:673
+#: data/ui/authorize-dialog.ui:53 src/app-window.vala:535
+#: src/app-window.vala:676
 msgid "_Cancel"
 msgstr "취소(_C)"
 
@@ -655,33 +897,33 @@ msgstr "짝수 페이지를 거꾸로 뒤집기"
 msgid "Reverse"
 msgstr "역순"
 
-#: src/app-window.vala:205
+#: src/app-window.vala:211
 msgid "_Close"
 msgstr "닫기(_C)"
 
 #. Label in authorization dialog.  “%s” is replaced with the name of the resource requesting authorization
-#: src/app-window.vala:213
+#: src/app-window.vala:219
 #, c-format
 msgid "Username and password required to access “%s”"
 msgstr "“%s”에 접근하려면 사용자 이름과 암호가 필요합니다"
 
 #. Label shown when searching for scanners
-#: src/app-window.vala:226
+#: src/app-window.vala:232
 msgid "Searching for Scanners…"
 msgstr "스캐너 검색 중…"
 
 #. Label shown when detected a scanner
-#: src/app-window.vala:234
+#: src/app-window.vala:240
 msgid "Ready to Scan"
 msgstr "스캔 준비"
 
 #. Warning displayed when no drivers are installed but a compatible scanner is detected
-#: src/app-window.vala:244
+#: src/app-window.vala:250
 msgid "Additional Software Needed"
 msgstr "추가 소프트웨어 필요"
 
 #. Instructions to install driver software
-#: src/app-window.vala:246
+#: src/app-window.vala:252
 msgid ""
 "You need to <a href=\"install-firmware\">install driver software</a> for "
 "your scanner"
@@ -690,118 +932,118 @@ msgstr ""
 "이버를 설치해야 합니다"
 
 #. Warning displayed when no scanners are detected
-#: src/app-window.vala:253
+#: src/app-window.vala:259
 msgid "No Scanners Detected"
 msgstr "감지된 스캐너 없음"
 
 #. Hint to user on why there are no scanners detected
-#: src/app-window.vala:255
+#: src/app-window.vala:261
 msgid "Please check your scanner is connected and powered on"
 msgstr "스캐너와 연결되어있는지, 전원이 켜져 있는지 확인하십시오"
 
 #. Contents of dialog that shows if autosaved book should be loaded.
-#: src/app-window.vala:304
+#: src/app-window.vala:310
 msgid "An autosaved book exists. Do you want to open it?"
 msgstr "자동저장된 스캔물이 존재합니다. 파일을 바꾸겠습니까?"
 
-#: src/app-window.vala:306
+#: src/app-window.vala:312
 msgid "_No"
 msgstr "아니요(_N)"
 
-#: src/app-window.vala:307
+#: src/app-window.vala:313
 msgid "_Yes"
 msgstr "예(_Y)"
 
-#: src/app-window.vala:386
+#: src/app-window.vala:392
 msgid "Save As…"
 msgstr "다른 이름으로 저장…"
 
-#: src/app-window.vala:388 src/app-window.vala:674
+#: src/app-window.vala:394 src/app-window.vala:677
 msgid "_Save"
 msgstr "저장(_S)"
 
 #. Default filename to use when saving document.
 #. To that filename the extension will be added, eg. "Scanned Document.pdf"
-#: src/app-window.vala:404
+#: src/app-window.vala:407
 msgid "Scanned Document"
 msgstr "스캔한 문서"
 
-#: src/app-window.vala:410
+#: src/app-window.vala:413
 msgid "PDF (multi-page document)"
 msgstr "PDF (여러 페이지 문서)"
 
-#: src/app-window.vala:416
+#: src/app-window.vala:419
 msgid "JPEG (compressed)"
 msgstr "JPEG (압축된)"
 
-#: src/app-window.vala:423
+#: src/app-window.vala:426
 msgid "PNG (lossless)"
 msgstr "PNG (무손실)"
 
-#: src/app-window.vala:429
+#: src/app-window.vala:432
 msgid "WebP (compressed)"
 msgstr "WebP (압축된)"
 
-#: src/app-window.vala:435
+#: src/app-window.vala:438
 msgid "All Files"
 msgstr "모든 파일"
 
-#: src/app-window.vala:526
+#: src/app-window.vala:529
 #, c-format
 msgid "A file named “%s” already exists.  Do you want to replace it?"
 msgstr "이미 “%s”(으)로 된 파일 이름이 존재합니다. 파일을 바꾸겠습니까?"
 
-#: src/app-window.vala:533
+#: src/app-window.vala:536
 msgid "_Replace"
 msgstr "바꾸기(_R)"
 
-#: src/app-window.vala:620
+#: src/app-window.vala:623
 msgid "Saving"
 msgstr "저장중"
 
 #. Title of error dialog when save failed
-#: src/app-window.vala:638
+#: src/app-window.vala:641
 msgid "Failed to save file"
 msgstr "파일 저장 실패"
 
 #. Title of error dialog when postprocessing failed
-#: src/app-window.vala:655
+#: src/app-window.vala:658
 msgid "Failed to run postprocessing"
 msgstr "후처리 실행 실패"
 
-#: src/app-window.vala:670
+#: src/app-window.vala:673
 msgid "If you don’t save, changes will be permanently lost."
 msgstr "저장하지 않으면 바뀐 내용이 영영 사라집니다."
 
 #. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:718
+#: src/app-window.vala:722
 msgid "Save current document?"
 msgstr "현재 문서를 저장하시겠습니까?"
 
 #. Button in dialog to create new document and discard unsaved document
-#: src/app-window.vala:720
+#: src/app-window.vala:724
 msgid "_Discard Changes"
 msgstr "바뀐 내용 버리기(_D)"
 
 #. Label shown when scan started
-#: src/app-window.vala:788
+#: src/app-window.vala:792
 msgid "Contacting Scanner…"
 msgstr "스캐너 연결 중…"
 
-#: src/app-window.vala:900
+#: src/app-window.vala:904
 msgid "Scan a Single Page"
 msgstr "단일 페이지 스캔"
 
-#: src/app-window.vala:905 src/app-window.vala:910
+#: src/app-window.vala:909 src/app-window.vala:914
 msgid "Scan Multiple Pages"
 msgstr "여러 페이지 스캔"
 
 #. Error message display when unable to save image for preview
-#: src/app-window.vala:1025
+#: src/app-window.vala:1055
 msgid "Unable to save image for preview"
 msgstr "미리 보기 이미지를 저장할 수 없습니다"
 
-#: src/app-window.vala:1250
+#: src/app-window.vala:1280
 msgid "translator-credits"
 msgstr ""
 "그놈 기여자:\n"
@@ -819,53 +1061,48 @@ msgstr ""
 " atto https://launchpad.net/~kpsman"
 
 #. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:1271
+#: src/app-window.vala:1301
 msgid "Save document before quitting?"
 msgstr "종료하기 전에 문서를 저장하시겠습니까?"
 
 #. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:1273
+#: src/app-window.vala:1303
 msgid "_Quit without Saving"
 msgstr "저장하지 않고 종료(_Q)"
 
-#: src/app-window.vala:1384
+#: src/app-window.vala:1417
 msgid "_Email…"
 msgstr "전자메일(_E)…"
 
-#: src/app-window.vala:1385
+#: src/app-window.vala:1418
 msgid "Pri_nt…"
 msgstr "출력(_N)…"
 
-#: src/app-window.vala:1386
+#: src/app-window.vala:1419
 msgctxt "menu"
 msgid "_Reorder Pages…"
 msgstr "페이지 다시 정렬(_R)…"
 
-#: src/app-window.vala:1389
+#: src/app-window.vala:1422
 msgid "_Preferences"
 msgstr "기본 설정(_P)"
 
-#: src/app-window.vala:1390
+#: src/app-window.vala:1423
 msgid "_Keyboard Shortcuts"
 msgstr "키보드 바로 가기(_K)"
 
-#: src/app-window.vala:1391
+#: src/app-window.vala:1424
 msgid "_Help"
 msgstr "도움말(_H)"
 
-#: src/app-window.vala:1392
+#: src/app-window.vala:1425
 msgid "_About Document Scanner"
 msgstr "문서 스캐너 정보(_A)"
 
 #. Text of button for cancelling save
-#: src/app-window.vala:1579
+#: src/app-window.vala:1612
 msgid "Cancel"
 msgstr "취소"
-
-#: src/book.vala:392 src/book.vala:398
-#, c-format
-msgid "Unable to encode page %i"
-msgstr "%i 페이지를 인코딩할 수 없습니다"
 
 #. Message to indicate a Brother scanner has been detected
 #: src/drivers-dialog.vala:76
@@ -1050,24 +1287,24 @@ msgid "%d dpi"
 msgstr "%d dpi"
 
 #. Error displayed when no scanners to scan with
-#: src/scanner.vala:901
+#: src/scanner.vala:904
 msgid "No scanners available.  Please connect a scanner."
 msgstr "사용할 수 있는 스캐너가 없습니다. 스캐너를 연결하십시오."
 
 #. Error displayed when cannot connect to scanner
-#: src/scanner.vala:931
+#: src/scanner.vala:934
 msgid "Unable to connect to scanner"
 msgstr "스캐너에 연결할 수 없음"
 
 #. Error displayed when no documents at the start of scanning
-#: src/scanner.vala:1376 src/scanner.vala:1511
+#: src/scanner.vala:1379 src/scanner.vala:1514
 msgid "Document feeder empty"
 msgstr "문서공급장치가 비었습니다"
 
 #. Out of memory error message with help instruction.
 #. Message written in Pango text markup language,
 #. A carriage return makes a line break, <tt> tag makes a monospace font
-#: src/scanner.vala:1385
+#: src/scanner.vala:1388
 msgid ""
 "Insufficient memory to perform scan.\n"
 "Try to decrease <tt>Resolution</tt> or <tt>Page Size</tt> in "
@@ -1079,12 +1316,12 @@ msgstr ""
 "십시요. 몇몇 스캐너에서 고해상도로 스캔할때, 스캔 크기가 제한됩니다."
 
 #. Error display when unable to start scan
-#: src/scanner.vala:1398
+#: src/scanner.vala:1401
 msgid "Unable to start scan"
 msgstr "스캔을 시작할 수 없음"
 
 #. Error displayed when communication with scanner broken
-#: src/scanner.vala:1411 src/scanner.vala:1521
+#: src/scanner.vala:1414 src/scanner.vala:1524
 msgid "Error communicating with scanner"
 msgstr "스캐너와의 통신 에러"
 
@@ -1122,6 +1359,10 @@ msgstr "[장치…] — 스캔 도구"
 #, c-format
 msgid "Run “%s --help” to see a full list of available command line options."
 msgstr "사용 가능한 모든 선택의 목록을 보려면 “%s --help” 명령을 실행하십시오."
+
+#, c-format
+#~ msgid "Unable to encode page %i"
+#~ msgstr "%i 페이지를 인코딩할 수 없습니다"
 
 #~ msgid "Stop the current scan"
 #~ msgstr "현재 스캔 중지"

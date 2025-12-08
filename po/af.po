@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: simple-scan\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/simple-scan/issues\n"
-"POT-Creation-Date: 2018-10-04 20:47+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-08 15:21+0100\n"
 "PO-Revision-Date: 2019-01-20 23:28+0200\n"
 "Last-Translator: Pieter Schalk Schoeman <pieter@sonbesie.co.za>\n"
 "Language-Team: Afrikaans <af@li.org>\n"
@@ -18,6 +18,24 @@ msgstr ""
 "X-Launchpad-Export-Date: 2017-04-25 06:09+0000\n"
 "X-Generator: Poedit 2.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Title of scan window
+#: data/org.gnome.SimpleScan.desktop.in:2
+#: data/org.gnome.SimpleScan.metainfo.xml.in:6 data/ui/app-window.ui:138
+#: src/app-window.vala:1283
+msgid "Document Scanner"
+msgstr "Dokument Skandeerder"
+
+#: data/org.gnome.SimpleScan.desktop.in:3
+#: data/org.gnome.SimpleScan.metainfo.xml.in:7
+msgid "Make a digital copy of your photos and documents"
+msgstr ""
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.SimpleScan.desktop.in:5
+#, fuzzy
+msgid "scan;scanner;flatbed;adf;simple-scan;simplescan;"
+msgstr "skandeer;skandeerder;platbed;adf;"
 
 #: data/org.gnome.SimpleScan.gschema.xml:11
 msgid "Device to scan from"
@@ -88,13 +106,14 @@ msgid "The resolution in dots-per-inch to use when scanning text."
 msgstr "Die resolusie in kolle per duim om te gebruik as teks geskandeer word."
 
 #: data/org.gnome.SimpleScan.gschema.xml:50
-msgid "Resolution for photo scans"
-msgstr "Resolusie van geskandeerde foto's"
+#, fuzzy
+msgid "Resolution for image scans"
+msgstr "Resolusie van geskandeerde teks"
 
 #: data/org.gnome.SimpleScan.gschema.xml:51
-msgid "The resolution in dots-per-inch to use when scanning photos."
-msgstr ""
-"Die resolusie in kolle per duim om te gebruik as fotos geskandeer word."
+#, fuzzy
+msgid "The resolution in dots-per-inch to use when scanning images."
+msgstr "Die resolusie in kolle per duim om te gebruik as teks geskandeer word."
 
 #: data/org.gnome.SimpleScan.gschema.xml:55
 msgid "Page side to scan"
@@ -115,408 +134,948 @@ msgstr ""
 "Die gids om die lêers in stoor. Verstek is die dokumente gids indien "
 "onveranderd."
 
+#: data/org.gnome.SimpleScan.gschema.xml:65
+msgid "File format that is used for saving image files"
+msgstr ""
+
 #: data/org.gnome.SimpleScan.gschema.xml:66
+msgid ""
+"MIME type that is used for saving image files. Examples of supported MIME "
+"types: image/jpeg, image/png, application/pdf"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.gschema.xml:71
 msgid "Quality value to use for JPEG compression"
 msgstr "Kwaliteit waarde om vir JPEG-kompressie te gebruik"
 
-#: data/org.gnome.SimpleScan.gschema.xml:67
+#: data/org.gnome.SimpleScan.gschema.xml:72
 msgid "Quality value to use for JPEG compression."
 msgstr "Kwaliteit waarde om vir JPEG-kompressie te gebruik."
 
-#: data/org.gnome.SimpleScan.gschema.xml:72
+#: data/org.gnome.SimpleScan.gschema.xml:77
 msgid "Delay in millisecond between pages"
 msgstr "Vertraging in millisekondes tussen bladsye"
 
-#: data/org.gnome.SimpleScan.gschema.xml:73
+#: data/org.gnome.SimpleScan.gschema.xml:78
 msgid "Delay in millisecond between pages."
 msgstr "Vertraging in millisekondes tussen bladsye."
 
-#. Title of scan window
-#. Set HeaderBar title here because Glade doesn't keep it translated
-#. https://bugzilla.gnome.org/show_bug.cgi?id=782753
-#. Title of scan window
-#: data/simple-scan.appdata.xml.in:6 data/simple-scan.desktop.in:3
-#: src/app-window.ui:181 src/app-window.vala:1266 src/app-window.vala:1522
-msgid "Simple Scan"
-msgstr "Eenvoudige Skandeer"
+#: data/org.gnome.SimpleScan.gschema.xml:82
+msgid "Whether or not postprocessing is enabled"
+msgstr ""
 
-#: data/simple-scan.appdata.xml.in:7 data/simple-scan.desktop.in:5
-msgid "Scan Documents"
-msgstr "Skandeer dokumente"
+#: data/org.gnome.SimpleScan.gschema.xml:83
+msgid "Whether or not postprocessing is enabled."
+msgstr ""
 
-#: data/simple-scan.appdata.xml.in:9
+#: data/org.gnome.SimpleScan.gschema.xml:87
+msgid "The path to the postprocessing script"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.gschema.xml:88
+msgid "The path to the postprocessing script."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.gschema.xml:92
+msgid "Additional arguments for the postprocessing script"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.gschema.xml:93
+msgid "Additional arguments for the postprocessing script."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.gschema.xml:97
+msgid "Whether or not to keep the original, unprocessed file"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.gschema.xml:98
 msgid ""
-"A really easy way to scan both documents and photos. You can crop out the "
-"bad parts of a photo and rotate it if it is the wrong way round. You can "
-"print your scans, export them to pdf, or save them in a range of image "
-"formats."
+"Whether or not to keep the original, unprocessed file. The \"_orig\" "
+"filename will be added to the filename immediately before the file extension."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:9
+#, fuzzy
+msgid ""
+"A really easy way to scan both text and images. You can crop out the bad "
+"parts of an image and rotate it if it is the wrong way round. You can print "
+"your scans, export them to pdf, or save them in a range of image formats."
 msgstr ""
 "'n Baie maklike manier om beide dokumente en fotos te skandeer. U kan slegte "
 "dele van 'n foto snoei asook dit draai indien dit verkeerde kant om is. U "
 "kan ook skanderings druk, na pdf uitvoer, of in 'n reeks beeldformate stoor."
 
-#: data/simple-scan.appdata.xml.in:14
-msgid "Simple Scan uses the SANE framework to support most existing scanners."
+#: data/org.gnome.SimpleScan.metainfo.xml.in:14
+#, fuzzy
+msgid "This app uses the SANE framework to support most existing scanners."
 msgstr ""
 "Eenvoudige Skandeerder gebruik die SANE-raamwerk om so versoenbaar met "
 "meeste skandeerders te wees."
 
-#: data/simple-scan.desktop.in:4
-msgid "Document Scanner"
-msgstr "Dokument Skandeerder"
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.SimpleScan.metainfo.xml.in:44
+#: data/org.gnome.SimpleScan.metainfo.xml.in:46
+msgid "The GNOME Project"
+msgstr ""
 
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/simple-scan.desktop.in:7
-msgid "scan;scanner;flatbed;adf;"
-msgstr "skandeer;skandeerder;platbed;adf;"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:52
+msgid "Fix horizontal scrollbar."
+msgstr ""
 
-#. Translators: Do NOT translate or transliterate this text (this is an icon file name)!
-#: data/simple-scan.desktop.in:10
-msgid "scanner"
-msgstr "scanner"
+#: data/org.gnome.SimpleScan.metainfo.xml.in:53
+msgid ""
+"Continue batch flatbed scans when SANE returns NO_DOCS after first page."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:54
+msgid "Change component type to \"desktop-application\"."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:55
+msgid "Rename appdata to metainfo."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:56
+msgid "Run postprocessing after save and display errors separately."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:57
+msgid "Move postprocessing to its own function."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:58
+msgid "Fixed matching saved scanner after finishing scanners discovery."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:59
+msgid "Add numerical measure for brightness and contrast."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:60
+#: data/org.gnome.SimpleScan.metainfo.xml.in:76
+#: data/org.gnome.SimpleScan.metainfo.xml.in:95
+#: data/org.gnome.SimpleScan.metainfo.xml.in:102
+#: data/org.gnome.SimpleScan.metainfo.xml.in:110
+#: data/org.gnome.SimpleScan.metainfo.xml.in:126
+#: data/org.gnome.SimpleScan.metainfo.xml.in:135
+#: data/org.gnome.SimpleScan.metainfo.xml.in:143
+#: data/org.gnome.SimpleScan.metainfo.xml.in:149
+#: data/org.gnome.SimpleScan.metainfo.xml.in:156
+#: data/org.gnome.SimpleScan.metainfo.xml.in:184
+msgid "Updated translations."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:67
+msgid "Always tag JPEG-compressed PDF output as 8-bit RGB."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:68
+msgid "Use \"view-more-symbolic\" for the \"Scan Options\" button icon."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:69
+msgid "Add a test if the post-processing script path is empty."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:70
+msgid "Fix the docker image name of the Arch Linux Distribution."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:71
+#, fuzzy
+msgid "Update Ubuntu documentation."
+msgstr "Stoor huidige dokument?"
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:72
+msgid "metainfo: Fix wrong developer id."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:73
+msgid "Correct issue tracker URL."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:74
+msgid "Update minimum Meson version to 0.46."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:75
+msgid "Use RDNN app ID."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:83
+msgid "Switch to GTK4 and libadwaita"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:84
+msgid "Implement redesign"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:85
+msgid "Updated translations"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:92
+msgid ""
+"Add shortcut for Preferences (Ctrl+comma: Opens the preferences window)."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:93
+msgid ""
+"Add buttons to change orientation of even/odd pages - usecase for Reversing "
+"Automatic Document Feeder (RADF) scanners."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:94
+msgid "Fix image size after cropping."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:109
+msgid "Clarify project license."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:117
+msgid "Skip virtual devices when detecting scanners."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:118
+msgid "Add support for postprocessing scripts."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:119
+msgid ""
+"Save Window state to user's .config folder instead of user's .cache folder."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:120
+msgid "Updates 'About' dialog to match with other GNOME apps."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:121
+msgid "Delete autosave records after creating new document [#278]."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:122
+msgid "Fix replacing underscore with space."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:123
+msgid "Fix autosave of Page Side property [#273]"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:124
+msgid "Add the device name to the label if there are several identical models."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:125
+msgid "Fix incorrect scan button tooltips."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:133
+msgid "Add duplex scanning support for Canon DR-C240."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:134
+msgid "Add missing centered ADF source option from Brother driver."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:142
+msgid "Fix automatic size detection on Brother scanners."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:163
+msgid ""
+"This is an unstable release in the 40 development series, with the following "
+"changes:"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:168
+msgid "Don't repeat vendor name in the device name"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:169
+msgid "GNOME 40 consistency updates"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:170
+msgid "Fix crop size after decreasing page size"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:171
+msgid "UI fixes: change crop icon, improve layout of buttons"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:172
+msgid "Add redetect button to device list"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:173
+msgid "Add new resolution 200 DPI"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:174
+#, fuzzy
+msgid "Add zero second delay for Multiple Pages from FlatBed"
+msgstr "_Veelvuldige bladsye vanaf platbed (flatbed)"
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:175
+msgid "Display an error, when no documents found in the feeder"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:176
+msgid "Rename 'Start again' button to 'New document'"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:177
+msgid "Fix crash on lexmark backend"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:179
+#: data/org.gnome.SimpleScan.metainfo.xml.in:206
+msgid "This release also updates translations."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:191
+msgid "First stable release for GNOME 3.38, with the updated translations."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:198
+msgid ""
+"This is an unstable release in the 3.37 development series, with the "
+"following improvements:"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:203
+msgid "Display error message if simple-scan is unable to open simple-scan.log"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:204
+msgid "Fix scanning on Epson devices, when Automatic Page Size is enabled"
+msgstr ""
 
 #. Menu item to rotate page to left (anti-clockwise)
-#: src/app-window.ui:10
+#: data/ui/app-window.ui:8
 msgid "Rotate _Left"
 msgstr "Roteer _linksom"
 
 #. Menu item to rotate page to right (clockwise)
-#: src/app-window.ui:19
+#: data/ui/app-window.ui:12
 msgid "Rotate _Right"
 msgstr "Roteer _regsom"
 
 #. Label for page crop submenu
-#: src/app-window.ui:28
+#: data/ui/app-window.ui:16
 msgid "_Crop"
 msgstr "_Insny"
 
 #. Radio button for no crop
-#: src/app-window.ui:36
+#: data/ui/app-window.ui:20
 msgid "_None"
 msgstr "_Geen"
 
 #. Radio button for cropping page to A4 size
-#: src/app-window.ui:46
+#: data/ui/app-window.ui:26
 msgid "A_4"
 msgstr "A_4"
 
 #. Radio button for cropping page to A5 size
-#: src/app-window.ui:56
+#: data/ui/app-window.ui:32
 msgid "A_5"
 msgstr "A_5"
 
 #. Radio button for cropping page to A6 size
-#: src/app-window.ui:66
+#: data/ui/app-window.ui:38
 msgid "A_6"
 msgstr "A_6"
 
 #. Radio button for cropping page to US letter size
-#: src/app-window.ui:76
+#: data/ui/app-window.ui:44
 msgid "_Letter"
 msgstr "_Letter (VSA)"
 
 #. Radio button for cropping to page to US legal size
-#: src/app-window.ui:86
+#: data/ui/app-window.ui:50
 msgid "Le_gal"
 msgstr "Le_gal (VSA)"
 
 #. Radio button for cropping page to 4x6 inch
-#: src/app-window.ui:96
+#: data/ui/app-window.ui:56
 msgid "4×6"
 msgstr "4×6"
 
 #. Radio button for cropping page to A3
-#: src/app-window.ui:106
+#: data/ui/app-window.ui:62
 msgid "A_3"
 msgstr "A_3"
 
 #. Radio button for cropping to custom page size
-#: src/app-window.ui:116
+#: data/ui/app-window.ui:68
 msgid "_Custom"
 msgstr "_Pasmaak"
 
 #. Menu item to rotate the crop area
-#: src/app-window.ui:132
+#: data/ui/app-window.ui:76
 msgid "_Rotate Crop"
 msgstr "_Roteer Insnit"
 
 #. Menu item to move the selected page to the left
-#: src/app-window.ui:144
+#: data/ui/app-window.ui:83
 msgid "Move Left"
 msgstr "Beweeg na links"
 
 #. Menu item to move the selected page to the right
-#: src/app-window.ui:152
+#: data/ui/app-window.ui:87
 msgid "Move Right"
 msgstr "Beweeg na regs"
 
-#: src/app-window.ui:272
-msgid "Stop"
-msgstr "Stop"
+#: data/ui/app-window.ui:91
+msgid "Copy"
+msgstr ""
 
-#. Tooltip for stop button
-#: src/app-window.ui:274
-msgid "Stop the current scan"
-msgstr "Staak huidige skandering"
+#: data/ui/app-window.ui:95
+#, fuzzy
+msgid "Delete"
+msgstr "Skrap bladsy"
 
-#. Label on scan toolbar item
-#: src/app-window.ui:285
-msgid "Scan"
-msgstr "Skandeer"
-
-#. Tooltip for scan toolbar button
-#: src/app-window.ui:288
-msgid "Scan a single page from the scanner"
-msgstr "Skandeer 'n enkelbladsy vanaf die skandeerder"
-
-#. Tooltip for save toolbar button
-#: src/app-window.ui:352
-msgid "Save document to a file"
-msgstr "Stoor dokument na 'n lêer"
-
-#: src/app-window.ui:405
+#: data/ui/app-window.ui:103
 msgid "_Single Page"
 msgstr "_Enkel bladsy"
 
-#: src/app-window.ui:436
+#: data/ui/app-window.ui:109
 msgid "All Pages From _Feeder"
 msgstr "Alle Bladsye Vanaf _Voerder"
 
-#: src/app-window.ui:467
+#: data/ui/app-window.ui:115
 msgid "_Multiple Pages From Flatbed"
 msgstr "_Veelvuldige bladsye vanaf platbed (flatbed)"
 
-#: src/app-window.ui:498
+#: data/ui/app-window.ui:123
 msgid "_Text"
 msgstr "_Teks"
 
-#: src/app-window.ui:529
+#: data/ui/app-window.ui:129
 msgid "_Image"
 msgstr "_Prent"
 
-#: src/app-window.vala:223 src/app-window.vala:1353
+#. Tooltip for stop button
+#: data/ui/app-window.ui:163
+msgid "Stop"
+msgstr "Stop"
+
+#: data/ui/app-window.ui:177
+msgid "S_top"
+msgstr ""
+
+#: data/ui/app-window.ui:202
+#, fuzzy
+msgid "_Scan"
+msgstr "Skandeer"
+
+#: data/ui/app-window.ui:210
+#, fuzzy
+msgid "Scan Options"
+msgstr "Skandeer kant"
+
+#: data/ui/app-window.ui:219
+msgid "Main Menu"
+msgstr ""
+
+#: data/ui/app-window.ui:227
+msgid "Export"
+msgstr ""
+
+#: data/ui/app-window.ui:236
+#, fuzzy
+msgid "Reorder Pages…"
+msgstr "Rangskik bladsye"
+
+#. Tooltip for stop button
+#: data/ui/app-window.ui:291
+msgid "Refresh Device List"
+msgstr ""
+
+#: data/ui/app-window.ui:321
+#, fuzzy
+msgid "New Document"
+msgstr "_Dokument"
+
+#: data/ui/app-window.ui:335
+#, fuzzy
+msgid "Rotate Left (counter-clockwise)"
+msgstr "Roteer die bladsy na links (anti-kloksgewys)"
+
+#: data/ui/app-window.ui:343
+#, fuzzy
+msgid "Rotate Right (clockwise)"
+msgstr "Draai die bladsy regs (kloksgewys)"
+
+#: data/ui/app-window.ui:351
+#, fuzzy
+msgid "Crop Selected Page"
+msgstr "Snoei die gekose bladsy"
+
+#: data/ui/app-window.ui:359
+#, fuzzy
+msgid "Delete Selected Page"
+msgstr "Skrap die gekose bladsy"
+
+#: data/ui/authorize-dialog.ui:31
+#, fuzzy
+msgid "_Username for resource"
+msgstr "_Gebruikersnaam vir hulpbron:"
+
+#: data/ui/authorize-dialog.ui:38
+#, fuzzy
+msgid "_Password"
+msgstr "_Wagwoord:"
+
+#: data/ui/authorize-dialog.ui:53 src/app-window.vala:535
+#: src/app-window.vala:676
+msgid "_Cancel"
+msgstr "_Kanselleer"
+
+#. Button to submit authorization dialog
+#: data/ui/authorize-dialog.ui:61
+msgid "_Authorize"
+msgstr "_Verleen toegang"
+
+#: data/ui/drivers-dialog.ui:17
+msgid "Install drivers"
+msgstr "Installeer tans aandrywers"
+
+#: data/ui/drivers-dialog.ui:119
+msgid "OK"
+msgstr ""
+
+#: data/ui/help-overlay.ui:10
+msgctxt "shortcut window"
+msgid "Scanning"
+msgstr "Skandeer tans"
+
+#: data/ui/help-overlay.ui:14
+msgctxt "shortcut window"
+msgid "Scan a single page"
+msgstr "Skandeer 'n enkelbladsy"
+
+#: data/ui/help-overlay.ui:20
+msgctxt "shortcut window"
+msgid "Scan all pages from document feeder"
+msgstr "Skandeer alle bladsye vanaf die voerder"
+
+#: data/ui/help-overlay.ui:26
+msgctxt "shortcut window"
+msgid "Scan continuously from a flatbed scanner"
+msgstr "Skandeer aanhoudend vanaf 'n platbed skandeerder"
+
+#: data/ui/help-overlay.ui:32
+msgctxt "shortcut window"
+msgid "Stop scan in progress"
+msgstr "Staak huidige skandering"
+
+#: data/ui/help-overlay.ui:39
+msgctxt "shortcut window"
+msgid "Document Modification"
+msgstr "Dokument wysiging"
+
+#: data/ui/help-overlay.ui:43
+msgctxt "shortcut window"
+msgid "Move page left"
+msgstr "Beweeg bladsy links"
+
+#: data/ui/help-overlay.ui:49
+msgctxt "shortcut window"
+msgid "Move page right"
+msgstr "Beweeg bladsy regs"
+
+#: data/ui/help-overlay.ui:55
+msgctxt "shortcut window"
+msgid "Rotate page to the left (anti-clockwise)"
+msgstr "Draai die bladsy links (anti-kloksgewys)"
+
+#: data/ui/help-overlay.ui:61
+msgctxt "shortcut window"
+msgid "Rotate page to the right (clockwise)"
+msgstr "Draai die bladsy regs (kloksgewys)"
+
+#: data/ui/help-overlay.ui:67
+msgctxt "shortcut window"
+msgid "Delete page"
+msgstr "Skrap bladsy"
+
+#: data/ui/help-overlay.ui:74
+msgctxt "shortcut window"
+msgid "Document Management"
+msgstr "Dokumentbestuurder"
+
+#: data/ui/help-overlay.ui:78
+msgctxt "shortcut window"
+msgid "Start new document"
+msgstr "Begin 'n nuwe dokument"
+
+#: data/ui/help-overlay.ui:84
+msgctxt "shortcut window"
+msgid "Save scanned document"
+msgstr "Stoor geskandeerde dokument"
+
+#: data/ui/help-overlay.ui:90
+msgctxt "shortcut window"
+msgid "Email scanned document"
+msgstr "Stuur geskandeerde dokument as 'n e-pos"
+
+#: data/ui/help-overlay.ui:96
+msgctxt "shortcut window"
+msgid "Print scanned document"
+msgstr "Druk geskandeerde dokument"
+
+#: data/ui/help-overlay.ui:102
+msgctxt "shortcut window"
+msgid "Copy current page to clipboard"
+msgstr "Kopieer huidige bladsy na knipbord"
+
+#: data/ui/help-overlay.ui:109
+msgctxt "shortcut window"
+msgid "General"
+msgstr ""
+
+#: data/ui/help-overlay.ui:113
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr ""
+
+#: data/ui/help-overlay.ui:119
+msgctxt "shortcut window"
+msgid "Open menu"
+msgstr ""
+
+#: data/ui/help-overlay.ui:125
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Show preferences"
+msgstr "Voorkeure"
+
+#: data/ui/help-overlay.ui:131
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Keyboard shortcuts"
+msgstr "Sleutelbordkortpaaie"
+
+#: data/ui/help-overlay.ui:137
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Sluit af"
+
+#. Preferences Dialog: Section label for scanning settings
+#: data/ui/preferences-dialog.ui:30
+msgid "Scanning"
+msgstr "Skandeer tans"
+
+#. Label beside scan side combo box
+#: data/ui/preferences-dialog.ui:33
+#, fuzzy
+msgid "Scan _Sides"
+msgstr "Skandeer kant"
+
+#. Preferences Dialog: Toggle button to select scanning on front side of a page
+#: data/ui/preferences-dialog.ui:42
+msgid "Front"
+msgstr "Voor"
+
+#. Preferences Dialog: Toggle button to select scanning on the back side of a page
+#: data/ui/preferences-dialog.ui:47
+msgid "Back"
+msgstr "Agter"
+
+#. Preferences Dialog: Toggle button to select scanning on both sides of a page
+#: data/ui/preferences-dialog.ui:53
+msgid "Both"
+msgstr "Beide"
+
+#. Label beside page size combo box
+#: data/ui/preferences-dialog.ui:66
+#, fuzzy
+msgid "_Page Size"
+msgstr "Bladsy grootte"
+
+#. Label beside page delay scale
+#: data/ui/preferences-dialog.ui:72
+msgid "_Delay in Seconds"
+msgstr ""
+
+#. Provides context for the page delay scale
+#: data/ui/preferences-dialog.ui:73
+msgid "Interval to scan multiple pages"
+msgstr ""
+
+#. Preferences Dialog: Toggle button to select scanning on front side of a page
+#: data/ui/preferences-dialog.ui:82
+#, fuzzy
+msgid "0"
+msgstr "10"
+
+#. Preferences Dialog: Toggle button to select scanning on front side of a page
+#: data/ui/preferences-dialog.ui:87
+msgid "3"
+msgstr "3"
+
+#. Preferences Dialog: Toggle button to select scanning on front side of a page
+#: data/ui/preferences-dialog.ui:93
+msgid "6"
+msgstr ""
+
+#. Preferences Dialog: Toggle button to select scanning on front side of a page
+#: data/ui/preferences-dialog.ui:99
+msgid "10"
+msgstr "10"
+
+#. Preferences Dialog: Toggle button to select scanning on front side of a page
+#: data/ui/preferences-dialog.ui:105
+msgid "15"
+msgstr "15"
+
+#. Preferences Dialog: Section label for quality settings
+#: data/ui/preferences-dialog.ui:120
+msgid "Quality"
+msgstr "Kwaliteit"
+
+#. Label beside scan resolution combo box
+#: data/ui/preferences-dialog.ui:123
+msgid "_Text Resolution"
+msgstr "_Teks resolusie"
+
+#. Label beside scan resolution combo box
+#: data/ui/preferences-dialog.ui:129
+#, fuzzy
+msgid "_Image Resolution"
+msgstr "_Teks resolusie"
+
+#. Label beside brightness scale
+#: data/ui/preferences-dialog.ui:135
+#, fuzzy
+msgid "_Brightness"
+msgstr "Helderheid"
+
+#. Label beside contrast scale
+#: data/ui/preferences-dialog.ui:151
+#, fuzzy
+msgid "_Contrast"
+msgstr "Kontras"
+
+#. Label beside compression scale
+#: data/ui/preferences-dialog.ui:167
+#, fuzzy
+msgid "Compression"
+msgstr "Saamperstipe:"
+
+#. Preferences Dialog: Section label for postprocessing settings
+#: data/ui/preferences-dialog.ui:184
+#, fuzzy
+msgid "Postprocessing"
+msgstr "Saamperstipe:"
+
+#. Switch to enable postprocessing
+#: data/ui/preferences-dialog.ui:187
+msgid "_Enable Postprocessing"
+msgstr ""
+
+#. Label beside postprocesing script name entry
+#: data/ui/preferences-dialog.ui:206
+msgid "_Script"
+msgstr ""
+
+#. Label beside postprocesing arguments entry
+#: data/ui/preferences-dialog.ui:225
+msgid "_Script arguments"
+msgstr ""
+
+#. Label beside keep keep original file radio
+#: data/ui/preferences-dialog.ui:244
+msgid "_Keep original file"
+msgstr ""
+
+#: data/ui/reorder-pages-dialog.ui:9
+#, fuzzy
+msgctxt "dialog title"
+msgid "Reorder Pages"
+msgstr "Rangskik bladsye"
+
+#: data/ui/reorder-pages-dialog.ui:34
+msgid "Combine sides"
+msgstr "Kombineer kante"
+
+#: data/ui/reorder-pages-dialog.ui:42
+msgid "Combine sides (reverse)"
+msgstr "Kombineer kante (omgekeer)"
+
+#: data/ui/reorder-pages-dialog.ui:55
+msgid "Flip odd pages upside-down"
+msgstr ""
+
+#: data/ui/reorder-pages-dialog.ui:63
+msgid "Flip even pages upside-down"
+msgstr ""
+
+#: data/ui/reorder-pages-dialog.ui:78
+msgid "Reverse"
+msgstr "Keer om"
+
+#: src/app-window.vala:211
 msgid "_Close"
 msgstr "_Sluit"
 
 #. Label in authorization dialog.  “%s” is replaced with the name of the resource requesting authorization
-#: src/app-window.vala:232
+#: src/app-window.vala:219
 #, c-format
 msgid "Username and password required to access “%s”"
 msgstr "'n Gebruikersnaam en wagwoord is benodig vir toegang tot \"%s\""
 
 #. Label shown when searching for scanners
-#: src/app-window.vala:248
+#: src/app-window.vala:232
 msgid "Searching for Scanners…"
 msgstr "Soek tans vir skandeerders…"
 
 #. Label shown when detected a scanner
-#: src/app-window.vala:254
+#: src/app-window.vala:240
 msgid "Ready to Scan"
 msgstr "Gereed om te skandeer"
 
 #. Warning displayed when no drivers are installed but a compatible scanner is detected
-#: src/app-window.vala:261
-msgid "Additional software needed"
+#: src/app-window.vala:250
+#, fuzzy
+msgid "Additional Software Needed"
 msgstr "Bykomende sagteware benodig"
 
 #. Instructions to install driver software
-#: src/app-window.vala:263
+#: src/app-window.vala:252
+#, fuzzy
 msgid ""
 "You need to <a href=\"install-firmware\">install driver software</a> for "
-"your scanner."
+"your scanner"
 msgstr ""
 "U moet <a href=\"install-firmware\">aandrywers</a> vir u skandeerder "
 "installeer."
 
 #. Warning displayed when no scanners are detected
-#: src/app-window.vala:269
-msgid "No scanners detected"
+#: src/app-window.vala:259
+#, fuzzy
+msgid "No Scanners Detected"
 msgstr "Geen skandeerders bespeur nie"
 
 #. Hint to user on why there are no scanners detected
-#: src/app-window.vala:271
+#: src/app-window.vala:261
 msgid "Please check your scanner is connected and powered on"
 msgstr "Maak seker dat u skandeerder aangeskakel en gekoppel is"
 
-#. Save dialog: Dialog title
-#: src/app-window.vala:294
+#. Contents of dialog that shows if autosaved book should be loaded.
+#: src/app-window.vala:310
+#, fuzzy
+msgid "An autosaved book exists. Do you want to open it?"
+msgstr "'n Lêer genaamd “%s” bestaan reeds.  Wil u dit vervang?"
+
+#: src/app-window.vala:312
+#, fuzzy
+msgid "_No"
+msgstr "_Geen"
+
+#: src/app-window.vala:313
+msgid "_Yes"
+msgstr ""
+
+#: src/app-window.vala:392
 msgid "Save As…"
 msgstr "Stoor as…"
 
-#: src/app-window.vala:297 src/app-window.vala:467 src/app-window.vala:548
-msgid "_Cancel"
-msgstr "_Kanselleer"
-
-#: src/app-window.vala:298 src/app-window.vala:549
+#: src/app-window.vala:394 src/app-window.vala:677
 msgid "_Save"
 msgstr "_Stoor"
 
-#. Default filename to use when saving document
-#: src/app-window.vala:306
-msgid "Scanned Document.pdf"
+#. Default filename to use when saving document.
+#. To that filename the extension will be added, eg. "Scanned Document.pdf"
+#: src/app-window.vala:407
+#, fuzzy
+msgid "Scanned Document"
 msgstr "Geskandeerde dokument.pdf"
 
-#. Save dialog: Filter name to show only supported image files
-#: src/app-window.vala:312
-msgid "Image Files"
-msgstr "Beeldlêers"
-
-#. Save dialog: Filter name to show all files
-#: src/app-window.vala:322
-msgid "All Files"
-msgstr "Alle lêers"
-
-#. Save dialog: Label for saving in PDF format
-#: src/app-window.vala:331
+#: src/app-window.vala:413
 msgid "PDF (multi-page document)"
 msgstr "PDF (multibladsydokument)"
 
-#. Save dialog: Label for saving in JPEG format
-#: src/app-window.vala:337
+#: src/app-window.vala:419
 msgid "JPEG (compressed)"
 msgstr "JPEG (saamgepers)"
 
-#. Save dialog: Label for saving in PNG format
-#: src/app-window.vala:343
+#: src/app-window.vala:426
 msgid "PNG (lossless)"
 msgstr "PNG (verliesloos)"
 
-#. Save dialog: Label for sabing in WEBP format
-#: src/app-window.vala:350
+#: src/app-window.vala:432
 msgid "WebP (compressed)"
 msgstr "WebP (saamgepers)"
 
-#. Label in save dialog beside combo box to choose file format (PDF, JPEG, PNG, WEBP)
-#: src/app-window.vala:360
-msgid "File format:"
-msgstr "Lêerformaat:"
+#: src/app-window.vala:438
+msgid "All Files"
+msgstr "Alle lêers"
 
-#. Label in save dialog beside compression slider
-#: src/app-window.vala:372
-msgid "Compression:"
-msgstr "Saamperstipe:"
-
-#. Contents of dialog that shows if saving would overwrite and existing file. %s is replaced with the name of the file.
-#: src/app-window.vala:466
+#: src/app-window.vala:529
 #, c-format
 msgid "A file named “%s” already exists.  Do you want to replace it?"
 msgstr "'n Lêer genaamd “%s” bestaan reeds.  Wil u dit vervang?"
 
-#. Button in dialog that shows if saving would overwrite and existing file. Clicking the button allows simple-scan to overwrite the file.
-#: src/app-window.vala:469
+#: src/app-window.vala:536
 msgid "_Replace"
 msgstr "Ve_rvang"
 
-#: src/app-window.vala:508
+#: src/app-window.vala:623
 msgid "Saving"
 msgstr "Stoor tans"
 
 #. Title of error dialog when save failed
-#: src/app-window.vala:523
+#: src/app-window.vala:641
 msgid "Failed to save file"
 msgstr "Kon nie die leêr stoor nie"
 
-#. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:546
+#. Title of error dialog when postprocessing failed
+#: src/app-window.vala:658
+#, fuzzy
+msgid "Failed to run postprocessing"
+msgstr "Skandering het misluk"
+
+#: src/app-window.vala:673
 msgid "If you don’t save, changes will be permanently lost."
 msgstr "As u nie stoor nie, sal veranderinge permanent verlore wees."
 
 #. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:582
+#: src/app-window.vala:722
 msgid "Save current document?"
 msgstr "Stoor huidige dokument?"
 
 #. Button in dialog to create new document and discard unsaved document
-#: src/app-window.vala:584
-msgid "Discard Changes"
+#: src/app-window.vala:724
+#, fuzzy
+msgid "_Discard Changes"
 msgstr "Verwerp veranderinge"
 
 #. Label shown when scan started
-#: src/app-window.vala:717
-msgid "Contacting scanner…"
+#: src/app-window.vala:792
+#, fuzzy
+msgid "Contacting Scanner…"
 msgstr "Maak tans kontak met skandeerder…"
 
+#: src/app-window.vala:904
+#, fuzzy
+msgid "Scan a Single Page"
+msgstr "Skandeer 'n enkelbladsy"
+
+#: src/app-window.vala:909 src/app-window.vala:914
+#, fuzzy
+msgid "Scan Multiple Pages"
+msgstr "Skandeer 'n enkelbladsy"
+
 #. Error message display when unable to save image for preview
-#: src/app-window.vala:800
+#: src/app-window.vala:1055
 msgid "Unable to save image for preview"
 msgstr "Kan nie beeld vir voorskou stoor nie"
 
-#. Error message display when unable to preview image
-#: src/app-window.vala:812
-msgid "Unable to open image preview application"
-msgstr "Kan nie die beeldvoorskou-toepassing oopmaak nie"
-
-#. Title of dialog to reorder pages
-#: src/app-window.vala:974 src/app-window.vala:1537
-msgid "Reorder Pages"
-msgstr "Rangskik bladsye"
-
-#. Label on button for combining sides in reordering dialog
-#: src/app-window.vala:997
-msgid "Combine sides"
-msgstr "Kombineer kante"
-
-#. Label on button for combining sides in reverse order in reordering dialog
-#: src/app-window.vala:1007
-msgid "Combine sides (reverse)"
-msgstr "Kombineer kante (omgekeer)"
-
-#. Label on button for reversing in reordering dialog
-#: src/app-window.vala:1017
-msgid "Reverse"
-msgstr "Keer om"
-
-#. Label on button for cancelling page reordering dialog
-#: src/app-window.vala:1027
-msgid "Keep unchanged"
-msgstr "Hou onveranderd"
-
-#. Error message displayed when unable to launch help browser
-#: src/app-window.vala:1241
-msgid "Unable to open help file"
-msgstr "Kan nie hulp-lêer oopmaak nie"
-
-#. The license this software is under (GPL3+)
-#: src/app-window.vala:1256
-msgid ""
-"This program is free software: you can redistribute it and/or modify\n"
-"it under the terms of the GNU General Public License as published by\n"
-"the Free Software Foundation, either version 3 of the License, or\n"
-"(at your option) any later version.\n"
-"\n"
-"This program is distributed in the hope that it will be useful,\n"
-"but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
-"MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
-"GNU General Public License for more details.\n"
-"\n"
-"You should have received a copy of the GNU General Public License\n"
-"along with this program.  If not, see <http://www.gnu.org/licenses/>."
-msgstr ""
-"Hierdie program is vrye sagteware: U kan dit herverdeel en / of verander\n"
-"onder die voorwaardes van die GNU Algemene Publieke Lisensie soos "
-"gepubliseer deur\n"
-"die Free Software Foundation, of weergawe 3 van die lisensie, of\n"
-"(na jou keuse) enige latere weergawe.\n"
-"\n"
-"Hierdie program word versprei in die hoop dat dit nuttig sal wees,\n"
-"maar SONDER ENIGE WAARBORG; sonder selfs die geïmpliseerde waarborg van\n"
-"VERKOOPBAARHEID of GESKIKTHEID VIR 'N SPESIFIEKE DOEL. Sien die\n"
-"GNU Algemene Publieke Lisensie vir meer besonderhede.\n"
-"\n"
-"U moes 'n afskrif van die GNU Algemene Publieke Lisensie saam met\n"
-"hierdie program ontvang. Indien nie, sien <http://www.gnu.org/licenses/>."
-
-#. Title of about dialog
-#: src/app-window.vala:1259 src/app-window.vala:1543
-msgid "About Simple Scan"
-msgstr "Aangaande Eenvoudige Skandeerder"
-
-#. Description of program
-#: src/app-window.vala:1262
-msgid "Simple document scanning tool"
-msgstr "Eenvoudige dokument skandering gereedskap"
-
-#: src/app-window.vala:1271
+#: src/app-window.vala:1280
 msgid "translator-credits"
 msgstr ""
 "Pieter Schoeman\n"
@@ -530,417 +1089,270 @@ msgstr ""
 "  Willem van der Colff https://launchpad.net/~wilalla"
 
 #. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:1287
+#: src/app-window.vala:1301
 msgid "Save document before quitting?"
 msgstr "Stoor dokument voor afsluiting?"
 
 #. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:1289
-msgid "Quit without Saving"
+#: src/app-window.vala:1303
+#, fuzzy
+msgid "_Quit without Saving"
 msgstr "Sluit sonder om te stoor"
 
+#: src/app-window.vala:1417
+#, fuzzy
+msgid "_Email…"
+msgstr "_E-pos"
+
+#: src/app-window.vala:1418
+msgid "Pri_nt…"
+msgstr ""
+
+#: src/app-window.vala:1419
+#, fuzzy
+msgctxt "menu"
+msgid "_Reorder Pages…"
+msgstr "Rangskik bladsye"
+
+#: src/app-window.vala:1422
+#, fuzzy
+msgid "_Preferences"
+msgstr "Voorkeure"
+
+#: src/app-window.vala:1423
+#, fuzzy
+msgid "_Keyboard Shortcuts"
+msgstr "Sleutelbordkortpaaie"
+
+#: src/app-window.vala:1424
+msgid "_Help"
+msgstr "_Hulp"
+
+#: src/app-window.vala:1425
+#, fuzzy
+msgid "_About Document Scanner"
+msgstr "Dokument Skandeerder"
+
+#. Text of button for cancelling save
+#: src/app-window.vala:1612
+msgid "Cancel"
+msgstr "Kanselleer"
+
 #. Message to indicate a Brother scanner has been detected
-#: src/app-window.vala:1330
+#: src/drivers-dialog.vala:76
 msgid "You appear to have a Brother scanner."
 msgstr "Dit blyk dat u 'n Brother-skandeerder het."
 
 #. Instructions on how to install Brother scanner drivers
-#: src/app-window.vala:1332
+#: src/drivers-dialog.vala:78
 msgid ""
-"Drivers for this are available on the <a href=\"http://support.brother.com"
-"\">Brother website</a>."
+"Drivers for this are available on the <a href=\"http://"
+"support.brother.com\">Brother website</a>."
 msgstr ""
-"Aandrywers hiervoor is beskikbaar op die <a href=\"http://support.brother.com"
-"\">Brother webtuiste</a>."
+"Aandrywers hiervoor is beskikbaar op die <a href=\"http://"
+"support.brother.com\">Brother webtuiste</a>."
+
+#. Message to indicate a Canon Pixma scanner has been detected
+#: src/drivers-dialog.vala:82
+msgid ""
+"You appear to have a Canon scanner, which is supported by the <a "
+"href=\"http://www.sane-project.org/man/sane-pixma.5.html\">Pixma SANE "
+"backend</a>."
+msgstr ""
+
+#. Instructions on how to resolve issue with SANE scanner drivers
+#: src/drivers-dialog.vala:84
+msgid ""
+"Please check if your <a href=\"http://www.sane-project.org/sane-supported-"
+"devices.html\">scanner is supported by SANE</a>, otherwise report the issue "
+"to the <a href=\"https://alioth-lists.debian.net/cgi-bin/mailman/listinfo/"
+"sane-devel\">SANE mailing list</a>."
+msgstr ""
 
 #. Message to indicate a Samsung scanner has been detected
-#: src/app-window.vala:1336
+#: src/drivers-dialog.vala:88
 msgid "You appear to have a Samsung scanner."
 msgstr "Dit blyk dat u 'n Samsung-skandeerder het."
 
-#. Instructions on how to install Samsung scanner drivers
-#: src/app-window.vala:1338
+#. Instructions on how to install Samsung scanner drivers.
+#. Because HP acquired Samsung's global printing business in 2017, the support is made on HP site.
+#: src/drivers-dialog.vala:91
+#, fuzzy
 msgid ""
-"Drivers for this are available on the <a href=\"http://samsung.com/support"
-"\">Samsung website</a>."
+"Drivers for this are available on the <a href=\"https://support.hp.com\">HP "
+"website</a> (HP acquired Samsung's printing business)."
 msgstr ""
-"Aandrywers hiervoor is beskikbaar op die <a href=\"http://samsung.com/support"
-"\">Samsung webtuiste</a>."
+"Aandrywers hiervoor is beskikbaar op die <a href=\"http://"
+"support.epson.com\">Epson webtuiste</a>."
 
 #. Message to indicate a HP scanner has been detected
-#: src/app-window.vala:1342
+#: src/drivers-dialog.vala:96
 msgid "You appear to have an HP scanner."
 msgstr "Dit blyk dat u 'n HP-skandeerder het."
 
+#. Instructions on how to install HP scanner drivers.
+#. smfp is rebranded and slightly modified Samsung devices,
+#. for example: HP Laser MFP 135a is rebranded Samsung Xpress SL-M2070.
+#. It require custom drivers, not available in hpaio package
+#: src/drivers-dialog.vala:104
+#, fuzzy
+msgid ""
+"Drivers for this are available on the <a href=\"https://support.hp.com\">HP "
+"website</a>."
+msgstr ""
+"Aandrywers hiervoor is beskikbaar op die <a href=\"http://"
+"support.epson.com\">Epson webtuiste</a>."
+
 #. Message to indicate an Epson scanner has been detected
-#: src/app-window.vala:1347
+#: src/drivers-dialog.vala:108
 msgid "You appear to have an Epson scanner."
 msgstr "Dit blyk dat u 'n Epson-skandeerder het."
 
 #. Instructions on how to install Epson scanner drivers
-#: src/app-window.vala:1349
+#: src/drivers-dialog.vala:110
 msgid ""
-"Drivers for this are available on the <a href=\"http://support.epson.com"
-"\">Epson website</a>."
+"Drivers for this are available on the <a href=\"http://"
+"support.epson.com\">Epson website</a>."
 msgstr ""
-"Aandrywers hiervoor is beskikbaar op die <a href=\"http://support.epson.com"
-"\">Epson webtuiste</a>."
+"Aandrywers hiervoor is beskikbaar op die <a href=\"http://"
+"support.epson.com\">Epson webtuiste</a>."
 
-#. Title of dialog giving instructions on how to install drivers
-#: src/app-window.vala:1353
-msgid "Install drivers"
-msgstr "Installeer tans aandrywers"
+#. Message to indicate a Lexmark scanner has been detected
+#: src/drivers-dialog.vala:114
+#, fuzzy
+msgid "You appear to have a Lexmark scanner."
+msgstr "Dit blyk dat u 'n Brother-skandeerder het."
 
-#. Message in driver install dialog
-#: src/app-window.vala:1386
-msgid "Once installed you will need to restart Simple Scan."
-msgstr "Eenvoudige Skandeerder moet na die installasie herbegin word."
+#. Instructions on how to install Lexmark scanner drivers
+#: src/drivers-dialog.vala:116
+#, fuzzy
+msgid ""
+"Drivers for this are available on the <a href=\"http://"
+"support.lexmark.com\">Lexmark website</a>."
+msgstr ""
+"Aandrywers hiervoor is beskikbaar op die <a href=\"http://"
+"support.brother.com\">Brother webtuiste</a>."
 
 #. Label shown while installing drivers
-#: src/app-window.vala:1399
+#: src/drivers-dialog.vala:130
 msgid "Installing drivers…"
 msgstr "Installeer tans aandrywers…"
 
 #. Label shown once drivers successfully installed
-#: src/app-window.vala:1407
+#: src/drivers-dialog.vala:135
 msgid "Drivers installed successfully!"
 msgstr "Aandrywers suksesvol geïnstalleer!"
 
 #. Label shown if failed to install drivers
-#: src/app-window.vala:1417
+#: src/drivers-dialog.vala:145
 #, c-format
 msgid "Failed to install drivers (error code %d)."
 msgstr "Kon nie aandrywers installeer nie (foutkode %d)."
 
 #. Label shown if failed to install drivers
-#: src/app-window.vala:1423
+#: src/drivers-dialog.vala:152
 msgid "Failed to install drivers."
 msgstr "Kon nie aandrywers installeer nie."
 
+#: src/drivers-dialog.vala:161
+#, fuzzy
+msgid "Once installed you will need to restart this app."
+msgstr "Eenvoudige Skandeerder moet na die installasie herbegin word."
+
 #. Label shown to prompt user to install packages (when PackageKit not available)
-#: src/app-window.vala:1430
+#: src/drivers-dialog.vala:176
 #, c-format
 msgid "You need to install the %s package."
 msgid_plural "You need to install the %s packages."
 msgstr[0] "U moet %s pakket installeer."
 msgstr[1] "U moet %s pakkette installeer."
 
-#: src/app-window.vala:1536
-msgid "Email"
-msgstr "E-pos"
-
-#. Title of preferences dialog
-#: src/app-window.vala:1540 src/preferences-dialog.ui:52
-msgid "Preferences"
-msgstr "Voorkeure"
-
-#: src/app-window.vala:1541
-msgid "Keyboard Shortcuts"
-msgstr "Sleutelbordkortpaaie"
-
-#: src/app-window.vala:1542
-msgid "Help"
-msgstr "Hulp"
-
-#. Populate ActionBar (not supported in Glade)
-#. https://bugzilla.gnome.org/show_bug.cgi?id=769966
-#. Label on new document button
-#: src/app-window.vala:1551
-msgid "Start Again…"
-msgstr "Begin weer…"
-
-#. Tooltip for rotate left (counter-clockwise) button
-#: src/app-window.vala:1570
-msgid "Rotate the page to the left (counter-clockwise)"
-msgstr "Roteer die bladsy na links (anti-kloksgewys)"
-
-#. Tooltip for rotate right (clockwise) button
-#: src/app-window.vala:1579
-msgid "Rotate the page to the right (clockwise)"
-msgstr "Roteer die bladsy na regs (kloksgewys)"
-
-#. Tooltip for crop button
-#: src/app-window.vala:1591
-msgid "Crop the selected page"
-msgstr "Snoei die gekose bladsy"
-
-#. Tooltip for delete button
-#: src/app-window.vala:1609
-msgid "Delete the selected page"
-msgstr "Skrap die gekose bladsy"
-
-#. Text of button for cancelling save
-#: src/app-window.vala:1753
-msgid "Cancel"
-msgstr "Kanselleer"
-
-#. Button to submit authorization dialog
-#: src/authorize-dialog.ui:22
-msgid "_Authorize"
-msgstr "_Verleen toegang"
-
-#. Label beside username entry
-#: src/authorize-dialog.ui:80
-msgid "_Username for resource:"
-msgstr "_Gebruikersnaam vir hulpbron:"
-
-#. Label beside password entry
-#: src/authorize-dialog.ui:92
-msgid "_Password:"
-msgstr "_Wagwoord:"
-
-#: src/book.vala:331 src/book.vala:337
-#, c-format
-msgid "Unable to encode page %i"
-msgstr "Kan nie bladsy %i enkodeer nie"
-
-#: src/help-overlay.ui:12
-msgctxt "shortcut window"
-msgid "Scanning"
-msgstr "Skandeer tans"
-
-#: src/help-overlay.ui:17
-msgctxt "shortcut window"
-msgid "Scan a single page"
-msgstr "Skandeer 'n enkelbladsy"
-
-#: src/help-overlay.ui:24
-msgctxt "shortcut window"
-msgid "Scan all pages from document feeder"
-msgstr "Skandeer alle bladsye vanaf die voerder"
-
-#: src/help-overlay.ui:31
-msgctxt "shortcut window"
-msgid "Scan continuously from a flatbed scanner"
-msgstr "Skandeer aanhoudend vanaf 'n platbed skandeerder"
-
-#: src/help-overlay.ui:38
-msgctxt "shortcut window"
-msgid "Stop scan in progress"
-msgstr "Staak huidige skandering"
-
-#: src/help-overlay.ui:46
-msgctxt "shortcut window"
-msgid "Document Modification"
-msgstr "Dokument wysiging"
-
-#: src/help-overlay.ui:51
-msgctxt "shortcut window"
-msgid "Move page left"
-msgstr "Beweeg bladsy links"
-
-#: src/help-overlay.ui:58
-msgctxt "shortcut window"
-msgid "Move page right"
-msgstr "Beweeg bladsy regs"
-
-#: src/help-overlay.ui:65
-msgctxt "shortcut window"
-msgid "Rotate page to the left (anti-clockwise)"
-msgstr "Draai die bladsy links (anti-kloksgewys)"
-
-#: src/help-overlay.ui:72
-msgctxt "shortcut window"
-msgid "Rotate page to the right (clockwise)"
-msgstr "Draai die bladsy regs (kloksgewys)"
-
-#: src/help-overlay.ui:79
-msgctxt "shortcut window"
-msgid "Delete page"
-msgstr "Skrap bladsy"
-
-#: src/help-overlay.ui:87
-msgctxt "shortcut window"
-msgid "Document Management"
-msgstr "Dokumentbestuurder"
-
-#: src/help-overlay.ui:92
-msgctxt "shortcut window"
-msgid "Start new document"
-msgstr "Begin 'n nuwe dokument"
-
-#: src/help-overlay.ui:99
-msgctxt "shortcut window"
-msgid "Save scanned document"
-msgstr "Stoor geskandeerde dokument"
-
-#: src/help-overlay.ui:106
-msgctxt "shortcut window"
-msgid "Email scanned document"
-msgstr "Stuur geskandeerde dokument as 'n e-pos"
-
-#: src/help-overlay.ui:113
-msgctxt "shortcut window"
-msgid "Print scanned document"
-msgstr "Druk geskandeerde dokument"
-
-#: src/help-overlay.ui:120
-msgctxt "shortcut window"
-msgid "Copy current page to clipboard"
-msgstr "Kopieer huidige bladsy na knipbord"
-
-#. Label beside scan source combo box
-#: src/preferences-dialog.ui:80
-msgid "_Scanner"
-msgstr "_Skandeerder"
-
-#. Label beside scan side combo box
-#: src/preferences-dialog.ui:108
-msgid "Scan Sides"
-msgstr "Skandeer kant"
-
-#. Label beside page size combo box
-#: src/preferences-dialog.ui:124
-msgid "Page Size"
-msgstr "Bladsy grootte"
-
-#. Preferences Dialog: Toggle button to select scanning on front side of a page
-#: src/preferences-dialog.ui:153
-msgid "Front"
-msgstr "Voor"
-
-#. Preferences Dialog: Toggle button to select scanning on the back side of a page
-#: src/preferences-dialog.ui:163
-msgid "Back"
-msgstr "Agter"
-
-#. Preferences Dialog: Toggle button to select scanning on both sides of a page
-#: src/preferences-dialog.ui:173
-msgid "Both"
-msgstr "Beide"
-
-#. Label beside page delay scale
-#: src/preferences-dialog.ui:200
-msgid "Delay"
-msgstr "Vertraag"
-
-#. Preferences dialog: Label above settings for scanning multiple pages from a flatbed
-#: src/preferences-dialog.ui:215
-msgid "Multiple pages from flatbed"
-msgstr "Veelvuldige bladsye vanaf platbed"
-
-#. Preferences Dialog: Toggle button to select scanning on front side of a page
-#: src/preferences-dialog.ui:233
-msgid "3"
-msgstr "3"
-
-#. Preferences Dialog: Toggle button to select scanning on front side of a page
-#: src/preferences-dialog.ui:243
-msgid "5"
-msgstr "5"
-
-#. Preferences Dialog: Toggle button to select scanning on front side of a page
-#: src/preferences-dialog.ui:254
-msgid "7"
-msgstr "7"
-
-#. Preferences Dialog: Toggle button to select scanning on front side of a page
-#: src/preferences-dialog.ui:265
-msgid "10"
-msgstr "10"
-
-#. Preferences Dialog: Toggle button to select scanning on front side of a page
-#: src/preferences-dialog.ui:276
-msgid "15"
-msgstr "15"
-
-#. Label after page delay radio buttons
-#: src/preferences-dialog.ui:297
-msgid "Seconds"
-msgstr "Sekondes"
-
-#. Preferences Dialog: Tab label for scanning settings
-#: src/preferences-dialog.ui:319
-msgid "Scanning"
-msgstr "Skandeer tans"
-
-#. Label beside scan source combo box
-#: src/preferences-dialog.ui:339
-msgid "_Text Resolution"
-msgstr "_Teks resolusie"
-
-#. Label beside scan source combo box
-#: src/preferences-dialog.ui:354
-msgid "_Photo Resolution"
-msgstr "_Foto resolusie"
-
-#. Label beside brightness scale
-#: src/preferences-dialog.ui:398
-msgid "Brightness"
-msgstr "Helderheid"
-
-#. Label beside contrast scale
-#: src/preferences-dialog.ui:413
-msgid "Contrast"
-msgstr "Kontras"
-
-#. Preferences Dialog: Tab for quality settings
-#: src/preferences-dialog.ui:461
-msgid "Quality"
-msgstr "Kwaliteit"
-
 #. Combo box value for automatic paper size
-#: src/preferences-dialog.vala:72
+#: src/preferences-dialog.vala:113
 msgid "Automatic"
 msgstr "Outomaties"
 
-#: src/preferences-dialog.vala:113
+#: src/preferences-dialog.vala:162
 msgid "Darker"
 msgstr "Donkerder"
 
-#: src/preferences-dialog.vala:115
+#: src/preferences-dialog.vala:164
 msgid "Lighter"
 msgstr "Ligter"
 
-#: src/preferences-dialog.vala:123
+#: src/preferences-dialog.vala:172
 msgid "Less"
 msgstr "Minder"
 
-#: src/preferences-dialog.vala:125
+#: src/preferences-dialog.vala:174
 msgid "More"
 msgstr "Meer"
 
+#: src/preferences-dialog.vala:181
+msgid "Minimum size"
+msgstr ""
+
+#: src/preferences-dialog.vala:185
+msgid "Full detail"
+msgstr ""
+
 #. Preferences dialog: Label for default resolution in resolution list
-#: src/preferences-dialog.vala:437
+#: src/preferences-dialog.vala:372
 #, c-format
 msgid "%d dpi (default)"
 msgstr "%d dpi (verstek resolusie)"
 
 #. Preferences dialog: Label for minimum resolution in resolution list
-#: src/preferences-dialog.vala:440
+#: src/preferences-dialog.vala:375
 #, c-format
 msgid "%d dpi (draft)"
 msgstr "%d dpi (konsep)"
 
 #. Preferences dialog: Label for maximum resolution in resolution list
-#: src/preferences-dialog.vala:443
+#: src/preferences-dialog.vala:378
 #, c-format
 msgid "%d dpi (high resolution)"
 msgstr "%d dpi (hoë resolusie)"
 
 #. Preferences dialog: Label for resolution value in resolution list (dpi = dots per inch)
-#: src/preferences-dialog.vala:446
+#: src/preferences-dialog.vala:381
 #, c-format
 msgid "%d dpi"
 msgstr "%d dpi"
 
 #. Error displayed when no scanners to scan with
-#: src/scanner.vala:844
+#: src/scanner.vala:904
 msgid "No scanners available.  Please connect a scanner."
 msgstr "Geen skandeerders is beskikbaar nie.  Koppel asb.'n skandeerder."
 
 #. Error displayed when cannot connect to scanner
-#: src/scanner.vala:874
+#: src/scanner.vala:934
 msgid "Unable to connect to scanner"
 msgstr "Kan nie aan skandeerder koppel nie"
 
+#. Error displayed when no documents at the start of scanning
+#: src/scanner.vala:1379 src/scanner.vala:1514
+msgid "Document feeder empty"
+msgstr ""
+
+#. Out of memory error message with help instruction.
+#. Message written in Pango text markup language,
+#. A carriage return makes a line break, <tt> tag makes a monospace font
+#: src/scanner.vala:1388
+msgid ""
+"Insufficient memory to perform scan.\n"
+"Try to decrease <tt>Resolution</tt> or <tt>Page Size</tt> in "
+"<tt>Preferences</tt> menu. For some scanners when scanning in high "
+"resolution, the scan size is restricted."
+msgstr ""
+
 #. Error display when unable to start scan
-#: src/scanner.vala:1227
+#: src/scanner.vala:1401
 msgid "Unable to start scan"
 msgstr "Nie in staat om te begin skandeer nie"
 
 #. Error displayed when communication with scanner broken
-#: src/scanner.vala:1240 src/scanner.vala:1347
+#: src/scanner.vala:1414 src/scanner.vala:1524
 msgid "Error communicating with scanner"
 msgstr "Fout tydens kommunikasie met skandeerder"
 
@@ -955,37 +1367,153 @@ msgid "Print debugging messages"
 msgstr "Druk ontvoutingsboodskappe"
 
 #: src/simple-scan.vala:26
-msgid "Fix PDF files generated with older versions of Simple Scan"
+#, fuzzy
+msgid "Fix PDF files generated with older versions of this app"
 msgstr ""
 "Maak PDF-lêers wat met ouer weergawes van Eenvoudige Skandeerder gegenereer "
 "was reg"
 
 #. Title of error dialog when scan failed
-#: src/simple-scan.vala:393
+#: src/simple-scan.vala:1766
 msgid "Failed to scan"
 msgstr "Skandering het misluk"
 
 #. Attempt to inhibit the screensaver when scanning
-#: src/simple-scan.vala:408
+#: src/simple-scan.vala:1781
 msgid "Scan in progress"
 msgstr "Skandeer tans"
 
 #. Arguments and description for --help text
-#: src/simple-scan.vala:585
+#: src/simple-scan.vala:1965
 msgid "[DEVICE…] — Scanning utility"
 msgstr "[TOESTEL…] — Skandeernuts"
 
 #. Text printed out when an unknown command-line argument provided
-#: src/simple-scan.vala:596
+#: src/simple-scan.vala:1975
 #, c-format
 msgid "Run “%s --help” to see a full list of available command line options."
 msgstr "Voer \"%s --help\" uit om 'n volledige lys bevelreël opsies te sien."
 
+#~ msgid "Resolution for photo scans"
+#~ msgstr "Resolusie van geskandeerde foto's"
+
+#~ msgid "The resolution in dots-per-inch to use when scanning photos."
+#~ msgstr ""
+#~ "Die resolusie in kolle per duim om te gebruik as fotos geskandeer word."
+
+#~ msgid "Simple Scan"
+#~ msgstr "Eenvoudige Skandeer"
+
+#~ msgid "Scan Documents"
+#~ msgstr "Skandeer dokumente"
+
+#~ msgid "scanner"
+#~ msgstr "scanner"
+
+#~ msgid "Stop the current scan"
+#~ msgstr "Staak huidige skandering"
+
+#~ msgid "Scan a single page from the scanner"
+#~ msgstr "Skandeer 'n enkelbladsy vanaf die skandeerder"
+
+#~ msgid "Save document to a file"
+#~ msgstr "Stoor dokument na 'n lêer"
+
+#~ msgid "Image Files"
+#~ msgstr "Beeldlêers"
+
+#~ msgid "File format:"
+#~ msgstr "Lêerformaat:"
+
+#~ msgid "Unable to open image preview application"
+#~ msgstr "Kan nie die beeldvoorskou-toepassing oopmaak nie"
+
+#~ msgid "Keep unchanged"
+#~ msgstr "Hou onveranderd"
+
+#~ msgid "Unable to open help file"
+#~ msgstr "Kan nie hulp-lêer oopmaak nie"
+
+#~ msgid ""
+#~ "This program is free software: you can redistribute it and/or modify\n"
+#~ "it under the terms of the GNU General Public License as published by\n"
+#~ "the Free Software Foundation, either version 3 of the License, or\n"
+#~ "(at your option) any later version.\n"
+#~ "\n"
+#~ "This program is distributed in the hope that it will be useful,\n"
+#~ "but WITHOUT ANY WARRANTY; without even the implied warranty of\n"
+#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
+#~ "GNU General Public License for more details.\n"
+#~ "\n"
+#~ "You should have received a copy of the GNU General Public License\n"
+#~ "along with this program.  If not, see <http://www.gnu.org/licenses/>."
+#~ msgstr ""
+#~ "Hierdie program is vrye sagteware: U kan dit herverdeel en / of verander\n"
+#~ "onder die voorwaardes van die GNU Algemene Publieke Lisensie soos "
+#~ "gepubliseer deur\n"
+#~ "die Free Software Foundation, of weergawe 3 van die lisensie, of\n"
+#~ "(na jou keuse) enige latere weergawe.\n"
+#~ "\n"
+#~ "Hierdie program word versprei in die hoop dat dit nuttig sal wees,\n"
+#~ "maar SONDER ENIGE WAARBORG; sonder selfs die geïmpliseerde waarborg van\n"
+#~ "VERKOOPBAARHEID of GESKIKTHEID VIR 'N SPESIFIEKE DOEL. Sien die\n"
+#~ "GNU Algemene Publieke Lisensie vir meer besonderhede.\n"
+#~ "\n"
+#~ "U moes 'n afskrif van die GNU Algemene Publieke Lisensie saam met\n"
+#~ "hierdie program ontvang. Indien nie, sien <http://www.gnu.org/licenses/>."
+
+#~ msgid "About Simple Scan"
+#~ msgstr "Aangaande Eenvoudige Skandeerder"
+
+#~ msgid "Simple document scanning tool"
+#~ msgstr "Eenvoudige dokument skandering gereedskap"
+
+#~ msgid ""
+#~ "Drivers for this are available on the <a href=\"http://samsung.com/"
+#~ "support\">Samsung website</a>."
+#~ msgstr ""
+#~ "Aandrywers hiervoor is beskikbaar op die <a href=\"http://samsung.com/"
+#~ "support\">Samsung webtuiste</a>."
+
+#~ msgid "Email"
+#~ msgstr "E-pos"
+
+#~ msgid "Help"
+#~ msgstr "Hulp"
+
+#~ msgid "Start Again…"
+#~ msgstr "Begin weer…"
+
+#~ msgid "Rotate the page to the right (clockwise)"
+#~ msgstr "Roteer die bladsy na regs (kloksgewys)"
+
+#, c-format
+#~ msgid "Unable to encode page %i"
+#~ msgstr "Kan nie bladsy %i enkodeer nie"
+
+#~ msgid "_Scanner"
+#~ msgstr "_Skandeerder"
+
+#~ msgid "Delay"
+#~ msgstr "Vertraag"
+
+#~ msgid "Multiple pages from flatbed"
+#~ msgstr "Veelvuldige bladsye vanaf platbed"
+
+#~ msgid "5"
+#~ msgstr "5"
+
+#~ msgid "7"
+#~ msgstr "7"
+
+#~ msgid "Seconds"
+#~ msgstr "Sekondes"
+
+#~ msgid "_Photo Resolution"
+#~ msgstr "_Foto resolusie"
+
 #~ msgid "Photo"
 #~ msgstr "Foto"
-
-#~ msgid "_Document"
-#~ msgstr "_Dokument"
 
 #~ msgid "Sc_an"
 #~ msgstr "Sk_andeer"
@@ -993,14 +1521,8 @@ msgstr "Voer \"%s --help\" uit om 'n volledige lys bevelreël opsies te sien."
 #~ msgid "_Stop Scan"
 #~ msgstr "_Staak skandering"
 
-#~ msgid "_Email"
-#~ msgstr "_E-pos"
-
 #~ msgid "_Page"
 #~ msgstr "_Bladsy"
-
-#~ msgid "_Help"
-#~ msgstr "_Hulp"
 
 #~ msgid "_Contents"
 #~ msgstr "_Inhoud"
@@ -1010,9 +1532,6 @@ msgstr "Voer \"%s --help\" uit om 'n volledige lys bevelreël opsies te sien."
 
 #~ msgid "About"
 #~ msgstr "Aangaande"
-
-#~ msgid "Quit"
-#~ msgstr "Sluit af"
 
 #~ msgid "Front and Back"
 #~ msgstr "Voor en agter"

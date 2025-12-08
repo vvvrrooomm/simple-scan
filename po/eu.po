@@ -6,9 +6,10 @@
 # Asier Saratsua Garmendia  <asiersarasua@ni.eus>, 2019, 2020, 2021, 2022, 2023, 2024, 2025.
 #
 msgid ""
-msgstr "Project-Id-Version: simple-scan\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/simple-scan/issues\n"
-"POT-Creation-Date: 2025-09-03 12:12+0000\n"
+msgstr ""
+"Project-Id-Version: simple-scan\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-08 15:21+0100\n"
 "PO-Revision-Date: 2025-09-04 10:00+0100\n"
 "Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
@@ -21,7 +22,7 @@ msgstr "Project-Id-Version: simple-scan\n"
 #. Title of scan window
 #: data/org.gnome.SimpleScan.desktop.in:2
 #: data/org.gnome.SimpleScan.metainfo.xml.in:6 data/ui/app-window.ui:138
-#: src/app-window.vala:1253
+#: src/app-window.vala:1283
 msgid "Document Scanner"
 msgstr "Dokumentuen eskanerra"
 
@@ -33,7 +34,8 @@ msgstr "Egin zure argazkien eta dokumentuen kopia digital bat"
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.SimpleScan.desktop.in:5
 msgid "scan;scanner;flatbed;adf;simple-scan;simplescan;"
-msgstr "eskaneatu;eskanerra;eskanerreko_kristala;adf;simple-scan;eskaneatze_sinplea;"
+msgstr ""
+"eskaneatu;eskanerra;eskanerreko_kristala;adf;simple-scan;eskaneatze_sinplea;"
 
 #: data/org.gnome.SimpleScan.gschema.xml:11
 msgid "Device to scan from"
@@ -51,7 +53,9 @@ msgstr "Eskaneatuko den dokumentu-mota"
 msgid ""
 "Type of document being scanned. This setting decides on the scan resolution, "
 "colors and post-processing."
-msgstr "Eskaneatuko den dokumentu-mota. Ezarpen honek eskaneatzearen bereizmena, koloreak eta posprozesatzea finkatzen du."
+msgstr ""
+"Eskaneatuko den dokumentu-mota. Ezarpen honek eskaneatzearen bereizmena, "
+"koloreak eta posprozesatzea finkatzen du."
 
 #: data/org.gnome.SimpleScan.gschema.xml:25
 msgid "Width of paper in tenths of a mm"
@@ -61,7 +65,9 @@ msgstr "Paperaren zabalera mm hamarrenetan"
 msgid ""
 "The width of the paper in tenths of a mm (or 0 for automatic paper "
 "detection)."
-msgstr "Eskaneatutako paperaren zabalera milimetro hamarrenetan (edo 0 paperaren detekzio automatikorako)."
+msgstr ""
+"Eskaneatutako paperaren zabalera milimetro hamarrenetan (edo 0 paperaren "
+"detekzio automatikorako)."
 
 #: data/org.gnome.SimpleScan.gschema.xml:30
 msgid "Height of paper in tenths of a mm"
@@ -71,7 +77,9 @@ msgstr "Paperaren altuera mm hamarrenetan"
 msgid ""
 "The height of the paper in tenths of a mm (or 0 for automatic paper "
 "detection)."
-msgstr "Eskaneatutako paperaren altuera milimetro hamarrenetan (edo 0 paperaren detekzio automatikorako)."
+msgstr ""
+"Eskaneatutako paperaren altuera milimetro hamarrenetan (edo 0 paperaren "
+"detekzio automatikorako)."
 
 #: data/org.gnome.SimpleScan.gschema.xml:35
 msgid "Brightness of scan"
@@ -120,7 +128,9 @@ msgstr "Fitxategiak gordetzeko direktorioa"
 #: data/org.gnome.SimpleScan.gschema.xml:61
 msgid ""
 "The directory to save files to. Defaults to the documents directory if unset."
-msgstr "Fitxategiak gordeko diren direktorioa. Ez bada ezer ezartzen, balio lehenetsia dokumentuen direktorioa da."
+msgstr ""
+"Fitxategiak gordeko diren direktorioa. Ez bada ezer ezartzen, balio "
+"lehenetsia dokumentuen direktorioa da."
 
 #: data/org.gnome.SimpleScan.gschema.xml:65
 msgid "File format that is used for saving image files"
@@ -130,7 +140,9 @@ msgstr "Irudi-fitxategiak gordetzeko erabiliko den fitxategi-formatua"
 msgid ""
 "MIME type that is used for saving image files. Examples of supported MIME "
 "types: image/jpeg, image/png, application/pdf"
-msgstr "Irudi-fitxategiak gordetzeko erabiliko den MIME mota. Onartzen diren MIME moten adibideak: image/jpeg, image/png, application/pdf"
+msgstr ""
+"Irudi-fitxategiak gordetzeko erabiliko den MIME mota. Onartzen diren MIME "
+"moten adibideak: image/jpeg, image/png, application/pdf"
 
 #: data/org.gnome.SimpleScan.gschema.xml:71
 msgid "Quality value to use for JPEG compression"
@@ -180,23 +192,269 @@ msgstr "Prozesatu gabeko jatorrizko fitxategia mantenduko den ala ez"
 msgid ""
 "Whether or not to keep the original, unprocessed file. The \"_orig\" "
 "filename will be added to the filename immediately before the file extension."
-msgstr "Prozesatu gabeko jatorrizko fitxategia mantenduko den ala ez. \"_orig\" fitxategi-izena gehituko zaio fitxategi-izenari fitxategi-luzapenaren aurretik."
+msgstr ""
+"Prozesatu gabeko jatorrizko fitxategia mantenduko den ala ez. \"_orig\" "
+"fitxategi-izena gehituko zaio fitxategi-izenari fitxategi-luzapenaren "
+"aurretik."
 
 #: data/org.gnome.SimpleScan.metainfo.xml.in:9
 msgid ""
 "A really easy way to scan both text and images. You can crop out the bad "
 "parts of an image and rotate it if it is the wrong way round. You can print "
 "your scans, export them to pdf, or save them in a range of image formats."
-msgstr "Testuak eta irudiak aldi berean eskaneatzeko modu erraza. Irudi baten zati okerrak ebaki ditzakezu eta irudia biratu, gaizki zuzenduta badago. Zure eskaneatzeak inprimatu ditzakezu, PDF formatura esportatu edo hainbat irudi-formatutan gorde."
+msgstr ""
+"Testuak eta irudiak aldi berean eskaneatzeko modu erraza. Irudi baten zati "
+"okerrak ebaki ditzakezu eta irudia biratu, gaizki zuzenduta badago. Zure "
+"eskaneatzeak inprimatu ditzakezu, PDF formatura esportatu edo hainbat irudi-"
+"formatutan gorde."
 
 #: data/org.gnome.SimpleScan.metainfo.xml.in:14
 msgid "This app uses the SANE framework to support most existing scanners."
-msgstr "Aplikazio honek SANE lan-markoa erabiltzen du dauden eskaner gehienei sostengua emateko."
+msgstr ""
+"Aplikazio honek SANE lan-markoa erabiltzen du dauden eskaner gehienei "
+"sostengua emateko."
 
 #. developer_name tag deprecated with Appstream 1.0
 #: data/org.gnome.SimpleScan.metainfo.xml.in:44
+#: data/org.gnome.SimpleScan.metainfo.xml.in:46
 msgid "The GNOME Project"
 msgstr "GNOME proiektua"
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:52
+msgid "Fix horizontal scrollbar."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:53
+msgid ""
+"Continue batch flatbed scans when SANE returns NO_DOCS after first page."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:54
+msgid "Change component type to \"desktop-application\"."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:55
+msgid "Rename appdata to metainfo."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:56
+msgid "Run postprocessing after save and display errors separately."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:57
+msgid "Move postprocessing to its own function."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:58
+msgid "Fixed matching saved scanner after finishing scanners discovery."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:59
+msgid "Add numerical measure for brightness and contrast."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:60
+#: data/org.gnome.SimpleScan.metainfo.xml.in:76
+#: data/org.gnome.SimpleScan.metainfo.xml.in:95
+#: data/org.gnome.SimpleScan.metainfo.xml.in:102
+#: data/org.gnome.SimpleScan.metainfo.xml.in:110
+#: data/org.gnome.SimpleScan.metainfo.xml.in:126
+#: data/org.gnome.SimpleScan.metainfo.xml.in:135
+#: data/org.gnome.SimpleScan.metainfo.xml.in:143
+#: data/org.gnome.SimpleScan.metainfo.xml.in:149
+#: data/org.gnome.SimpleScan.metainfo.xml.in:156
+#: data/org.gnome.SimpleScan.metainfo.xml.in:184
+msgid "Updated translations."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:67
+msgid "Always tag JPEG-compressed PDF output as 8-bit RGB."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:68
+msgid "Use \"view-more-symbolic\" for the \"Scan Options\" button icon."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:69
+#, fuzzy
+msgid "Add a test if the post-processing script path is empty."
+msgstr "Postprozesatze-scriptaren argumentu gehigarriak."
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:70
+msgid "Fix the docker image name of the Arch Linux Distribution."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:71
+#, fuzzy
+msgid "Update Ubuntu documentation."
+msgstr "Gorde uneko dokumentua?"
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:72
+msgid "metainfo: Fix wrong developer id."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:73
+msgid "Correct issue tracker URL."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:74
+msgid "Update minimum Meson version to 0.46."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:75
+msgid "Use RDNN app ID."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:83
+msgid "Switch to GTK4 and libadwaita"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:84
+msgid "Implement redesign"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:85
+msgid "Updated translations"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:92
+msgid ""
+"Add shortcut for Preferences (Ctrl+comma: Opens the preferences window)."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:93
+msgid ""
+"Add buttons to change orientation of even/odd pages - usecase for Reversing "
+"Automatic Document Feeder (RADF) scanners."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:94
+msgid "Fix image size after cropping."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:109
+msgid "Clarify project license."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:117
+msgid "Skip virtual devices when detecting scanners."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:118
+#, fuzzy
+msgid "Add support for postprocessing scripts."
+msgstr "Postprozesatze-scriptaren argumentu gehigarriak."
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:119
+msgid ""
+"Save Window state to user's .config folder instead of user's .cache folder."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:120
+msgid "Updates 'About' dialog to match with other GNOME apps."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:121
+msgid "Delete autosave records after creating new document [#278]."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:122
+msgid "Fix replacing underscore with space."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:123
+msgid "Fix autosave of Page Side property [#273]"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:124
+msgid "Add the device name to the label if there are several identical models."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:125
+msgid "Fix incorrect scan button tooltips."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:133
+msgid "Add duplex scanning support for Canon DR-C240."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:134
+msgid "Add missing centered ADF source option from Brother driver."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:142
+msgid "Fix automatic size detection on Brother scanners."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:163
+msgid ""
+"This is an unstable release in the 40 development series, with the following "
+"changes:"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:168
+msgid "Don't repeat vendor name in the device name"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:169
+msgid "GNOME 40 consistency updates"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:170
+msgid "Fix crop size after decreasing page size"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:171
+msgid "UI fixes: change crop icon, improve layout of buttons"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:172
+msgid "Add redetect button to device list"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:173
+msgid "Add new resolution 200 DPI"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:174
+#, fuzzy
+msgid "Add zero second delay for Multiple Pages from FlatBed"
+msgstr "_Hainbat orri eskaner lautik"
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:175
+msgid "Display an error, when no documents found in the feeder"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:176
+msgid "Rename 'Start again' button to 'New document'"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:177
+msgid "Fix crash on lexmark backend"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:179
+#: data/org.gnome.SimpleScan.metainfo.xml.in:206
+msgid "This release also updates translations."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:191
+msgid "First stable release for GNOME 3.38, with the updated translations."
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:198
+msgid ""
+"This is an unstable release in the 3.37 development series, with the "
+"following improvements:"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:203
+msgid "Display error message if simple-scan is unable to open simple-scan.log"
+msgstr ""
+
+#: data/org.gnome.SimpleScan.metainfo.xml.in:204
+msgid "Fix scanning on Epson devices, when Automatic Page Size is enabled"
+msgstr ""
 
 #. Menu item to rotate page to left (anti-clockwise)
 #: data/ui/app-window.ui:8
@@ -326,28 +584,33 @@ msgstr "Menu nagusia"
 msgid "Export"
 msgstr "Esportatu"
 
+#: data/ui/app-window.ui:236
+#, fuzzy
+msgid "Reorder Pages…"
+msgstr "Be_rrordenatu orrialdeak…"
+
 #. Tooltip for stop button
-#: data/ui/app-window.ui:282
+#: data/ui/app-window.ui:291
 msgid "Refresh Device List"
 msgstr "Freskatu gailuen zerrenda"
 
-#: data/ui/app-window.ui:312
+#: data/ui/app-window.ui:321
 msgid "New Document"
 msgstr "Dokumentu berria"
 
-#: data/ui/app-window.ui:326
+#: data/ui/app-window.ui:335
 msgid "Rotate Left (counter-clockwise)"
 msgstr "Biratu ezkerrera (erlojuaren kontrako noranzkoan)"
 
-#: data/ui/app-window.ui:334
+#: data/ui/app-window.ui:343
 msgid "Rotate Right (clockwise)"
 msgstr "Biratu eskuinera (erlojuaren noranzkoan)"
 
-#: data/ui/app-window.ui:342
+#: data/ui/app-window.ui:351
 msgid "Crop Selected Page"
 msgstr "Moztu hautatutako orrialdea"
 
-#: data/ui/app-window.ui:350
+#: data/ui/app-window.ui:359
 msgid "Delete Selected Page"
 msgstr "Ezabatu hautatutako orrialdea"
 
@@ -359,8 +622,8 @@ msgstr "_Erabiltzaile-izena baliabiderako"
 msgid "_Password"
 msgstr "_Pasahitza"
 
-#: data/ui/authorize-dialog.ui:53 src/app-window.vala:532
-#: src/app-window.vala:673
+#: data/ui/authorize-dialog.ui:53 src/app-window.vala:535
+#: src/app-window.vala:676
 msgid "_Cancel"
 msgstr "_Utzi"
 
@@ -637,202 +900,199 @@ msgstr "Irauli orrialde bikoitiak goitik behera"
 msgid "Reverse"
 msgstr "Alderantzikatu"
 
-#: src/app-window.vala:205
+#: src/app-window.vala:211
 msgid "_Close"
 msgstr "It_xi"
 
 #. Label in authorization dialog.  “%s” is replaced with the name of the resource requesting authorization
-#: src/app-window.vala:213
+#: src/app-window.vala:219
 #, c-format
 msgid "Username and password required to access “%s”"
 msgstr "Erabiltzaile-izena eta pasahitza behar dira “%s” atzitzeko"
 
 #. Label shown when searching for scanners
-#: src/app-window.vala:226
+#: src/app-window.vala:232
 msgid "Searching for Scanners…"
 msgstr "Eskanerrak bilatzen…"
 
 #. Label shown when detected a scanner
-#: src/app-window.vala:234
+#: src/app-window.vala:240
 msgid "Ready to Scan"
 msgstr "Eskaneatzeko prest"
 
 #. Warning displayed when no drivers are installed but a compatible scanner is detected
-#: src/app-window.vala:244
+#: src/app-window.vala:250
 msgid "Additional Software Needed"
 msgstr "Software gehigarria behar da"
 
 #. Instructions to install driver software
-#: src/app-window.vala:246
+#: src/app-window.vala:252
 msgid ""
 "You need to <a href=\"install-firmware\">install driver software</a> for "
 "your scanner"
-msgstr "Zure eskanerrentzako <a href=\"install-firmware\">kontrolatzaile softwarea instalatu</a> behar duzu"
+msgstr ""
+"Zure eskanerrentzako <a href=\"install-firmware\">kontrolatzaile softwarea "
+"instalatu</a> behar duzu"
 
 #. Warning displayed when no scanners are detected
-#: src/app-window.vala:253
+#: src/app-window.vala:259
 msgid "No Scanners Detected"
 msgstr "Ez da eskanerrik detektatu"
 
 #. Hint to user on why there are no scanners detected
-#: src/app-window.vala:255
+#: src/app-window.vala:261
 msgid "Please check your scanner is connected and powered on"
 msgstr "Egiaztatu zure eskanerra konektatuta eta piztuta dagoela"
 
 #. Contents of dialog that shows if autosaved book should be loaded.
-#: src/app-window.vala:304
+#: src/app-window.vala:310
 msgid "An autosaved book exists. Do you want to open it?"
 msgstr "Badago automatikoki gordetako liburu bat. Ireki nahi duzu?"
 
-#: src/app-window.vala:306
+#: src/app-window.vala:312
 msgid "_No"
 msgstr "_Ez"
 
-#: src/app-window.vala:307
+#: src/app-window.vala:313
 msgid "_Yes"
 msgstr "_Bai"
 
-#: src/app-window.vala:386
+#: src/app-window.vala:392
 msgid "Save As…"
 msgstr "Gorde honela…"
 
-#: src/app-window.vala:388 src/app-window.vala:674
+#: src/app-window.vala:394 src/app-window.vala:677
 msgid "_Save"
 msgstr "_Gorde"
 
 #. Default filename to use when saving document.
 #. To that filename the extension will be added, eg. "Scanned Document.pdf"
-#: src/app-window.vala:404
+#: src/app-window.vala:407
 msgid "Scanned Document"
 msgstr "Eskaneatutako dokumentuak"
 
-#: src/app-window.vala:410
+#: src/app-window.vala:413
 msgid "PDF (multi-page document)"
 msgstr "PDF (orrialde anitzeko dokumentua)"
 
-#: src/app-window.vala:416
+#: src/app-window.vala:419
 msgid "JPEG (compressed)"
 msgstr "JPEG (konprimatua)"
 
-#: src/app-window.vala:423
+#: src/app-window.vala:426
 msgid "PNG (lossless)"
 msgstr "PNG (galerarik gabea)"
 
-#: src/app-window.vala:429
+#: src/app-window.vala:432
 msgid "WebP (compressed)"
 msgstr "WebP (konprimatua)"
 
-#: src/app-window.vala:435
+#: src/app-window.vala:438
 msgid "All Files"
 msgstr "Fitxategi guztiak"
 
-#: src/app-window.vala:526
+#: src/app-window.vala:529
 #, c-format
 msgid "A file named “%s” already exists.  Do you want to replace it?"
 msgstr "“%s” izeneko fitxategia badago lehendik ere.  Hura ordeztu nahi duzu?"
 
-#: src/app-window.vala:533
+#: src/app-window.vala:536
 msgid "_Replace"
 msgstr "_Ordeztu"
 
-#: src/app-window.vala:620
+#: src/app-window.vala:623
 msgid "Saving"
 msgstr "Gordetzen"
 
 #. Title of error dialog when save failed
-#: src/app-window.vala:638
+#: src/app-window.vala:641
 msgid "Failed to save file"
 msgstr "Huts egin du fitxategia gordetzean"
 
 #. Title of error dialog when postprocessing failed
-#: src/app-window.vala:655
+#: src/app-window.vala:658
 msgid "Failed to run postprocessing"
 msgstr "Huts egin du postprozesua exekutatzeak"
 
-#: src/app-window.vala:670
+#: src/app-window.vala:673
 msgid "If you don’t save, changes will be permanently lost."
 msgstr "Gordetzen ez baduzu, aldaketak betiko galduko dira."
 
 #. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:718
+#: src/app-window.vala:722
 msgid "Save current document?"
 msgstr "Gorde uneko dokumentua?"
 
 #. Button in dialog to create new document and discard unsaved document
-#: src/app-window.vala:720
+#: src/app-window.vala:724
 msgid "_Discard Changes"
 msgstr "Ba_ztertu aldaketak"
 
 #. Label shown when scan started
-#: src/app-window.vala:788
+#: src/app-window.vala:792
 msgid "Contacting Scanner…"
 msgstr "Eskanerrarekin kontaktuan jartzen…"
 
-#: src/app-window.vala:900
+#: src/app-window.vala:904
 msgid "Scan a Single Page"
 msgstr "Eskaneatu orrialde bakarra"
 
-#: src/app-window.vala:905 src/app-window.vala:910
+#: src/app-window.vala:909 src/app-window.vala:914
 msgid "Scan Multiple Pages"
 msgstr "Eskaneatu orrialde anitz"
 
 #. Error message display when unable to save image for preview
-#: src/app-window.vala:1025
+#: src/app-window.vala:1055
 msgid "Unable to save image for preview"
 msgstr "Ezin izan da aurrebistarako irudia gorde"
 
-#: src/app-window.vala:1250
+#: src/app-window.vala:1280
 msgid "translator-credits"
 msgstr "Asier Sarasua Garmendia <asiersarasua@ni.eus>"
 
 #. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:1271
+#: src/app-window.vala:1301
 msgid "Save document before quitting?"
 msgstr "Gorde dokumentua irten baino lehen?"
 
 #. Text in dialog warning when a document is about to be lost
-#: src/app-window.vala:1273
+#: src/app-window.vala:1303
 msgid "_Quit without Saving"
 msgstr "_Irten gorde gabe"
 
-#: src/app-window.vala:1384
+#: src/app-window.vala:1417
 msgid "_Email…"
 msgstr "Posta _elektronikoa…"
 
-#: src/app-window.vala:1385
+#: src/app-window.vala:1418
 msgid "Pri_nt…"
 msgstr "I_nprimatu…"
 
-#: src/app-window.vala:1386
+#: src/app-window.vala:1419
 msgctxt "menu"
 msgid "_Reorder Pages…"
 msgstr "Be_rrordenatu orrialdeak…"
 
-#: src/app-window.vala:1389
+#: src/app-window.vala:1422
 msgid "_Preferences"
 msgstr "_Hobespenak"
 
-#: src/app-window.vala:1390
+#: src/app-window.vala:1423
 msgid "_Keyboard Shortcuts"
 msgstr "Las_ter-teklak"
 
-#: src/app-window.vala:1391
+#: src/app-window.vala:1424
 msgid "_Help"
 msgstr "_Laguntza"
 
-#: src/app-window.vala:1392
+#: src/app-window.vala:1425
 msgid "_About Document Scanner"
 msgstr "Dokumentuen eskanerrari _buruz"
 
 #. Text of button for cancelling save
-#: src/app-window.vala:1579
+#: src/app-window.vala:1612
 msgid "Cancel"
 msgstr "Utzi"
-
-#: src/book.vala:392 src/book.vala:398
-#, c-format
-msgid "Unable to encode page %i"
-msgstr "Ezin da %i. orria kodetu"
 
 #. Message to indicate a Brother scanner has been detected
 #: src/drivers-dialog.vala:76
@@ -844,7 +1104,9 @@ msgstr "Brother eskanerra duzula dirudi."
 msgid ""
 "Drivers for this are available on the <a href=\"http://"
 "support.brother.com\">Brother website</a>."
-msgstr "Horrentzako kontrolatzaileak  <a href=\"http://support.brother.com\">Brother webgunean</a> daude eskuragarri."
+msgstr ""
+"Horrentzako kontrolatzaileak  <a href=\"http://support.brother.com\">Brother "
+"webgunean</a> daude eskuragarri."
 
 #. Message to indicate a Canon Pixma scanner has been detected
 #: src/drivers-dialog.vala:82
@@ -852,7 +1114,9 @@ msgid ""
 "You appear to have a Canon scanner, which is supported by the <a "
 "href=\"http://www.sane-project.org/man/sane-pixma.5.html\">Pixma SANE "
 "backend</a>."
-msgstr "Badirudi Canon eskaner bat duzula. <a href=\"http://www.sane-project.org/man/sane-pixma.5.html\">Pixma SANE motorrak lagunduta</a> dabil marka hori."
+msgstr ""
+"Badirudi Canon eskaner bat duzula. <a href=\"http://www.sane-project.org/man/"
+"sane-pixma.5.html\">Pixma SANE motorrak lagunduta</a> dabil marka hori."
 
 #. Instructions on how to resolve issue with SANE scanner drivers
 #: src/drivers-dialog.vala:84
@@ -861,7 +1125,11 @@ msgid ""
 "devices.html\">scanner is supported by SANE</a>, otherwise report the issue "
 "to the <a href=\"https://alioth-lists.debian.net/cgi-bin/mailman/listinfo/"
 "sane-devel\">SANE mailing list</a>."
-msgstr "Egiaztatu zure <a href=\"http://www.sane-project.org/sane-supported-devices.html\">eskanerrak SANE erabiltzen duela</a>, bestela jakinarazi akatsa <a href=\"https://alioth-lists.debian.net/cgi-bin/mailman/listinfo/sane-devel\">SANE posta-zerrendan</a>."
+msgstr ""
+"Egiaztatu zure <a href=\"http://www.sane-project.org/sane-supported-"
+"devices.html\">eskanerrak SANE erabiltzen duela</a>, bestela jakinarazi "
+"akatsa <a href=\"https://alioth-lists.debian.net/cgi-bin/mailman/listinfo/"
+"sane-devel\">SANE posta-zerrendan</a>."
 
 #. Message to indicate a Samsung scanner has been detected
 #: src/drivers-dialog.vala:88
@@ -874,7 +1142,9 @@ msgstr "Samsung eskanerra duzula dirudi."
 msgid ""
 "Drivers for this are available on the <a href=\"https://support.hp.com\">HP "
 "website</a> (HP acquired Samsung's printing business)."
-msgstr "Horrentzako kontrolagailuak <a href=\"https://support.hp.com\">HP webgunean</a> (HP enpresak Samsungen inprimatze-negozioa erosi zuen) daude eskuragarri."
+msgstr ""
+"Horrentzako kontrolagailuak <a href=\"https://support.hp.com\">HP webgunean</"
+"a> (HP enpresak Samsungen inprimatze-negozioa erosi zuen) daude eskuragarri."
 
 #. Message to indicate a HP scanner has been detected
 #: src/drivers-dialog.vala:96
@@ -889,7 +1159,9 @@ msgstr "HP eskanerra duzula dirudi."
 msgid ""
 "Drivers for this are available on the <a href=\"https://support.hp.com\">HP "
 "website</a>."
-msgstr "Horrentzako kontrolagailuak <a href=\"https://support.hp.com\">HP webgunean</a> daude eskuragarri."
+msgstr ""
+"Horrentzako kontrolagailuak <a href=\"https://support.hp.com\">HP webgunean</"
+"a> daude eskuragarri."
 
 #. Message to indicate an Epson scanner has been detected
 #: src/drivers-dialog.vala:108
@@ -901,7 +1173,9 @@ msgstr "Epson eskanerra duzula dirudi."
 msgid ""
 "Drivers for this are available on the <a href=\"http://"
 "support.epson.com\">Epson website</a>."
-msgstr "Horrentzako kontrolatzaileak <a href=\"http://support.epson.com\">Epson webgunean</a> daude eskuragarri."
+msgstr ""
+"Horrentzako kontrolatzaileak <a href=\"http://support.epson.com\">Epson "
+"webgunean</a> daude eskuragarri."
 
 #. Message to indicate a Lexmark scanner has been detected
 #: src/drivers-dialog.vala:114
@@ -913,7 +1187,9 @@ msgstr "Lekmark eskanerra duzula dirudi."
 msgid ""
 "Drivers for this are available on the <a href=\"http://"
 "support.lexmark.com\">Lexmark website</a>."
-msgstr "Horrentzako kontrolagailuak <a href=\"http://support.lexmark.com\">Lexmark webgunean</a> daude eskuragarri."
+msgstr ""
+"Horrentzako kontrolagailuak <a href=\"http://support.lexmark.com\">Lexmark "
+"webgunean</a> daude eskuragarri."
 
 #. Label shown while installing drivers
 #: src/drivers-dialog.vala:130
@@ -1002,39 +1278,42 @@ msgid "%d dpi"
 msgstr "%d dpi"
 
 #. Error displayed when no scanners to scan with
-#: src/scanner.vala:901
+#: src/scanner.vala:904
 msgid "No scanners available.  Please connect a scanner."
 msgstr "Ez dago eskanerrik erabilgarri.  Mesedez, konektatu eskaner bat."
 
 #. Error displayed when cannot connect to scanner
-#: src/scanner.vala:931
+#: src/scanner.vala:934
 msgid "Unable to connect to scanner"
 msgstr "Ezin da eskanerrarekin konektatu"
 
 #. Error displayed when no documents at the start of scanning
-#: src/scanner.vala:1376 src/scanner.vala:1511
+#: src/scanner.vala:1379 src/scanner.vala:1514
 msgid "Document feeder empty"
 msgstr "Dokumentu-elikagailua hutsik dago"
 
 #. Out of memory error message with help instruction.
 #. Message written in Pango text markup language,
 #. A carriage return makes a line break, <tt> tag makes a monospace font
-#: src/scanner.vala:1385
+#: src/scanner.vala:1388
 msgid ""
 "Insufficient memory to perform scan.\n"
 "Try to decrease <tt>Resolution</tt> or <tt>Page Size</tt> in "
 "<tt>Preferences</tt> menu. For some scanners when scanning in high "
 "resolution, the scan size is restricted."
-msgstr "Memoria gutxiegi dago eskaneatzea gauzatzeko.\n"
-"Saiatu <tt>Bereizmena</tt> edo <tt>Orrialde-tamaina</tt> txikitzen <tt>Hobespenak</tt> menuan. Zenbati eskanerren kasuan, bereizmen handian eskaneatzen dutenean eskaneatze-tamaina mugatuta dago."
+msgstr ""
+"Memoria gutxiegi dago eskaneatzea gauzatzeko.\n"
+"Saiatu <tt>Bereizmena</tt> edo <tt>Orrialde-tamaina</tt> txikitzen "
+"<tt>Hobespenak</tt> menuan. Zenbati eskanerren kasuan, bereizmen handian "
+"eskaneatzen dutenean eskaneatze-tamaina mugatuta dago."
 
 #. Error display when unable to start scan
-#: src/scanner.vala:1398
+#: src/scanner.vala:1401
 msgid "Unable to start scan"
 msgstr "Ezin da eskanerra abiarazi"
 
 #. Error displayed when communication with scanner broken
-#: src/scanner.vala:1411 src/scanner.vala:1521
+#: src/scanner.vala:1414 src/scanner.vala:1524
 msgid "Error communicating with scanner"
 msgstr "Errorea eskanerrarekin komunikatzean"
 
@@ -1050,7 +1329,8 @@ msgstr "Inprimatu arazketa-mezuak"
 
 #: src/simple-scan.vala:26
 msgid "Fix PDF files generated with older versions of this app"
-msgstr "Konpondu aplikazio honen bertsio zaharragoekin sortutako PDF fitxategiak"
+msgstr ""
+"Konpondu aplikazio honen bertsio zaharragoekin sortutako PDF fitxategiak"
 
 #. Title of error dialog when scan failed
 #: src/simple-scan.vala:1766
@@ -1071,7 +1351,12 @@ msgstr "[DEVICE…] — Eskaneatze-tresna"
 #: src/simple-scan.vala:1975
 #, c-format
 msgid "Run “%s --help” to see a full list of available command line options."
-msgstr "Exekutatu “%s --help“ komando-lerroko aukera erabilgarrien zerrenda ikusteko."
+msgstr ""
+"Exekutatu “%s --help“ komando-lerroko aukera erabilgarrien zerrenda ikusteko."
+
+#, c-format
+#~ msgid "Unable to encode page %i"
+#~ msgstr "Ezin da %i. orria kodetu"
 
 #~ msgid "Stop the current scan"
 #~ msgstr "Gelditu uneko eskaneatzea"
